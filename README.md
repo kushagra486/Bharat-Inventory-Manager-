@@ -16,12 +16,12 @@
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=for-the-badge)](https://github.com/kushagra486/Bharat-Inventory-Manager-/pulls)
 
 **Three connected apps, one platform: an Owner Dashboard for retailers, the
-Bharat Store marketplace for their customers, and a Delivery Partner app for
+Bharat Store marketplace for their customers, and Bharat Door Droppers for
 the riders who fulfill the orders — all sharing one live database.**
 
 **🏪 [Owner Dashboard — Live](https://bharat-inventory-manager.vercel.app)** ·
 **🛍️ [Bharat Store Marketplace — Live](https://bharat-inventory-manager.vercel.app/shop)** ·
-**🛵 [Delivery Partner App — Live](https://bharat-inventory-manager.vercel.app/delivery)** ·
+**🛵 [Bharat Door Droppers — Live](https://bharat-inventory-manager.vercel.app/delivery)** ·
 [Vision & Roadmap](./VISION.md) · [Report a bug](https://github.com/kushagra486/Bharat-Inventory-Manager-/issues)
 
 </div>
@@ -43,7 +43,7 @@ the riders who fulfill the orders — all sharing one live database.**
 - [Vision, mission & motto](#-vision-mission--motto)
 - [Screenshots — Owner Dashboard](#-screenshots--owner-dashboard)
 - [Screenshots — Bharat Store Marketplace](#-screenshots--bharat-store-marketplace)
-- [Screenshots — Delivery Partner App](#-screenshots--delivery-partner-app)
+- [Screenshots — Bharat Door Droppers](#-screenshots--bharat-door-droppers)
 - [Features](#-features)
 - [Tech stack](#-tech-stack)
 - [How it works](#-how-it-works)
@@ -76,7 +76,7 @@ generous free tiers (Supabase, Vercel, Groq).
 BIM AI ships as **three connected front-ends on top of one Supabase project** —
 they're not integrated after the fact, they *are* the same data.
 
-| | 🏪 Owner Dashboard | 🛍️ Bharat Store Marketplace | 🛵 Delivery Partner App |
+| | 🏪 Owner Dashboard | 🛍️ Bharat Store Marketplace | 🛵 Bharat Door Droppers |
 |---|---|---|---|
 | **Who it's for** | The shop owner | Their customers | Delivery riders, fleet-wide |
 | **URL** | `/dashboard` | `/shop` (directory) and `/shop/[ownerId]` (one shop) | `/delivery` |
@@ -151,7 +151,7 @@ Read the full long-term product vision, including modules not yet built
   </tr>
 </table>
 
-## 🛵 Screenshots — Delivery Partner App
+## 🛵 Screenshots — Bharat Door Droppers
 
 <table>
   <tr>
@@ -182,7 +182,7 @@ Row-Level Security — not a mockup.
 | 🛍️ **Shop view** (`/shop/[ownerId]`) | One shop's mobile storefront: browse live stock, ask Bharat AI for a basket, add to cart |
 | 🛒 **Marketplace cart** | A single cart can hold items from multiple shops — checkout splits it into one real order per shop automatically |
 | 📦 **Customer orders & profile** | Order history and loyalty points aggregated across every shop the customer has bought from, live-updated when the owner changes an order's status |
-| 🛵 **Delivery Partner app** (`/delivery`) | One shared account, marketplace-wide: go online, see every shop's unclaimed "packed" orders in real time, claim one, see the product list and whether to collect cash (COD) or it's already paid online, share live location, mark delivered |
+| 🛵 **Bharat Door Droppers** (`/delivery`) | One shared account, marketplace-wide: go online, see every shop's unclaimed "packed" orders in real time, claim one, see the product list and whether to collect cash (COD) or it's already paid online, share live location, mark delivered |
 | 🚚 **Delivery on the owner & customer side** | Once claimed, the owner's Orders table shows the partner's name and phone in place of the old manual pickup flow, and the customer's order-tracking screen shows who's delivering it with a tap-to-call link, alongside the existing live map |
 
 ## 🛠️ Tech stack
@@ -213,7 +213,7 @@ flowchart TB
         MarketUI["Shop directory · Cross-shop search\nCart · Checkout · Orders · Profile"]
     end
 
-    subgraph PartnerSide["🛵 Delivery Partner App  /delivery"]
+    subgraph PartnerSide["🛵 Bharat Door Droppers  /delivery"]
         PartnerUI["Available feed · Claim · Deliver\nLive location · Profile"]
     end
 
@@ -263,7 +263,7 @@ create an owner account. Open
 [http://localhost:3000/shop](http://localhost:3000/shop) for the **Bharat
 Store Marketplace** — sign up there separately as a customer. Open
 [http://localhost:3000/delivery](http://localhost:3000/delivery) for the
-**Delivery Partner app** — sign up there as a rider (one account works across
+**Bharat Door Droppers** — sign up there as a rider (one account works across
 every shop, no invite code needed).
 
 ### Database setup
@@ -273,7 +273,7 @@ reusing the one in `.env.local.example`), run the schema in your project's
 SQL Editor. The base schema (products, categories, suppliers, auth trigger,
 seed categories) and the sales/CRM extension (customers, sales_orders,
 sales_order_items) are documented in [VISION.md](./VISION.md) and this
-project's commit history. The Delivery Partner app's schema is tracked as a
+project's commit history. Bharat Door Droppers' schema is tracked as a
 real migration — `supabase/migrations/20260808_delivery_partners.sql` — the
 start of a proper migrations folder; run it after the base schema to get
 `delivery_partners`, `sales_orders.delivery_partner_id`, and the RLS that
@@ -300,7 +300,7 @@ your own deployment, and never commit a real `GROQ_API_KEY`.
 [Owner Dashboard](https://bharat-inventory-manager.vercel.app),
 [Bharat Store Marketplace](https://bharat-inventory-manager.vercel.app/shop),
 and the
-[Delivery Partner app](https://bharat-inventory-manager.vercel.app/delivery)
+[Bharat Door Droppers](https://bharat-inventory-manager.vercel.app/delivery)
 — from the same deployment):
 
 1. Import this repository at [vercel.com/new](https://vercel.com/new)
@@ -374,7 +374,7 @@ src/
         cart-screen.tsx        # Cart grouped by shop, split checkout
         orders-screen.tsx, profile-screen.tsx, auth-overlay.tsx, bottom-nav.tsx
       actions.ts, ai-actions.ts  # Checkout RPC call, marketplace-wide AI search
-    delivery/                  # Delivery Partner app — one shared, marketplace-wide account
+    delivery/                  # Bharat Door Droppers — one shared, marketplace-wide account
       page.tsx                 # Renders the root client app (no server data fetch needed)
       login/, signup/          # Thin redirects into / (auth lives in the app shell)
       actions.ts                # claimOrder / toggleOnline server actions
@@ -395,13 +395,13 @@ src/
     supabase/                  # Browser/server clients, middleware, types
   proxy.ts                     # Route protection (Next.js 16 proxy convention)
 supabase/
-  migrations/                  # Delivery Partner schema + RLS (the start of a real migrations folder)
+  migrations/                  # Bharat Door Droppers schema + RLS (the start of a real migrations folder)
 ```
 
 ## 🗺️ Roadmap
 
 The Owner Dashboard, the **Bharat Store** marketplace (`/shop`), and the
-**Delivery Partner app** (`/delivery`) are all built and live, connected in
+**Bharat Door Droppers** (`/delivery`) are all built and live, connected in
 real time: browse every shop, add items from several to one cart, check out
 into real per-shop orders, have any online partner claim and deliver it, and
 watch status updates arrive live in all three apps. Beyond that, per the
@@ -417,7 +417,7 @@ original product vision (see [VISION.md](./VISION.md) for the full list):
 - ✅ OCR product label scanning (open-source Tesseract.js, self-hosted — no cloud OCR API)
 - ✅ Voice input for both AI chats (dashboard Ask BIM AI + storefront Bharat AI search), via the browser's built-in Web Speech API — no cloud speech service
 - ✅ Live delivery tracking for storefront orders — owner-driven status (Packed → Out for delivery → Delivered) plus optional live GPS shared from the owner's own device, shown to the customer on a free OpenStreetMap tile map, all synced in real time via the existing Realtime channel
-- ✅ A third app: **Delivery Partner** (`/delivery`) — one shared, marketplace-wide account (not per-shop, no invite code) that goes online, claims any shop's ready order via a race-safe RLS policy, sees the real product list and whether to collect cash or it's already paid online, shares live location, and marks it delivered — visible live to both the owner and the customer
+- ✅ A third app: **Bharat Door Droppers** (`/delivery`) — one shared, marketplace-wide account (not per-shop, no invite code) that goes online, claims any shop's ready order via a race-safe RLS policy, sees the real product list and whether to collect cash or it's already paid online, shares live location, and marks it delivered — visible live to both the owner and the customer
 
 That's the full roadmap from [VISION.md](./VISION.md) shipped, end to end.
 

@@ -74,7 +74,7 @@ export default async function SettingsPage() {
             rel="noopener noreferrer"
             className="text-primary underline underline-offset-4"
           >
-            Delivery Partner app
+            Bharat Door Droppers
           </a>{" "}
           — no shop-specific invite needed, it&apos;s shared across every shop in the marketplace.
         </CardContent>

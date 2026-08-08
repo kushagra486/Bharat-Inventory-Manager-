@@ -91,7 +91,7 @@ export function PartnerAuthOverlay({ onAuthed }: { onAuthed: () => void }) {
           <span className="grid size-[35px] place-items-center rounded-[13px] bg-gradient-to-br from-[#623de6] to-[#3169f3] text-white">
             <Bike className="size-4" />
           </span>
-          Bharat Delivery Partner
+          Bharat Door Droppers
         </div>
         <h2 className="mt-4 mb-1 text-[22px] font-extrabold text-foreground">
           {isSignup ? "Become a partner" : "Welcome back"}
