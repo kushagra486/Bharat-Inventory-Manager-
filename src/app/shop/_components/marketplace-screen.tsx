@@ -1,7 +1,7 @@
 "use client";
 
 import Link from "next/link";
-import { Mic, Search, Clock, MapPin, Store } from "lucide-react";
+import { Bike, Mic, Search, Clock, MapPin, Store } from "lucide-react";
 import type { ShopVM } from "@/app/shop/_components/types";
 
 export function MarketplaceScreen({
@@ -89,6 +89,21 @@ export function MarketplaceScreen({
             ))}
           </div>
         )}
+
+        <Link
+          href="/delivery/signup"
+          className="mt-5 flex items-center gap-3 rounded-[18px] border border-dashed border-primary/30 bg-[#f5f3ff] p-3.5"
+        >
+          <span className="grid size-11 shrink-0 place-items-center rounded-[13px] bg-gradient-to-br from-[#623de6] to-[#3169f3] text-white">
+            <Bike className="size-5" />
+          </span>
+          <div className="min-w-0 flex-1">
+            <h3 className="text-sm font-bold text-foreground">Deliver for the marketplace</h3>
+            <p className="mt-0.5 text-[11px] text-muted-foreground">
+              Become a delivery partner and pick up ready orders from any shop
+            </p>
+          </div>
+        </Link>
       </main>
     </>
   );

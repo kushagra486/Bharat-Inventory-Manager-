@@ -1,7 +1,7 @@
 "use client";
 
 import dynamic from "next/dynamic";
-import { FileText, Package, Truck } from "lucide-react";
+import { FileText, Package, Phone, Truck } from "lucide-react";
 import type { OrderVM } from "@/app/shop/_components/types";
 
 // Leaflet touches `window` at module scope, so it must never be evaluated
@@ -101,6 +101,18 @@ export function OrdersScreen({
                       );
                     })}
                   </div>
+                </div>
+              )}
+
+              {order.deliveryStatus === "out_for_delivery" && order.partnerName && (
+                <div className="mt-2.5 flex items-center justify-between rounded-[10px] bg-[#f5f3ff] px-2.5 py-2 text-[11px]">
+                  <span className="font-bold text-foreground">🛵 {order.partnerName} is delivering this</span>
+                  {order.partnerPhone && (
+                    <a href={`tel:${order.partnerPhone}`} className="flex items-center gap-1 text-primary">
+                      <Phone className="size-3" />
+                      Call
+                    </a>
+                  )}
                 </div>
               )}
 

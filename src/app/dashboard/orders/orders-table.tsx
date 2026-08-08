@@ -25,6 +25,7 @@ import type { Tables } from "@/lib/supabase/types";
 
 type Order = Tables<"sales_orders"> & {
   customers: { name: string; phone: string | null; auth_user_id: string | null } | null;
+  delivery_partners: { full_name: string; phone: string | null } | null;
 };
 
 const STATUS_OPTIONS = ["completed", "pending", "cancelled", "refunded"];
@@ -176,8 +177,15 @@ export function OrdersTable({
                         ))}
                       </DropdownMenuContent>
                     </DropdownMenu>
-                    {order.delivery_status === "out_for_delivery" && (
-                      <DeliveryLocationButton orderId={order.id} />
+                    {order.delivery_partners ? (
+                      <span className="text-xs text-muted-foreground">
+                        🛵 {order.delivery_partners.full_name}
+                        {order.delivery_partners.phone && ` · ${order.delivery_partners.phone}`}
+                      </span>
+                    ) : (
+                      order.delivery_status === "out_for_delivery" && (
+                        <DeliveryLocationButton orderId={order.id} />
+                      )
                     )}
                   </div>
                 ) : (

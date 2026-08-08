@@ -86,6 +86,7 @@ export type Database = {
           customer_id: string | null
           delivery_lat: number | null
           delivery_lng: number | null
+          delivery_partner_id: string | null
           delivery_status: string | null
           delivery_updated_at: string | null
           id: string
@@ -102,6 +103,7 @@ export type Database = {
           customer_id?: string | null
           delivery_lat?: number | null
           delivery_lng?: number | null
+          delivery_partner_id?: string | null
           delivery_status?: string | null
           delivery_updated_at?: string | null
           id?: string
@@ -118,6 +120,7 @@ export type Database = {
           customer_id?: string | null
           delivery_lat?: number | null
           delivery_lng?: number | null
+          delivery_partner_id?: string | null
           delivery_status?: string | null
           delivery_updated_at?: string | null
           id?: string
@@ -137,7 +140,41 @@ export type Database = {
             referencedRelation: "customers"
             referencedColumns: ["id"]
           },
+          {
+            foreignKeyName: "sales_orders_delivery_partner_id_fkey"
+            columns: ["delivery_partner_id"]
+            isOneToOne: false
+            referencedRelation: "delivery_partners"
+            referencedColumns: ["id"]
+          },
         ]
+      }
+      delivery_partners: {
+        Row: {
+          created_at: string
+          full_name: string
+          id: string
+          is_online: boolean
+          phone: string | null
+          vehicle_type: string
+        }
+        Insert: {
+          created_at?: string
+          full_name: string
+          id: string
+          is_online?: boolean
+          phone?: string | null
+          vehicle_type?: string
+        }
+        Update: {
+          created_at?: string
+          full_name?: string
+          id?: string
+          is_online?: boolean
+          phone?: string | null
+          vehicle_type?: string
+        }
+        Relationships: []
       }
       sales_order_items: {
         Row: {

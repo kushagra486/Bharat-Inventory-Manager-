@@ -134,7 +134,7 @@ export function MarketplaceApp({
       const { data } = await supabase
         .from("sales_orders")
         .select(
-          "id, order_number, status, total, created_at, user_id, delivery_status, delivery_lat, delivery_lng, sales_order_items(product_name, quantity, unit_price, line_total)",
+          "id, order_number, status, total, created_at, user_id, delivery_status, delivery_lat, delivery_lng, delivery_partners(full_name, phone), sales_order_items(product_name, quantity, unit_price, line_total)",
         )
         .in(
           "customer_id",
@@ -151,6 +151,8 @@ export function MarketplaceApp({
         deliveryStatus: o.delivery_status,
         deliveryLat: o.delivery_lat !== null ? Number(o.delivery_lat) : null,
         deliveryLng: o.delivery_lng !== null ? Number(o.delivery_lng) : null,
+        partnerName: o.delivery_partners?.full_name ?? null,
+        partnerPhone: o.delivery_partners?.phone ?? null,
         items: (o.sales_order_items ?? []).map((i) => ({
           productName: i.product_name,
           quantity: i.quantity,

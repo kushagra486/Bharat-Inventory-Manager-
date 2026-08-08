@@ -7,7 +7,7 @@ export default async function OrdersPage() {
   const [ordersRes, itemsRes] = await Promise.all([
     supabase
       .from("sales_orders")
-      .select("*, customers(name, phone, auth_user_id)")
+      .select("*, customers(name, phone, auth_user_id), delivery_partners(full_name, phone)")
       .order("created_at", { ascending: false }),
     supabase.from("sales_order_items").select("order_id"),
   ]);

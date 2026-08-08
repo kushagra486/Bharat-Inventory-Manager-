@@ -66,6 +66,8 @@ export type OrderVM = {
   deliveryStatus: string | null;
   deliveryLat: number | null;
   deliveryLng: number | null;
+  partnerName: string | null;
+  partnerPhone: string | null;
 };
 
 export type Screen = "home" | "search" | "cart" | "orders" | "profile";

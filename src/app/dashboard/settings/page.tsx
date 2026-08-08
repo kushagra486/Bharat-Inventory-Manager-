@@ -63,6 +63,26 @@ export default async function SettingsPage() {
       <Card>
         <CardHeader>
           <CardTitle className="text-xs font-medium tracking-wide text-primary uppercase">
+            Delivery partners
+          </CardTitle>
+        </CardHeader>
+        <CardContent className="text-sm text-muted-foreground">
+          Mark an order &quot;Packed&quot; in Orders and any online delivery partner can claim it from the{" "}
+          <a
+            href="/delivery/signup"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="text-primary underline underline-offset-4"
+          >
+            Delivery Partner app
+          </a>{" "}
+          — no shop-specific invite needed, it&apos;s shared across every shop in the marketplace.
+        </CardContent>
+      </Card>
+
+      <Card>
+        <CardHeader>
+          <CardTitle className="text-xs font-medium tracking-wide text-primary uppercase">
             Account
           </CardTitle>
         </CardHeader>
