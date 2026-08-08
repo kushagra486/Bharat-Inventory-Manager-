@@ -7,6 +7,7 @@ import { createClient } from "@/lib/supabase/client";
 import { updateDeliveryStatus } from "@/app/dashboard/orders/actions";
 import { claimOrder, toggleOnline } from "@/app/delivery/actions";
 import { PartnerAuthOverlay } from "@/app/delivery/_components/partner-auth-overlay";
+import { CompleteProfileScreen } from "@/app/delivery/_components/complete-profile-screen";
 import { DeliveryBottomNav } from "@/app/delivery/_components/delivery-bottom-nav";
 import { DeliveryHomeScreen } from "@/app/delivery/_components/home-screen";
 import { AvailableScreen } from "@/app/delivery/_components/available-screen";
@@ -28,6 +29,8 @@ export function DeliveryPartnerApp() {
   }, [orders]);
   const [claimingId, setClaimingId] = useState<string | null>(null);
   const [isTogglingOnline, setIsTogglingOnline] = useState(false);
+  const [partnerChecked, setPartnerChecked] = useState(false);
+  const [isCreatingProfile, setIsCreatingProfile] = useState(false);
 
   useEffect(() => {
     supabase.auth.getSession().then(({ data }) => {
@@ -97,9 +100,20 @@ export function DeliveryPartnerApp() {
   }, [session, supabase]);
 
   const refreshAll = useCallback(async () => {
-    const [p, o] = await Promise.all([fetchPartner(), fetchOrders()]);
-    setPartner(p);
-    setOrders(o);
+    try {
+      const [p, o] = await Promise.all([fetchPartner(), fetchOrders()]);
+      setPartner(p);
+      setOrders(o);
+    } catch (err) {
+      // Signing up fires the session-change listener the instant auth
+      // succeeds, which can race ahead of the overlay's own insert into
+      // delivery_partners — so a transient failure here (or a still-missing
+      // row) is expected right after signup, not fatal. Surface it instead
+      // of leaving the UI hanging forever.
+      toast.error(err instanceof Error ? err.message : "Couldn't load your account. Try refreshing.");
+    } finally {
+      setPartnerChecked(true);
+    }
   }, [fetchPartner, fetchOrders]);
 
   useEffect(() => {
@@ -107,6 +121,7 @@ export function DeliveryPartnerApp() {
       if (!session) {
         setPartner(null);
         setOrders([]);
+        setPartnerChecked(false);
         return;
       }
       refreshAll();
@@ -170,8 +185,25 @@ export function DeliveryPartnerApp() {
     await supabase.auth.signOut();
     setPartner(null);
     setOrders([]);
+    setPartnerChecked(false);
     setScreen("home");
     toast.success("Signed out");
+  }
+
+  async function handleCreateProfile(fullName: string, phone: string, vehicleType: string) {
+    if (!session) return;
+    setIsCreatingProfile(true);
+    try {
+      const { error } = await supabase
+        .from("delivery_partners")
+        .insert({ id: session.user.id, full_name: fullName, phone: phone || null, vehicle_type: vehicleType });
+      if (error) throw error;
+      await refreshAll();
+    } catch (err) {
+      toast.error(err instanceof Error ? err.message : "Couldn't save your profile");
+    } finally {
+      setIsCreatingProfile(false);
+    }
   }
 
   const available = orders.filter((o) => !o.isMine);
@@ -185,7 +217,17 @@ export function DeliveryPartnerApp() {
   return (
     <div className="relative mx-auto min-h-screen w-full max-w-[430px] overflow-hidden bg-card pb-24">
       {authChecked && !session && showAuthOverlay && (
-        <PartnerAuthOverlay onAuthed={() => setShowAuthOverlay(false)} />
+        <PartnerAuthOverlay
+          onAuthed={() => {
+            setShowAuthOverlay(false);
+            // The auth-state-change listener above already kicks off a
+            // fetch the instant the session appears, which can race ahead
+            // of this overlay's own delivery_partners insert and see
+            // nothing yet. This one runs after that insert has resolved,
+            // so it's the fetch that actually finds the new row.
+            refreshAll();
+          }}
+        />
       )}
 
       {!session ? (
@@ -197,8 +239,14 @@ export function DeliveryPartnerApp() {
           earningsToday={0}
           onGoToAvailable={() => setShowAuthOverlay(true)}
         />
-      ) : !partner ? (
+      ) : !partnerChecked ? (
         <div className="px-4 py-16 text-center text-sm text-muted-foreground">Setting up your account…</div>
+      ) : !partner ? (
+        <CompleteProfileScreen
+          isSubmitting={isCreatingProfile}
+          onSubmit={handleCreateProfile}
+          onSignOut={handleSignOut}
+        />
       ) : (
         <>
           {screen === "home" && (
