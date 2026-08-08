@@ -74,14 +74,20 @@ generous free tiers (Supabase, Vercel, Groq).
 
 ## 🏷️ App logos
 
-Official app logos are being added — once a logo file lands in `docs/logos/`,
-its cell below gets a real `<img>`.
-
 <table>
   <tr>
-    <td width="33%" align="center"><sub><i>Owner Dashboard logo coming soon</i></sub></td>
-    <td width="33%" align="center"><sub><i>Bharat Store logo coming soon</i></sub></td>
-    <td width="33%" align="center"><sub><i>Bharat Door Droppers logo coming soon</i></sub></td>
+    <td width="33%" align="center">
+      <img src="./docs/logos/bharat-inventory-manager.png" alt="Bharat Inventory Manager (BIM) logo" width="140" /><br />
+      <sub><b>Bharat Inventory Manager</b> · Owner Dashboard</sub>
+    </td>
+    <td width="33%" align="center">
+      <img src="./docs/logos/bharat-store-marketplace.png" alt="Bharat Store Marketplace logo" width="140" /><br />
+      <sub><b>Bharat Store</b> · Marketplace</sub>
+    </td>
+    <td width="33%" align="center">
+      <img src="./docs/logos/bharat-door-droppers.png" alt="Bharat Door Droppers logo" width="140" /><br />
+      <sub><b>Bharat Door Droppers</b> · Delivery partners</sub>
+    </td>
   </tr>
 </table>
 

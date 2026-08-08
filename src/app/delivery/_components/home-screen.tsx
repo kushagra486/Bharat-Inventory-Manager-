@@ -1,5 +1,6 @@
 "use client";
 
+import Image from "next/image";
 import { Bike, IndianRupee, MapPin, PackageCheck, Zap } from "lucide-react";
 import type { DeliveryOrderVM, PartnerVM } from "@/app/delivery/_components/types";
 
@@ -31,7 +32,16 @@ export function DeliveryHomeScreen({
     <>
       <header className="relative overflow-hidden bg-[radial-gradient(circle_at_88%_12%,#91e5ff_0,transparent_26%),linear-gradient(134deg,#14399f,#3c4cdf_60%,#683fe7)] px-5 pt-6 pb-7 text-white">
         <div className="absolute -right-24 -bottom-24 size-[180px] rounded-full border-[28px] border-white/10" />
-        <div className="relative text-[11px] opacity-80">BHARAT DOOR DROPPERS</div>
+        <div className="relative mb-1 flex items-center gap-1.5 text-[11px] opacity-80">
+          <Image
+            src="/brand/bharat-door-droppers.png"
+            alt="Bharat Door Droppers logo"
+            width={16}
+            height={16}
+            className="size-4 rounded-[5px]"
+          />
+          BHARAT DOOR DROPPERS
+        </div>
         <div className="relative mt-2 mb-5 text-[21px] font-extrabold">
           {greeting}
           {partner ? `, ${partner.fullName.split(" ")[0]}` : ""} 🛵

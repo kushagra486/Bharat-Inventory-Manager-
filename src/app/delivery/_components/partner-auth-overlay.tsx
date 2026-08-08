@@ -1,8 +1,8 @@
 "use client";
 
 import { useState } from "react";
+import Image from "next/image";
 import Link from "next/link";
-import { Bike } from "lucide-react";
 import { toast } from "sonner";
 import { createClient } from "@/lib/supabase/client";
 
@@ -88,8 +88,14 @@ export function PartnerAuthOverlay({ onAuthed }: { onAuthed: () => void }) {
         className="w-full max-w-[430px] rounded-[28px] bg-card px-5 pt-6 pb-5 shadow-[0_12px_38px_#0b174b66]"
       >
         <div className="flex items-center gap-2.5 text-[15px] font-extrabold text-primary">
-          <span className="grid size-[35px] place-items-center rounded-[13px] bg-gradient-to-br from-[#623de6] to-[#3169f3] text-white">
-            <Bike className="size-4" />
+          <span className="grid size-[35px] shrink-0 place-items-center overflow-hidden rounded-[13px]">
+            <Image
+              src="/brand/bharat-door-droppers.png"
+              alt="Bharat Door Droppers logo"
+              width={35}
+              height={35}
+              className="size-full object-cover"
+            />
           </span>
           Bharat Door Droppers
         </div>
