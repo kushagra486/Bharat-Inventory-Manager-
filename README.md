@@ -39,6 +39,7 @@ the riders who fulfill the orders — all sharing one live database.**
 ## 📖 Table of contents
 
 - [About](#-about)
+- [App logos](#-app-logos)
 - [Three apps, one platform](#-three-apps-one-platform)
 - [Vision, mission & motto](#-vision-mission--motto)
 - [Screenshots — Owner Dashboard](#-screenshots--owner-dashboard)
@@ -70,6 +71,19 @@ multi-tenant data, a point-of-sale checkout that actually decrements stock,
 revenue reports computed from real transactions, and an AI assistant that
 answers questions grounded in your live inventory — all free to run on
 generous free tiers (Supabase, Vercel, Groq).
+
+## 🏷️ App logos
+
+Official app logos are being added — once a logo file lands in `docs/logos/`,
+its cell below gets a real `<img>`.
+
+<table>
+  <tr>
+    <td width="33%" align="center"><sub><i>Owner Dashboard logo coming soon</i></sub></td>
+    <td width="33%" align="center"><sub><i>Bharat Store logo coming soon</i></sub></td>
+    <td width="33%" align="center"><sub><i>Bharat Door Droppers logo coming soon</i></sub></td>
+  </tr>
+</table>
 
 ## 🔗 Three apps, one platform
 
