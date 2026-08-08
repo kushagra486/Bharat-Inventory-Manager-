@@ -1,0 +1,728 @@
+[
+  {
+    "id": "2d1bf7d9-6e19-4d6d-a158-80062cd6e4b3",
+    "shop": "Bharat Grocery Store",
+    "name": "Toned Milk",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Glass_of_Milk_%2833657535532%29.jpg/330px-Glass_of_Milk_%2833657535532%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "id": "a3d1fd0c-9de7-49f7-ac37-80c363fcdf60",
+    "shop": "Bharat Grocery Store",
+    "name": "Butter",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d3/%C5%A0v%C3%A9dsk%C3%BD_kol%C3%A1%C4%8D_naruby_904_%28cropped%29.JPG/330px-%C5%A0v%C3%A9dsk%C3%BD_kol%C3%A1%C4%8D_naruby_904_%28cropped%29.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "id": "bb101736-5321-4c45-b9f7-d24f19afd3e3",
+    "shop": "Bharat Grocery Store",
+    "name": "Brown Bread",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8b/Kommissbrot.jpg/330px-Kommissbrot.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "id": "b8bfe168-0363-4fff-8893-1b49d50ec67c",
+    "shop": "Bharat Grocery Store",
+    "name": "Orange",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e3/Oranges_-_whole-halved-segment.jpg/330px-Oranges_-_whole-halved-segment.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "id": "b3986ada-e95f-4a34-a051-753c32417084",
+    "shop": "Bharat Grocery Store",
+    "name": "Mango (seasonal)",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/Mangos_-_single_and_halved.jpg/330px-Mangos_-_single_and_halved.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "id": "2c55fe72-5f95-4840-9403-c228394d691b",
+    "shop": "Bharat Grocery Store",
+    "name": "Papaya",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/84/Carica_papaya_-_K%C3%B6hler%E2%80%93s_Medizinal-Pflanzen-029.jpg/330px-Carica_papaya_-_K%C3%B6hler%E2%80%93s_Medizinal-Pflanzen-029.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "id": "e1d01397-ff2b-4f09-8b9f-509e15fe1e9b",
+    "shop": "Bharat Grocery Store",
+    "name": "Pomegranate",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6a/Pomegranate_Juice_%282019%29.jpg/330px-Pomegranate_Juice_%282019%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "id": "161b1cdc-f3cd-49ec-a12c-f88e20d09e3f",
+    "shop": "Bharat Grocery Store",
+    "name": "Carrot",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a2/Vegetable-Carrot-Bundle-wStalks.jpg/330px-Vegetable-Carrot-Bundle-wStalks.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "id": "f5517d1f-cfea-4d76-b86b-7cc63c7d3eba",
+    "shop": "Bharat Grocery Store",
+    "name": "Cauliflower",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Chou-fleur_02.jpg/330px-Chou-fleur_02.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "id": "98dc8225-7c26-4ec1-a06b-c0e9cb8ffeba",
+    "shop": "Bharat Grocery Store",
+    "name": "Coriander Leaves",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b7/Bunches_of_coriander_leaves.jpg/960px-Bunches_of_coriander_leaves.jpg"
+  },
+  {
+    "id": "edae78a7-d10f-4bde-8631-cca133e0ccdd",
+    "shop": "Bharat Grocery Store",
+    "name": "Moong Dal",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/86/Mung_beans_%28Vigna_radiata%29.jpg/330px-Mung_beans_%28Vigna_radiata%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "id": "2bd44d92-c0af-4f0a-8fde-41637a1b7a08",
+    "shop": "Bharat Grocery Store",
+    "name": "Chana Dal",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Ordinary_chickpeas_in_a_ceramic_bowl.jpg/960px-Ordinary_chickpeas_in_a_ceramic_bowl.jpg"
+  },
+  {
+    "id": "86ffc649-e399-438c-ade2-bed2a6bb62d8",
+    "shop": "Bharat Grocery Store",
+    "name": "Sugar",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3c/Sucre_blanc_cassonade_complet_rapadura.jpg/330px-Sucre_blanc_cassonade_complet_rapadura.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "id": "328405c2-889f-4f9b-aaee-2ddb9ff96bd6",
+    "shop": "Bharat Grocery Store",
+    "name": "Besan",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Gram_flour_AvL.jpg/330px-Gram_flour_AvL.jpg"
+  },
+  {
+    "id": "15c86a7e-3686-4ed2-a989-cdbc689b9d7a",
+    "shop": "Bharat Grocery Store",
+    "name": "Mustard Oil",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e3/Mustard_Oil_%26_Seeds_-_Kolkata_2003-10-31_00537.JPG/330px-Mustard_Oil_%26_Seeds_-_Kolkata_2003-10-31_00537.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "id": "89b5692b-8018-4892-a11f-53f0f2ef32fe",
+    "shop": "Bharat Grocery Store",
+    "name": "Ghee",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/Pure_Ghee-Homemade-Maharashtra.jpg/960px-Pure_Ghee-Homemade-Maharashtra.jpg"
+  },
+  {
+    "id": "4567c568-1fb2-4d5e-b2fb-0f7e25a3a688",
+    "shop": "Bharat Grocery Store",
+    "name": "Instant Coffee",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/26/Instant_coffee.jpg/330px-Instant_coffee.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "id": "62f93d69-bd9c-4a0b-ba5b-4af201acbefd",
+    "shop": "Bharat Grocery Store",
+    "name": "Potato Chips",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/69/Potato-Chips.jpg/330px-Potato-Chips.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "id": "d134a9cb-16ea-423b-81eb-24c8d46c5450",
+    "shop": "Bharat Grocery Store",
+    "name": "Instant Noodles",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/73/Mama_instant_noodle_block.jpg/330px-Mama_instant_noodle_block.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "id": "278c2e70-b36e-4b50-9df7-9b4c01ac0d78",
+    "shop": "Bharat Grocery Store",
+    "name": "Tomato Ketchup",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f3/Ketchup_20160918_181342_%28cropped%29.jpg/330px-Ketchup_20160918_181342_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "id": "af07bbfd-9958-47c6-856c-e67444bee567",
+    "shop": "Bharat Grocery Store",
+    "name": "Detergent Bar",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2a/Pralni_pra%C5%A1ek.JPG/330px-Pralni_pra%C5%A1ek.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "id": "43149069-ede2-41ef-bde4-aa5f9881dbf1",
+    "shop": "Bharat Grocery Store",
+    "name": "Dishwash Bar",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/71/Afwasmiddel.jpg/330px-Afwasmiddel.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "id": "f9f24f79-4f08-4783-9cbb-59c90ee1b649",
+    "shop": "Bharat Grocery Store",
+    "name": "Garbage Bags",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/TRASH%2C_BLACK_PLASTIC_BAG.JPG/960px-TRASH%2C_BLACK_PLASTIC_BAG.JPG"
+  },
+  {
+    "id": "d300f176-752d-498d-a9b9-f9967f4591aa",
+    "shop": "Bharat Grocery Store",
+    "name": "Toothbrush",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/Toothbrush_20050716_004.jpg/330px-Toothbrush_20050716_004.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "id": "ac3cfc9b-20da-484b-8b1b-1dc537bb446a",
+    "shop": "Bharat Grocery Store",
+    "name": "Shampoo",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7f/Hair_wash_with_shampoo.jpg/330px-Hair_wash_with_shampoo.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "id": "0f40ae7e-2757-4bab-96dc-be6903fa4f1c",
+    "shop": "Bharat Grocery Store",
+    "name": "Handwash",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9b/Handmade_soap_cropped_and_simplified.jpg/330px-Handmade_soap_cropped_and_simplified.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "id": "246140ca-1a79-4e3c-a554-33b733254b18",
+    "shop": "Bharat Grocery Store",
+    "name": "Sanitary Pads",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b8/Sanitary_towel.jpg/330px-Sanitary_towel.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "id": "215ed3a8-14c2-4379-b9c6-ea964341c49b",
+    "shop": "Bharat Grocery Store",
+    "name": "Frozen Green Peas",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/11/Peas_in_pods_-_Studio.jpg/330px-Peas_in_pods_-_Studio.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "id": "448fc188-2b9c-455f-ba9f-da4950be47fd",
+    "shop": "Bharat Grocery Store",
+    "name": "Frozen Paratha",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/Triangle_paratha_%28cropped%29.JPG/330px-Triangle_paratha_%28cropped%29.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "id": "8ef65f2e-58e2-4ff0-b69a-910a6eeaffb4",
+    "shop": "Bharat Grocery Store",
+    "name": "Ice Cream Tub",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2e/Ice_cream_with_whipped_cream%2C_chocolate_syrup%2C_and_a_wafer_%28cropped%29.jpg/330px-Ice_cream_with_whipped_cream%2C_chocolate_syrup%2C_and_a_wafer_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "id": "236424cd-eff7-4101-a9ec-801ceb18f543",
+    "shop": "Bharat Grocery Store",
+    "name": "Cold Coffee Bottle",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ac/Affogato_al_Caffe.jpg/330px-Affogato_al_Caffe.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "id": "66d524e6-bd50-410b-a0b9-7a87f90f2ff5",
+    "shop": "Bharat Grocery Store",
+    "name": "Buttermilk",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/Buttermilk-%28right%29-and-Milk-%28left%29.jpg/330px-Buttermilk-%28right%29-and-Milk-%28left%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "id": "2df98841-9f43-41b7-87ec-762f47359545",
+    "shop": "Bharat Grocery Store",
+    "name": "Soy Milk",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/004-soymilk.jpg/330px-004-soymilk.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "id": "3715c52f-e299-4b2e-bfce-07ed00c88dbf",
+    "shop": "Bharat Grocery Store",
+    "name": "Frozen Corn",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/79/VegCorn.jpg/330px-VegCorn.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "id": "2cb9181f-3a83-4c64-8a8a-f7cca7584fca",
+    "shop": "Bharat General Store",
+    "name": "Toothpaste",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/49/Toothpasteonbrush.jpg/330px-Toothpasteonbrush.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "id": "a0dd050f-a74f-4de1-a161-7bd344efb6e0",
+    "shop": "Bharat General Store",
+    "name": "Toothbrush",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/Toothbrush_20050716_004.jpg/330px-Toothbrush_20050716_004.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "id": "3689c488-2c39-42bd-b9bd-cb7fd1f49e3b",
+    "shop": "Bharat General Store",
+    "name": "Shampoo Sachet",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/96/Green_shampoo_bottle.jpg"
+  },
+  {
+    "id": "f8e7ff9a-7b05-4240-b612-e650150db4e9",
+    "shop": "Bharat General Store",
+    "name": "Hair Oil",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8f/Velocipede_hair_oil_-_highly_perfumed_by_T.P._Spencer_%26_Co.%2C_New_York_LCCN2004671461.jpg/330px-Velocipede_hair_oil_-_highly_perfumed_by_T.P._Spencer_%26_Co.%2C_New_York_LCCN2004671461.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "id": "54d8dd78-5ab0-45d5-bd8f-9b3121782e17",
+    "shop": "Bharat General Store",
+    "name": "Instant Noodles",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/73/Mama_instant_noodle_block.jpg/330px-Mama_instant_noodle_block.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "id": "a860de24-4577-4d29-8cad-9bae2b00148c",
+    "shop": "Bharat General Store",
+    "name": "Namkeen",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e6/Spicy_and_namkeen_garlic_mixture_snack_with_peanuts%2C_photographed_in_West_Bengal%2C_India%2C_August_13%2C_2024.jpg/960px-Spicy_and_namkeen_garlic_mixture_snack_with_peanuts%2C_photographed_in_West_Bengal%2C_India%2C_August_13%2C_2024.jpg"
+  },
+  {
+    "id": "054a4b4a-3bdb-4aaf-ac83-f5c4aa337cb8",
+    "shop": "Bharat General Store",
+    "name": "Potato Chips",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/69/Potato-Chips.jpg/330px-Potato-Chips.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "id": "ccfaccbd-1529-476b-a025-5f42ef15fea8",
+    "shop": "Bharat General Store",
+    "name": "Soft Drink",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cf/Tumbler_of_cola_with_ice.jpg/330px-Tumbler_of_cola_with_ice.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "id": "e4467585-c32c-4ba4-9da8-664578907a7d",
+    "shop": "Bharat General Store",
+    "name": "Packaged Water",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/02/Stilles_Mineralwasser.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+  },
+  {
+    "id": "b6bb716f-91c1-4a9b-91f1-37c991db3244",
+    "shop": "Bharat General Store",
+    "name": "Fruit Juice",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fd/Orange_juice_1.jpg/330px-Orange_juice_1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "id": "bebafc95-96ec-4007-ad54-eb73b8b567cd",
+    "shop": "Bharat General Store",
+    "name": "Dishwash Bar",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/71/Afwasmiddel.jpg/330px-Afwasmiddel.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "id": "37ea3a95-84a6-4b91-a89f-03c105c73bae",
+    "shop": "Bharat General Store",
+    "name": "Floor Cleaner",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e7/Vacuum_Clean.jpg/330px-Vacuum_Clean.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "id": "3e0efa56-39a9-49ad-b90e-aca66f0440a8",
+    "shop": "Bharat General Store",
+    "name": "Mosquito Repellent Refill",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/71/Off_and_Cutter_DEET_Insect_Repellent_-_Bug_Spray_%2827827388427%29.jpg/960px-Off_and_Cutter_DEET_Insect_Repellent_-_Bug_Spray_%2827827388427%29.jpg"
+  },
+  {
+    "id": "f24a6d4a-4729-44a8-b221-0ebf85c2a745",
+    "shop": "Bharat General Store",
+    "name": "Garbage Bags",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/TRASH%2C_BLACK_PLASTIC_BAG.JPG/960px-TRASH%2C_BLACK_PLASTIC_BAG.JPG"
+  },
+  {
+    "id": "3be4c087-9796-4979-bd72-f6cf9bfa1f5c",
+    "shop": "Bharat General Store",
+    "name": "Matchbox",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/60/Friction_d%27une_allumette.jpg/330px-Friction_d%27une_allumette.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "id": "52a86c3e-f756-4d42-b64b-60ad5c52e75b",
+    "shop": "Bharat General Store",
+    "name": "LED Bulb",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/Led-lampa.jpg/330px-Led-lampa.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "id": "0daf5e9f-cf3a-4590-b8b0-4a21de855be6",
+    "shop": "Bharat General Store",
+    "name": "Torch",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e4/LED_Flashlights.jpg/330px-LED_Flashlights.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "id": "820a86f2-e184-4891-9823-79717b12e922",
+    "shop": "Bharat General Store",
+    "name": "AA Battery",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5c/AA_matchstick-1.jpg/330px-AA_matchstick-1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "id": "bcfd2601-b76f-4c05-9cd1-54d445f5626e",
+    "shop": "Bharat General Store",
+    "name": "Mobile Charging Cable",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7c/Micro_USB_phone_charger.jpg/960px-Micro_USB_phone_charger.jpg"
+  },
+  {
+    "id": "7cd396f1-86bc-45fc-b2a9-72462b729deb",
+    "shop": "Bharat General Store",
+    "name": "Mobile Charger",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7c/Micro_USB_phone_charger.jpg/960px-Micro_USB_phone_charger.jpg"
+  },
+  {
+    "id": "458af76e-fa85-4b50-a331-5abce9875396",
+    "shop": "Bharat General Store",
+    "name": "Umbrella",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/87/M0354_000727-005_1.jpg/330px-M0354_000727-005_1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "id": "7bb13a81-05f8-4d76-a657-6d6eb7359e89",
+    "shop": "Bharat General Store",
+    "name": "Ball Pen",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/03-BICcristal2008-03-26.jpg/330px-03-BICcristal2008-03-26.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "id": "3cb6cb69-dc93-4841-928c-dcf1a70a1f8d",
+    "shop": "Bharat General Store",
+    "name": "Notebook",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ea/Notebooks.jpg/330px-Notebooks.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "id": "d1c00eca-130d-46c5-bd0d-f1aa506d30f4",
+    "shop": "Bharat General Store",
+    "name": "Pencil",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/Pencils_hb.jpg/330px-Pencils_hb.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "id": "dd23b1c8-f686-45c3-a77f-334c1c008e1f",
+    "shop": "Bharat General Store",
+    "name": "A4 Paper",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/PapierformateA0bisA8.jpg/330px-PapierformateA0bisA8.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "id": "b38fc466-26bd-43ec-bdb2-36340b868ced",
+    "shop": "Bharat General Store",
+    "name": "Baby Diapers",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d8/Disposablediaper.JPG/330px-Disposablediaper.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "id": "cde67767-a95a-4d1b-a5c7-7b1d0f35d128",
+    "shop": "Bharat General Store",
+    "name": "Baby Powder",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Johnsons_Baby_Powder_1%2C5_OZS_talc%2C_pic4.JPG/330px-Johnsons_Baby_Powder_1%2C5_OZS_talc%2C_pic4.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "id": "983f16a0-7f7b-4f04-b1c0-84d3ed4622d8",
+    "shop": "Bharat General Store",
+    "name": "Feeding Bottle",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/Transparante_kunststof_zuigfles_met_blauwe_dop_en_siliconen_speen%2C_antilekplaatje_en_schroefbevestiging%2C_objectnr_83556-A-E.JPG/330px-Transparante_kunststof_zuigfles_met_blauwe_dop_en_siliconen_speen%2C_antilekplaatje_en_schroefbevestiging%2C_objectnr_83556-A-E.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "id": "2f879753-56d7-4a52-8dfb-de9cfb177579",
+    "shop": "Bharat General Store",
+    "name": "Baby Wipes",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/Erfrischungstuch.jpg/330px-Erfrischungstuch.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "id": "528c7b24-2b2b-420f-813d-4ab6d3f50e1b",
+    "shop": "Bharat General Store",
+    "name": "Baby Soap",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9b/Handmade_soap_cropped_and_simplified.jpg/330px-Handmade_soap_cropped_and_simplified.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "id": "95142528-9280-4ef3-82ec-ca5812ed196d",
+    "shop": "Bharat General Store",
+    "name": "Baby Oil",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7c/Baby_%284396868797%29.jpg/330px-Baby_%284396868797%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "id": "56a19625-0cc6-4dbf-9e2b-d928f845ab32",
+    "shop": "Bharat Electronics Hub",
+    "name": "Android Smartphone - Entry",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Wikipedia_homepage_on_a_large_Android_phone%2C_2015-04-16.jpg/330px-Wikipedia_homepage_on_a_large_Android_phone%2C_2015-04-16.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "id": "222430e0-2228-48ae-bb91-16bc12d2d6fe",
+    "shop": "Bharat Electronics Hub",
+    "name": "Tablet",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b3/IPad_Mini_6_-_1.jpg/330px-IPad_Mini_6_-_1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "id": "e7b35ace-dee6-4810-8640-432162f8af1e",
+    "shop": "Bharat Electronics Hub",
+    "name": "Laptop - Student",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/Laptop_collage.jpg/330px-Laptop_collage.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "id": "26378580-52cb-48b7-9a70-0c04f8e4a3e6",
+    "shop": "Bharat Electronics Hub",
+    "name": "Laptop - Gaming",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c9/MSI_Gaming_Laptop_on_wood_floor.jpg/960px-MSI_Gaming_Laptop_on_wood_floor.jpg"
+  },
+  {
+    "id": "7c0880b3-7b54-4b1a-9c6c-9562d1ee2cc8",
+    "shop": "Bharat Electronics Hub",
+    "name": "Laptop Backpack",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/Rucksack1.jpg/330px-Rucksack1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "id": "7ad6fe24-24c7-4502-8ca0-a91539be5963",
+    "shop": "Bharat Electronics Hub",
+    "name": "USB Pen Drive",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/17/SanDisk-Cruzer-USB-4GB-ThumbDrive.jpg/330px-SanDisk-Cruzer-USB-4GB-ThumbDrive.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "id": "d728c547-3a17-4f3c-948a-dc7e1a223882",
+    "shop": "Bharat Electronics Hub",
+    "name": "Bluetooth Neckband",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/Plantronics_headset.jpg/330px-Plantronics_headset.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "id": "ede23ec5-a919-4ec1-8990-e47dbab0d491",
+    "shop": "Bharat Electronics Hub",
+    "name": "Tempered Glass",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/94/Screen_protector.png/330px-Screen_protector.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "id": "7f6ade12-7984-47be-8c0c-4afec53243da",
+    "shop": "Bharat Electronics Hub",
+    "name": "Mobile Case",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cf/Samsung_Galaxy_Z_with_S_Pen.jpg/330px-Samsung_Galaxy_Z_with_S_Pen.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "id": "20fdc5cc-f831-4875-a7fd-3d0506ea7598",
+    "shop": "Bharat Electronics Hub",
+    "name": "Car Charger",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7c/Micro_USB_phone_charger.jpg/960px-Micro_USB_phone_charger.jpg"
+  },
+  {
+    "id": "13e0c23d-8095-45f2-bb76-5f0622d0f51a",
+    "shop": "Bharat Electronics Hub",
+    "name": "LED Batten",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/Led-lampa.jpg/330px-Led-lampa.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "id": "c580d82f-0f99-4522-b442-841b45d91b10",
+    "shop": "Bharat Electronics Hub",
+    "name": "Ceiling Fan",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/17/Ventilatore_a_soffitto_%283%29.png/330px-Ventilatore_a_soffitto_%283%29.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "id": "50d24e8e-2884-4631-b8a3-dfbc54481f1f",
+    "shop": "Bharat Electronics Hub",
+    "name": "Emergency Light",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2a/Emergency_light_at_hallway_in_building.jpg/330px-Emergency_light_at_hallway_in_building.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "id": "1bd5ac4c-90f1-4a66-874a-2102e768c5b8",
+    "shop": "Bharat Electronics Hub",
+    "name": "Gaming Controller",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cf/SNES-Controller-in-Hand.jpg/330px-SNES-Controller-in-Hand.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "id": "483eaff1-7998-4aa8-9ba8-c18e85a6553b",
+    "shop": "Bharat Electronics Hub",
+    "name": "Gaming Headset",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/03/Headset_computer.webp/960px-Headset_computer.webp.png"
+  },
+  {
+    "id": "7677acac-b353-41da-af23-9c1436d7815a",
+    "shop": "Bharat Electronics Hub",
+    "name": "HDMI Cable",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c2/HDMI-Connector.jpg/330px-HDMI-Connector.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "id": "66fba508-5dea-45a8-b90f-cf3c33ad4d3a",
+    "shop": "Bharat Electronics Hub",
+    "name": "Webcam",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/Logicool_StreamCam_%28cropped%29.jpg/330px-Logicool_StreamCam_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "id": "edf4c2b7-8c16-4ca7-bf8d-16dc963c15ae",
+    "shop": "Bharat Electronics Hub",
+    "name": "Mini LED Projector",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d3/Projektor_PGD2870W_firmy_Sharp.jpg/330px-Projektor_PGD2870W_firmy_Sharp.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "id": "f4821978-f68e-4624-8eb2-db5b83d17d35",
+    "shop": "Bharat Electronics Hub",
+    "name": "Smart Plug",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Smart_home_by_Google_at_the_Media_Markt%2C_Oosterflank%2C_Rotterdam_%282020%29_08.jpg/330px-Smart_home_by_Google_at_the_Media_Markt%2C_Oosterflank%2C_Rotterdam_%282020%29_08.jpg"
+  },
+  {
+    "id": "7298453b-f48f-47d4-98df-90174878bed4",
+    "shop": "Bharat Beauty & Care",
+    "name": "Micellar Water",
+    "url": "https://upload.wikimedia.org/wikipedia/en/thumb/d/d8/MICELLARPHASE.JPG/330px-MICELLARPHASE.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "id": "26d3dff9-04a7-4170-8abf-ba7e8c304c09",
+    "shop": "Bharat Beauty & Care",
+    "name": "Face Mask",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e3/Facial_mask.jpg/330px-Facial_mask.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "id": "515b3c47-e242-4ae7-b506-4a7d5845a034",
+    "shop": "Bharat Beauty & Care",
+    "name": "Liquid Foundation",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/95/Foundation_%28cosmetics%29.jpg/330px-Foundation_%28cosmetics%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "id": "6686be56-c5be-47c8-883f-f051652762af",
+    "shop": "Bharat Beauty & Care",
+    "name": "Nail Polish",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/38/Polished_purple_nails_with_nail_art_on.jpg/330px-Polished_purple_nails_with_nail_art_on.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "id": "fc56d63c-3a58-46f4-a1d2-c53076ec5bbe",
+    "shop": "Bharat Beauty & Care",
+    "name": "Makeup Remover",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bc/Cosmetics.JPG/330px-Cosmetics.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "id": "16bc48fd-2512-4e4d-95e4-535af91f5fa3",
+    "shop": "Bharat Beauty & Care",
+    "name": "Hair Serum",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/Beard_Oil_and_Brush.jpg/960px-Beard_Oil_and_Brush.jpg"
+  },
+  {
+    "id": "9190f4ad-6395-44c8-97e6-ad32b4958767",
+    "shop": "Bharat Beauty & Care",
+    "name": "Hair Colour",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/85/Pink_hair_in_Harajuku.jpg/330px-Pink_hair_in_Harajuku.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "id": "d6255c2f-f123-4911-9e5b-efe873a52b83",
+    "shop": "Bharat Beauty & Care",
+    "name": "Beard Oil",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/Beard_Oil_and_Brush.jpg/330px-Beard_Oil_and_Brush.jpg"
+  },
+  {
+    "id": "f222860f-aa28-4708-a70b-a5f0c96207ce",
+    "shop": "Bharat Beauty & Care",
+    "name": "After Shave",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f3/Kent_shaving_brush.jpg/330px-Kent_shaving_brush.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "id": "caa0b7cc-fb3f-4f82-b459-a50117151999",
+    "shop": "Bharat Beauty & Care",
+    "name": "Bathing Soap",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9b/Handmade_soap_cropped_and_simplified.jpg/330px-Handmade_soap_cropped_and_simplified.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "id": "ef850b1b-5d27-4139-bfe7-96c5efa67679",
+    "shop": "Bharat Beauty & Care",
+    "name": "Body Wash",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d4/Shower_Gel.jpg/330px-Shower_Gel.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "id": "ae95e80e-3b74-4ed1-bd0a-b85a014061de",
+    "shop": "Bharat Beauty & Care",
+    "name": "Body Spray",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c5/Axe_Bodyspray.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+  },
+  {
+    "id": "b8acaf1f-878d-4089-94b1-bb154dc2e415",
+    "shop": "Bharat Beauty & Care",
+    "name": "Hair Straightener",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/Flat_iron_hair_straightener_%2851214104840%29.jpg/960px-Flat_iron_hair_straightener_%2851214104840%29.jpg"
+  },
+  {
+    "id": "fb127ac1-327d-4c18-83b3-966f9501276d",
+    "shop": "Bharat Beauty & Care",
+    "name": "Hair Dryer",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/11/Braun_hair_dryer.jpg/330px-Braun_hair_dryer.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "id": "470f24c3-86ed-4001-af87-29e78d539496",
+    "shop": "Bharat Beauty & Care",
+    "name": "Nail Polish Remover",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/38/Polished_purple_nails_with_nail_art_on.jpg/330px-Polished_purple_nails_with_nail_art_on.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "id": "4a72efef-c503-4015-884b-5ded18b3fafa",
+    "shop": "Bharat Beauty & Care",
+    "name": "Cotton Pads",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/Cosmetic_Bag_made_of_PLA-Blend_Bio-Flex.jpg/330px-Cosmetic_Bag_made_of_PLA-Blend_Bio-Flex.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "id": "53c566a5-fa68-4bc1-a811-4edc6b9429f6",
+    "shop": "Bharat Beauty & Care",
+    "name": "Makeup Brush Set",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4f/Makeup-brushes.tif/lossy-page1-330px-Makeup-brushes.tif.jpg"
+  },
+  {
+    "id": "5d697bca-f273-44a4-88e0-28371fcdf1cd",
+    "shop": "Bharat Stationery Mart",
+    "name": "Roller Pen",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/GelPen.jpg/330px-GelPen.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "id": "0c178468-1fb0-4fcd-8eff-6a017e97112c",
+    "shop": "Bharat Stationery Mart",
+    "name": "Mechanical Pencil",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c9/Mechanical_Pencil_Diagram.svg/330px-Mechanical_Pencil_Diagram.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "id": "d4ea5ffa-70ab-47d1-9a67-c8b46d9925c4",
+    "shop": "Bharat Stationery Mart",
+    "name": "Marker Pen",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f7/Felt_Tip.jpg/330px-Felt_Tip.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "id": "313f562e-0939-42d9-a580-1ecdd1da090c",
+    "shop": "Bharat Stationery Mart",
+    "name": "Small Notebook",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ea/Notebooks.jpg/330px-Notebooks.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "id": "a56a607e-d21a-4ff2-afa7-501ea5436156",
+    "shop": "Bharat Stationery Mart",
+    "name": "Practical File",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Lever_arch_file.jpg/330px-Lever_arch_file.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "id": "1b088622-2c01-4d14-b28c-051983e293aa",
+    "shop": "Bharat Stationery Mart",
+    "name": "Chart Paper",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a3/Construction_Paper_-pcne_%288716718762%29.jpg/330px-Construction_Paper_-pcne_%288716718762%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "id": "1a3230c1-562e-4e56-9b76-c6dbf7fc8db2",
+    "shop": "Bharat Stationery Mart",
+    "name": "Sticky Notes",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b1/Wall_of_sticky_note_are_seen_in_cafe.png/960px-Wall_of_sticky_note_are_seen_in_cafe.png"
+  },
+  {
+    "id": "79c1255f-7f66-4460-b425-13bf9d67be2a",
+    "shop": "Bharat Stationery Mart",
+    "name": "Envelope",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7f/Envelope_-_Boonville_Address-000.jpg/330px-Envelope_-_Boonville_Address-000.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "id": "d3a6909c-d9df-4705-8c08-9d0035b44330",
+    "shop": "Bharat Stationery Mart",
+    "name": "Sharpener",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8f/Sharpener_with_Pencil.jpg/330px-Sharpener_with_Pencil.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "id": "f58463cc-f04c-4e0e-b655-1078312ef0ac",
+    "shop": "Bharat Stationery Mart",
+    "name": "Colour Pencils",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b1/Colouring_pencils.jpg/330px-Colouring_pencils.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "id": "68209c3a-3517-45dd-89cf-dfc80b692d57",
+    "shop": "Bharat Stationery Mart",
+    "name": "Staple Pins",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/df/Office-staples.jpg/960px-Office-staples.jpg"
+  },
+  {
+    "id": "86bf773e-cef2-4886-932b-2429724f5417",
+    "shop": "Bharat Stationery Mart",
+    "name": "Paper Clips",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/94/Wanzijia.jpg/330px-Wanzijia.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "id": "ce24ff67-f5df-4e90-af04-b10e8874a516",
+    "shop": "Bharat Stationery Mart",
+    "name": "Binder Clips",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4a/Sponka.jpg/330px-Sponka.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "id": "7aff15cd-a10b-49ce-b87c-1deabb982aaf",
+    "shop": "Bharat Stationery Mart",
+    "name": "Whiteboard Marker",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fe/Whiteboard_marker_and_eraser.jpg/960px-Whiteboard_marker_and_eraser.jpg"
+  },
+  {
+    "id": "c133a3fb-0e53-42a7-aa87-7532968800a8",
+    "shop": "Bharat Stationery Mart",
+    "name": "Watercolor Paint Set",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bc/Dolceacqua43_-_Artista_locale_mentre_dipinge_un_acquarello.jpg/330px-Dolceacqua43_-_Artista_locale_mentre_dipinge_un_acquarello.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "id": "0b8b0e87-6fff-40aa-9030-d487c7cf06d3",
+    "shop": "Bharat Stationery Mart",
+    "name": "Craft Paper Pack",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a3/Construction_Paper_-pcne_%288716718762%29.jpg/330px-Construction_Paper_-pcne_%288716718762%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "id": "a6e54913-b82e-47f3-ae9f-7696126e8eab",
+    "shop": "Bharat Stationery Mart",
+    "name": "Paint Brush Set",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/39/Paintbrushes.jpg/330px-Paintbrushes.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "id": "f5f28e81-a20c-4135-b14b-be8cb52dd971",
+    "shop": "Bharat Stationery Mart",
+    "name": "Craft Glue",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/85/Pritt_Sticks.JPG/330px-Pritt_Sticks.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "id": "6022a263-def3-4f53-99da-2fca7ca80904",
+    "shop": "Bharat Stationery Mart",
+    "name": "Sketchbook",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/Sketch-book.jpg/330px-Sketch-book.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "id": "6a4d7730-6c37-4ca8-b670-3e4b4de06c2b",
+    "shop": "Bharat Stationery Mart",
+    "name": "Push Pins",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/05/RedPushPin_%28cropped%29.jpg/330px-RedPushPin_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  }
+]
