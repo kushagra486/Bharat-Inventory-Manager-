@@ -1,0 +1,896 @@
+[
+  {
+    "id": "b0325611-c205-408d-950c-85a18c723c66",
+    "shop": "Bharat Pharmacy",
+    "name": "Paracetamol Tablets",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/00/FlattenedRoundPills.jpg/960px-FlattenedRoundPills.jpg"
+  },
+  {
+    "id": "a664e7e5-3e70-400a-a167-dd8c574cecbf",
+    "shop": "Bharat Pharmacy",
+    "name": "Cough Syrup",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/76/Cough_medicine.jpg/330px-Cough_medicine.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "id": "565a7546-9ee5-47f7-9d25-cf210f111a0c",
+    "shop": "Bharat Pharmacy",
+    "name": "Antacid Tablets",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Antacid-L478.jpg/330px-Antacid-L478.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "id": "b20d1033-da42-4ecd-be2e-bad39ee7dc49",
+    "shop": "Bharat Pharmacy",
+    "name": "ORS Sachet",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ae/Oral_rehydration_solution.xcf/330px-Oral_rehydration_solution.xcf.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "id": "af43f67e-891f-4b43-9197-2a45c47dfb38",
+    "shop": "Bharat Pharmacy",
+    "name": "Antiseptic Liquid",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/ca/Peroxid_vod%C3%ADku.jpg/330px-Peroxid_vod%C3%ADku.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "id": "f14a3821-a3b1-4df0-bff5-5b11236d5753",
+    "shop": "Bharat Pharmacy",
+    "name": "Pain Relief Spray",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/00/FlattenedRoundPills.jpg/960px-FlattenedRoundPills.jpg"
+  },
+  {
+    "id": "59f48aa1-7b8f-4d0c-bb5b-00a9effc4df0",
+    "shop": "Bharat Pharmacy",
+    "name": "Multivitamin Tablets",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/B_vitamin_supplement_tablets.jpg/330px-B_vitamin_supplement_tablets.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "id": "842aab94-f6ef-4a89-bdb4-2ac0314e9329",
+    "shop": "Bharat Pharmacy",
+    "name": "Cold & Flu Tablets",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/00/FlattenedRoundPills.jpg/960px-FlattenedRoundPills.jpg"
+  },
+  {
+    "id": "30200b5d-fbdc-4f06-a328-42f477585b92",
+    "shop": "Bharat Pharmacy",
+    "name": "Digestive Tablets",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Antacid-L478.jpg/330px-Antacid-L478.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "id": "26adf7ca-6121-43c7-8c77-2caf024f1e22",
+    "shop": "Bharat Pharmacy",
+    "name": "Allergy Relief Tablets",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/00/FlattenedRoundPills.jpg/960px-FlattenedRoundPills.jpg"
+  },
+  {
+    "id": "1f8af767-8b94-40c6-92d2-4eb6f250a173",
+    "shop": "Bharat Pharmacy",
+    "name": "Vitamin C Tablets",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/00/FlattenedRoundPills.jpg/960px-FlattenedRoundPills.jpg"
+  },
+  {
+    "id": "c5b51e96-8ef5-4e24-9c37-5311675be208",
+    "shop": "Bharat Pharmacy",
+    "name": "Whey Protein Powder",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/Whey_powder.jpg/330px-Whey_powder.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "id": "34e9bf19-3473-4e13-a1ed-36e258a06bb8",
+    "shop": "Bharat Pharmacy",
+    "name": "Calcium Tablets",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/Iodine_pills.jpg/330px-Iodine_pills.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "id": "0dd9619a-d0b9-46a0-981d-47a6e82aad7e",
+    "shop": "Bharat Pharmacy",
+    "name": "Immunity Booster Syrup",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/Iodine_pills.jpg/330px-Iodine_pills.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "id": "0b6a4b8a-4573-4518-8915-1a9e8bde35ea",
+    "shop": "Bharat Pharmacy",
+    "name": "Multivitamin Syrup",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/B_vitamin_supplement_tablets.jpg/330px-B_vitamin_supplement_tablets.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "id": "255cf36b-f577-4d07-88ea-b3b56bb02b57",
+    "shop": "Bharat Pharmacy",
+    "name": "Fish Oil Capsules",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/86/Omega_3_capsules_in_a_bottle_%2852715343808%29.jpg/960px-Omega_3_capsules_in_a_bottle_%2852715343808%29.jpg"
+  },
+  {
+    "id": "c45fc758-3b17-4990-b78d-018ee418b415",
+    "shop": "Bharat Pharmacy",
+    "name": "Adhesive Bandages",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/69/Sparadrap_2.jpg/330px-Sparadrap_2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "id": "b57454cc-75b5-441f-a71a-e3e7bf769c9b",
+    "shop": "Bharat Pharmacy",
+    "name": "Cotton Roll",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b6/Vatta2.jpg/330px-Vatta2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "id": "6bd80cc8-e7fc-41c2-a650-3d82eac2c74b",
+    "shop": "Bharat Pharmacy",
+    "name": "Antiseptic Cream",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/ca/Peroxid_vod%C3%ADku.jpg/330px-Peroxid_vod%C3%ADku.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "id": "f03a3e31-a514-46ed-8e35-f3816cf6b304",
+    "shop": "Bharat Pharmacy",
+    "name": "Crepe Bandage",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/Rolled_white_bandage_in_carton_with_reclosable_flap%3B_blue_carton_with_2_concentric_circles_on_frontback%3B_inner_circle_white_%28fed2be56-ecc8-41cd-a453-6af20a21e9aa%29.jpg/960px-thumbnail.jpg"
+  },
+  {
+    "id": "c33dc980-34e0-416e-aeff-9ced3bf7fb0e",
+    "shop": "Bharat Pharmacy",
+    "name": "Digital Thermometer",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d0/Digital_Thermometer.jpg/960px-Digital_Thermometer.jpg"
+  },
+  {
+    "id": "da09840d-23f1-4051-86a7-7802b69eb53f",
+    "shop": "Bharat Pharmacy",
+    "name": "Hand Sanitizer",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8c/COVID-19_au_B%C3%A9nin_flacons_de_gel_hydroalcoolique_sur_une_table1.jpg/330px-COVID-19_au_B%C3%A9nin_flacons_de_gel_hydroalcoolique_sur_une_table1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "id": "28471ab1-8b93-4121-b97b-df534c4f5195",
+    "shop": "Bharat Pharmacy",
+    "name": "Face Masks",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/Surgical_face_mask.jpg/330px-Surgical_face_mask.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "id": "fa99657a-66c7-487c-8623-b5e0ca6e5ce9",
+    "shop": "Bharat Pharmacy",
+    "name": "Gauze Pads",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/Adhesive_dressing-20100202.jpg/960px-Adhesive_dressing-20100202.jpg"
+  },
+  {
+    "id": "95c9666d-a91c-423c-b9e3-79e9e577f710",
+    "shop": "Bharat Pharmacy",
+    "name": "Baby Rash Cream",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6a/Zinksalbe-Tube.jpg/960px-Zinksalbe-Tube.jpg"
+  },
+  {
+    "id": "fee4cfbd-c94e-40b3-8f38-73397a333157",
+    "shop": "Bharat Pharmacy",
+    "name": "Gripe Water",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Cough_mixture_%2817050264752%29.jpg"
+  },
+  {
+    "id": "017c273a-da6d-4c1e-9b09-c7bcec80b7f6",
+    "shop": "Bharat Pharmacy",
+    "name": "Pregnancy Test Kit",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/19/Pregnancy_test_series_starting_to_show_positive.jpg/330px-Pregnancy_test_series_starting_to_show_positive.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "id": "eef05840-6eac-4cda-983e-d53047d6658d",
+    "shop": "Bharat Pharmacy",
+    "name": "Nutrition Drink Powder",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/39/Soylent_drink.jpg/330px-Soylent_drink.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "id": "cf024a90-bb84-4e20-ab65-53bcc618fb5f",
+    "shop": "Bharat Pharmacy",
+    "name": "Digital Blood Pressure Monitor",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dc/Blood_pressure_monitor.jpg/960px-Blood_pressure_monitor.jpg"
+  },
+  {
+    "id": "45982683-5eb9-49d7-88fc-650f647dbb78",
+    "shop": "Bharat Pharmacy",
+    "name": "Glucometer",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/38/Glucose_meters.jpg/330px-Glucose_meters.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "id": "703634b1-4adc-45bc-b266-8ae2c51015d5",
+    "shop": "Bharat Pharmacy",
+    "name": "Nebulizer Machine",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/Nebulizerpipe.JPG/330px-Nebulizerpipe.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "id": "9b9a35a9-8825-44f5-8eff-88d4dfb7059a",
+    "shop": "Bharat Pharmacy",
+    "name": "Digital Weighing Scale",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/17/Balance_%C3%A0_tabac_1850.JPG/330px-Balance_%C3%A0_tabac_1850.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "id": "c303ef11-67f5-47e0-a3df-3fea47b5ba4d",
+    "shop": "Bharat Pharmacy",
+    "name": "Pulse Oximeter",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/Wrist-oximeter.jpg/330px-Wrist-oximeter.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "id": "74e2d8df-7d10-4f37-8e8c-3fa3832c4088",
+    "shop": "Bharat Pharmacy",
+    "name": "Chyawanprash",
+    "url": "https://upload.wikimedia.org/wikipedia/en/thumb/e/e2/Chyawanprash_spoonful.JPG/330px-Chyawanprash_spoonful.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "id": "4d3ade71-208d-4955-b531-f87733fec551",
+    "shop": "Bharat Pharmacy",
+    "name": "Herbal Immunity Tablets",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d6/Et_assortert_utvalg_urtemedisiner_fra_apoteket_%C3%98rnen_ved_Glomdalsmuseet.jpg/330px-Et_assortert_utvalg_urtemedisiner_fra_apoteket_%C3%98rnen_ved_Glomdalsmuseet.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "id": "689680a4-3887-4a40-9d85-c2a25501a077",
+    "shop": "Bharat Pharmacy",
+    "name": "Ayurvedic Cough Syrup",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/76/Cough_medicine.jpg/330px-Cough_medicine.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "id": "1c240e02-b793-44bf-b59c-603ed9b87836",
+    "shop": "Bharat Pharmacy",
+    "name": "Herbal Hair Oil",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8f/Velocipede_hair_oil_-_highly_perfumed_by_T.P._Spencer_%26_Co.%2C_New_York_LCCN2004671461.jpg/330px-Velocipede_hair_oil_-_highly_perfumed_by_T.P._Spencer_%26_Co.%2C_New_York_LCCN2004671461.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "id": "1f047e0a-77d9-4215-9bf8-d8945739d2ba",
+    "shop": "Bharat Pharmacy",
+    "name": "Aloe Vera Gel",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4b/Aloe_vera_flower_inset.png/330px-Aloe_vera_flower_inset.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "id": "a2dbf0d0-6b85-4406-b245-d6ff27bb6d64",
+    "shop": "Bharat Bakery & Sweets",
+    "name": "White Bread Loaf",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/Wei%C3%9Fbrot-1.jpg/330px-Wei%C3%9Fbrot-1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "id": "942df33a-296f-4124-b154-c42d1b3791b3",
+    "shop": "Bharat Bakery & Sweets",
+    "name": "Brown Bread Loaf",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8b/Kommissbrot.jpg/330px-Kommissbrot.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "id": "838ea54d-d442-401c-bb02-3d14bc037c4b",
+    "shop": "Bharat Bakery & Sweets",
+    "name": "Burger Buns",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/10/Sesame_seed_hamburger_buns.jpg/330px-Sesame_seed_hamburger_buns.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "id": "d8a6bfd3-ef29-4557-9893-50624fd7c581",
+    "shop": "Bharat Bakery & Sweets",
+    "name": "Pav",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/62/Pav_from_Pav_Bhaji.PNG"
+  },
+  {
+    "id": "28ad60e8-bb4a-4c58-9dca-2e1b9e317567",
+    "shop": "Bharat Bakery & Sweets",
+    "name": "Garlic Bread",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/59/Garlicbread.jpg/330px-Garlicbread.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "id": "e53ae6dd-8664-49bf-a051-d6ae7d4a68a5",
+    "shop": "Bharat Bakery & Sweets",
+    "name": "Multigrain Bread",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5f/Multigrain.jpg/330px-Multigrain.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "id": "b512b8f5-1ed6-4ed9-991d-55c81d1bcc29",
+    "shop": "Bharat Bakery & Sweets",
+    "name": "Chocolate Cake",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/55/Chocolate_fudge_cake.jpg/330px-Chocolate_fudge_cake.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "id": "31e6d7b4-842e-472d-bd86-992fe6c405e4",
+    "shop": "Bharat Bakery & Sweets",
+    "name": "Black Forest Pastry",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Black_Forest_gateau.jpg/330px-Black_Forest_gateau.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "id": "c59b125c-909c-41ad-b07b-9a99a3712faf",
+    "shop": "Bharat Bakery & Sweets",
+    "name": "Red Velvet Cupcake",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c6/Cupcakes%2C_chocolate_and_strawberry_flavour.jpg/330px-Cupcakes%2C_chocolate_and_strawberry_flavour.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "id": "72008e16-b58a-404f-b6cb-df01b69e8dfc",
+    "shop": "Bharat Bakery & Sweets",
+    "name": "Vanilla Sponge Cake",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Victoria_Sponges.jpg/330px-Victoria_Sponges.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "id": "2c633775-7c3b-450e-9426-41bd26de6867",
+    "shop": "Bharat Bakery & Sweets",
+    "name": "Pineapple Pastry",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/Making_puff_pastry_%28butter_and_Water_dough_%29_5.jpg/330px-Making_puff_pastry_%28butter_and_Water_dough_%29_5.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "id": "ac3a11fd-20ae-4ac2-9c30-9559e291b4f2",
+    "shop": "Bharat Bakery & Sweets",
+    "name": "Fruit Cake",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6a/Bara_Brith_%283320696816%29.jpg/330px-Bara_Brith_%283320696816%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "id": "ffa3bf9b-c346-49fb-b5d6-5fd82ca1525c",
+    "shop": "Bharat Bakery & Sweets",
+    "name": "Donut",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Glazed-Donut.jpg/330px-Glazed-Donut.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "id": "6fccccbe-f514-4003-a83a-a29f8bb3e30e",
+    "shop": "Bharat Bakery & Sweets",
+    "name": "Butter Cookies",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e5/2019-11-29_14_52_43_The_interior_of_a_tin_of_McKenzie_%26_Lloyds_Danish_Style_Butter_Cookies_in_the_Dulles_section_of_Sterling%2C_Loudoun_County%2C_Virginia.jpg/330px-2019-11-29_14_52_43_The_interior_of_a_tin_of_McKenzie_%26_Lloyds_Danish_Style_Butter_Cookies_in_the_Dulles_section_of_Sterling%2C_Loudoun_County%2C_Virginia.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "id": "4b2b4c87-d4d8-4363-8fcb-435a1ef2b352",
+    "shop": "Bharat Bakery & Sweets",
+    "name": "Chocolate Chip Cookies",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b4/Choco_chip_cookie.png/330px-Choco_chip_cookie.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "id": "3aef1cd3-b0e0-45ec-9778-2a4d142b8056",
+    "shop": "Bharat Bakery & Sweets",
+    "name": "Cream Biscuits",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b4/Bourbon_and_Custard_Cream.jpeg/330px-Bourbon_and_Custard_Cream.jpeg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "id": "f4c321a2-b9d4-4962-96c2-038f327f62d2",
+    "shop": "Bharat Bakery & Sweets",
+    "name": "Digestive Biscuits",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/47/Digestive_biscuits.jpg/330px-Digestive_biscuits.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "id": "ee400808-cc83-4d78-925a-4ef48562d74e",
+    "shop": "Bharat Bakery & Sweets",
+    "name": "Nankhatai",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/37/Nankhatai.jpg/330px-Nankhatai.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "id": "894b4ad1-caeb-490b-b2b9-be145a754e6f",
+    "shop": "Bharat Bakery & Sweets",
+    "name": "Kaju Katli",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ac/Kaju_katli_sweet.jpg/330px-Kaju_katli_sweet.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "id": "4661e5b2-1bc1-44f0-9b21-5992c0d878c3",
+    "shop": "Bharat Bakery & Sweets",
+    "name": "Gulab Jamun",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c1/Gulab-jamun-wallpaper-1.jpg/330px-Gulab-jamun-wallpaper-1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "id": "67ae64d9-3723-4037-89d2-b11d86734d2f",
+    "shop": "Bharat Bakery & Sweets",
+    "name": "Rasgulla",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/39/Rasgulla.jpg/330px-Rasgulla.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "id": "a01a71b4-f072-4568-a885-03766c6ec79b",
+    "shop": "Bharat Bakery & Sweets",
+    "name": "Motichoor Ladoo",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c1/Laddu_Sweet.JPG/330px-Laddu_Sweet.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "id": "87441749-6b2c-4e13-9e47-1862b599a992",
+    "shop": "Bharat Bakery & Sweets",
+    "name": "Assorted Barfi",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/Almond_Khoa_based_burfi_Mumbai_India_%28cropped%29.jpg/330px-Almond_Khoa_based_burfi_Mumbai_India_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "id": "2fff3041-cbde-467f-a58d-b07185f983da",
+    "shop": "Bharat Bakery & Sweets",
+    "name": "Soan Papdi",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/df/Son_papadi.jpg/330px-Son_papadi.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "id": "f5ce2a33-42ac-4afd-b193-f71afeaf0967",
+    "shop": "Bharat Bakery & Sweets",
+    "name": "Jalebi",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/96/Basavanagudi_Kadalekai_Parishe_%282025%29_Bangalore_%2886%29.jpg/330px-Basavanagudi_Kadalekai_Parishe_%282025%29_Bangalore_%2886%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "id": "26a2b296-2f4a-4973-ae13-c887c4185ffc",
+    "shop": "Bharat Bakery & Sweets",
+    "name": "Samosa",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c4/Samosas%2C_snack_food_at_Wikipedia%27s_16th_Birthday_celebration_in_Chittagong_%2801%29.jpg/330px-Samosas%2C_snack_food_at_Wikipedia%27s_16th_Birthday_celebration_in_Chittagong_%2801%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "id": "90c79f5e-6ab2-453f-b90f-1c5cc6fa2354",
+    "shop": "Bharat Bakery & Sweets",
+    "name": "Kachori",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8f/Rajasthani_Raj_Kachori.jpg/330px-Rajasthani_Raj_Kachori.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "id": "258330d5-2cde-405b-9dfe-dcca6e45e52c",
+    "shop": "Bharat Bakery & Sweets",
+    "name": "Mathri",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f2/Mathri.JPG/330px-Mathri.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "id": "c72b6b72-089b-47fc-b231-e4b42cfc9840",
+    "shop": "Bharat Bakery & Sweets",
+    "name": "Sev Namkeen",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Sev_2013-12-01_16-57.jpg/330px-Sev_2013-12-01_16-57.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "id": "8966cee4-c4b0-4e4a-ab2a-c745fbcc49c2",
+    "shop": "Bharat Bakery & Sweets",
+    "name": "Bhujia",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/75/Shop_selling_Bikaneri_bhujia_in_Jaipur.jpg/330px-Shop_selling_Bikaneri_bhujia_in_Jaipur.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "id": "6dd7f4ce-56bb-4c17-b5d5-30f3674d165d",
+    "shop": "Bharat Bakery & Sweets",
+    "name": "Fresh Fruit Juice",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fd/Orange_juice_1.jpg/330px-Orange_juice_1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "id": "ccea7cc5-6396-4afb-a4aa-9a053fa495de",
+    "shop": "Bharat Bakery & Sweets",
+    "name": "Milkshake",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/Strawberry_milk_shake_%28cropped%29.jpg/330px-Strawberry_milk_shake_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "id": "57bbcb77-f398-4f64-98b8-8646a108a0de",
+    "shop": "Bharat Bakery & Sweets",
+    "name": "Iced Tea",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ef/Iced_Tea_from_flickr.jpg/330px-Iced_Tea_from_flickr.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "id": "ca236711-8734-425e-866a-0ac80b0b41c6",
+    "shop": "Bharat Bakery & Sweets",
+    "name": "Cold Coffee",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ac/Affogato_al_Caffe.jpg/330px-Affogato_al_Caffe.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "id": "66027d8f-ae20-49f6-aefc-fe7c29e4ce9b",
+    "shop": "Bharat Bakery & Sweets",
+    "name": "Lassi",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/Salt_lassi.jpg/330px-Salt_lassi.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "id": "69cd318e-9b4c-4215-a633-766a04f31449",
+    "shop": "Bharat Hardware & Paints",
+    "name": "Claw Hammer",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/OHM_-_Streithammer.jpg/330px-OHM_-_Streithammer.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "id": "58d87cd6-89fc-4672-98b4-9ccfd5f0be3c",
+    "shop": "Bharat Hardware & Paints",
+    "name": "Screwdriver Set",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1c/Screw_Driver_display.jpg/330px-Screw_Driver_display.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "id": "e11d9482-02df-489c-8045-ca3c3cb1dde4",
+    "shop": "Bharat Hardware & Paints",
+    "name": "Measuring Tape",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/03/Tape_Measure_25%27_Klein_Tools.jpg/330px-Tape_Measure_25%27_Klein_Tools.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "id": "9b780b32-c0b3-4931-a0ab-f6ce5eefefc5",
+    "shop": "Bharat Hardware & Paints",
+    "name": "Pliers",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/85/Pliers_%28PSF%29.png/960px-Pliers_%28PSF%29.png"
+  },
+  {
+    "id": "6ad3b4dd-5ad2-4e37-953d-f3c513b53b1f",
+    "shop": "Bharat Hardware & Paints",
+    "name": "Adjustable Wrench",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/44/Adjustablewrenches.jpg/330px-Adjustablewrenches.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "id": "446c4f56-da14-45d9-9bbe-7834379c2885",
+    "shop": "Bharat Hardware & Paints",
+    "name": "Hand Saw",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/93/Pily_platnice.jpg/330px-Pily_platnice.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "id": "e308c418-53b0-4395-8a08-738fc507baa6",
+    "shop": "Bharat Hardware & Paints",
+    "name": "Spirit Level",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/ba/DetalleNivelDeBurbuja.jpg/330px-DetalleNivelDeBurbuja.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "id": "8d66e980-2e0f-4fe3-9d7a-de9ba17ea0b1",
+    "shop": "Bharat Hardware & Paints",
+    "name": "Hacksaw with Blade",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d8/Hacksaw_with_grey_handle.jpg/960px-Hacksaw_with_grey_handle.jpg"
+  },
+  {
+    "id": "ee1a0fd8-e8a7-47ea-9b69-11d8ba002ff2",
+    "shop": "Bharat Hardware & Paints",
+    "name": "Assorted Screws",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Screws.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+  },
+  {
+    "id": "f9ad525b-b189-4e62-9968-caf5bb05e7ce",
+    "shop": "Bharat Hardware & Paints",
+    "name": "Assorted Nails",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/Clou_127.jpg/330px-Clou_127.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "id": "74153927-961c-4313-9616-34542c144c8c",
+    "shop": "Bharat Hardware & Paints",
+    "name": "Door Hinges",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/Carrollton_New_Orleans_hinge_brass_inside.jpg/330px-Carrollton_New_Orleans_hinge_brass_inside.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "id": "67a762a3-fbd0-4fc4-9dfe-95c413e0f1d7",
+    "shop": "Bharat Hardware & Paints",
+    "name": "Nuts & Bolts Set",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/M4_Inbusschraube_focusstacked.jpg/330px-M4_Inbusschraube_focusstacked.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "id": "3f02d2ec-a7d0-40e4-911b-117feef31482",
+    "shop": "Bharat Hardware & Paints",
+    "name": "Cabinet Handles",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/ca/Paris_4e_H%C3%B4tel_Lambert_Heurtoir_313.jpg/330px-Paris_4e_H%C3%B4tel_Lambert_Heurtoir_313.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "id": "5b96d894-55a6-4d65-ab76-b163aa670eac",
+    "shop": "Bharat Hardware & Paints",
+    "name": "Door Lock Set",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/60/Solex_99_30_padlock_with_keys_%28DSCF2659%29.jpg/330px-Solex_99_30_padlock_with_keys_%28DSCF2659%29.jpg"
+  },
+  {
+    "id": "07e2f93a-9f8a-4e5c-bfc5-274893160d11",
+    "shop": "Bharat Hardware & Paints",
+    "name": "PVC Pipe",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6b/StackOfPipes.jpg/960px-StackOfPipes.jpg"
+  },
+  {
+    "id": "126f4238-5e8b-403a-aa66-5ce66b8e332f",
+    "shop": "Bharat Hardware & Paints",
+    "name": "Pipe Fittings Set",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b8/Kupferfittings_4062.jpg/330px-Kupferfittings_4062.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "id": "c3e6bb5e-3364-4e47-b2ea-b6ca38e0f85c",
+    "shop": "Bharat Hardware & Paints",
+    "name": "Bathroom Tap",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/73/Wasserhahn.jpg/330px-Wasserhahn.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "id": "89060e3a-2950-49bb-9aab-3059b0e378a3",
+    "shop": "Bharat Hardware & Paints",
+    "name": "Shower Head",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7e/Showerhead.JPG/960px-Showerhead.JPG"
+  },
+  {
+    "id": "d90dec37-eb81-49be-86e6-a0ac473c2d21",
+    "shop": "Bharat Hardware & Paints",
+    "name": "Flexible Hose Pipe",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cd/Garden_hose.jpg/330px-Garden_hose.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "id": "483fbcfb-222c-45bc-8aad-d39efe106adb",
+    "shop": "Bharat Hardware & Paints",
+    "name": "Plastic Bucket",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f5/Gotland-Bottarve_Museumshof_07.jpg/330px-Gotland-Bottarve_Museumshof_07.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "id": "a5eab67e-c4fd-450e-af31-b1d429d33a66",
+    "shop": "Bharat Hardware & Paints",
+    "name": "Plumber's Tape",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b6/%E3%82%B7%E3%83%BC%E3%83%AB%E3%83%86%E3%83%BC%E3%83%97%E6%96%BD%E5%B7%A5.jpg/330px-%E3%82%B7%E3%83%BC%E3%83%AB%E3%83%86%E3%83%BC%E3%83%97%E6%96%BD%E5%B7%A5.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "id": "08bf71a8-b085-4351-b4fb-330ba211e05d",
+    "shop": "Bharat Hardware & Paints",
+    "name": "Electrical Wire Coil",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8c/Extension_cord.JPG/960px-Extension_cord.JPG"
+  },
+  {
+    "id": "44a68984-bb9a-451a-a739-7191ca52b782",
+    "shop": "Bharat Hardware & Paints",
+    "name": "Switch Board with Switches",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fb/Opened_light_switch.JPG/330px-Opened_light_switch.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "id": "6fa4adb2-50c1-4952-b036-97d3a1fe00d7",
+    "shop": "Bharat Hardware & Paints",
+    "name": "MCB Circuit Breaker",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6a/Circuit_breaker_2_pole_on_DIN_rail.JPG/330px-Circuit_breaker_2_pole_on_DIN_rail.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "id": "8dfa8cc8-5670-4d62-98c4-c3bdc59899e6",
+    "shop": "Bharat Hardware & Paints",
+    "name": "Extension Cord",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8c/Extension_cord.JPG/330px-Extension_cord.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "id": "1fe7664b-88c8-4e44-a6ab-3fe1479d3595",
+    "shop": "Bharat Hardware & Paints",
+    "name": "LED Tube Light",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/LED_tubes_in_various_length.JPG/330px-LED_tubes_in_various_length.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "id": "b77a9666-038d-43c6-910a-78a48f15e127",
+    "shop": "Bharat Hardware & Paints",
+    "name": "Electrical Tape",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d0/Electrical-tape_black.jpg/330px-Electrical-tape_black.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "id": "af746365-0a73-439c-9da7-17b9fdebd0bc",
+    "shop": "Bharat Hardware & Paints",
+    "name": "Multi-plug Socket",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fa/Tricklestar_Plug_Strip.jpg/330px-Tricklestar_Plug_Strip.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "id": "e7c6a23d-c60c-4322-87d6-9c9389e47190",
+    "shop": "Bharat Hardware & Paints",
+    "name": "Wall Emulsion Paint",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/Multicolored_tempera_paints.jpg/330px-Multicolored_tempera_paints.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "id": "a8c66cf4-f2a6-4dd0-a15e-988ec0486b90",
+    "shop": "Bharat Hardware & Paints",
+    "name": "Enamel Paint",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Paint-can.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+  },
+  {
+    "id": "4ba5c4c2-406d-4c17-8643-be1b09820d43",
+    "shop": "Bharat Hardware & Paints",
+    "name": "Paint Brush Set",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/39/Paintbrushes.jpg/330px-Paintbrushes.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "id": "159614d9-a067-4a22-9434-65620df8215d",
+    "shop": "Bharat Hardware & Paints",
+    "name": "Paint Roller",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b2/Farbroller.jpg/330px-Farbroller.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "id": "fd73ee77-72ab-4a08-b0fe-f37243548600",
+    "shop": "Bharat Hardware & Paints",
+    "name": "Wood Varnish",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/09/Varnish.jpg/330px-Varnish.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "id": "22c26eb0-bf91-4670-81c6-0fa7110c3c58",
+    "shop": "Bharat Hardware & Paints",
+    "name": "Wall Putty",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8d/School_renovations_continue_during_Pacific_Angel_22-4_%28Image_8_of_8%29_%28cropped%29.webp/330px-School_renovations_continue_during_Pacific_Angel_22-4_%28Image_8_of_8%29_%28cropped%29.webp.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "id": "bf342526-8e17-414f-9fab-d607d6439e63",
+    "shop": "Bharat Hardware & Paints",
+    "name": "Primer",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/03/White_primer_bucket.jpg/330px-White_primer_bucket.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "id": "5ff04ae8-24a8-4969-a1fe-70a43e1f77a2",
+    "shop": "Bharat Hardware & Paints",
+    "name": "Door Mat",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5c/Coir_doormat.jpg/960px-Coir_doormat.jpg"
+  },
+  {
+    "id": "68286446-715e-4db5-a2e9-d8b276315935",
+    "shop": "Bharat Hardware & Paints",
+    "name": "Broom",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/BroomsforSale.jpg/330px-BroomsforSale.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "id": "734f7ec8-256e-4050-abb8-3868a259c3b3",
+    "shop": "Bharat Hardware & Paints",
+    "name": "Mop with Bucket",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/Mop%2C_three_different_mop_handles.jpg/330px-Mop%2C_three_different_mop_handles.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "id": "cb21258c-deed-4fdd-b182-9c2269d87e06",
+    "shop": "Bharat Hardware & Paints",
+    "name": "Plastic Dustbin",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8e/Waste_container_in_Japan.jpg/330px-Waste_container_in_Japan.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "id": "8a53edd1-ca75-4a37-b309-89ea3d11c080",
+    "shop": "Bharat Hardware & Paints",
+    "name": "Extension Ladder",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/28/Ladder.webp/330px-Ladder.webp.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "id": "ed987f7a-9c8a-4c35-9285-80f3ce782753",
+    "shop": "Bharat Clothing & Apparel",
+    "name": "Men's Cotton T-Shirt",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Leipzig2012.jpg/330px-Leipzig2012.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "id": "9524c8dc-bd3f-44a8-839e-831e50a7afa4",
+    "shop": "Bharat Clothing & Apparel",
+    "name": "Men's Formal Shirt",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Camisade_pu%C3%B1o_doble.jpg/330px-Camisade_pu%C3%B1o_doble.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "id": "ea5a9125-977f-4bcc-87a8-7d475644fc2a",
+    "shop": "Bharat Clothing & Apparel",
+    "name": "Men's Jeans",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5a/Jeans.jpg/330px-Jeans.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "id": "f541cfe8-e2b3-4532-b3fb-a980ea111bb0",
+    "shop": "Bharat Clothing & Apparel",
+    "name": "Men's Kurta",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/31/Kurta_traditional_front_sandalwood_buttons.jpg/330px-Kurta_traditional_front_sandalwood_buttons.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "id": "3ea9b993-2249-45a3-b9d7-361f0d67358f",
+    "shop": "Bharat Clothing & Apparel",
+    "name": "Men's Formal Trousers",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Trousers-colourisolated.jpg/330px-Trousers-colourisolated.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "id": "7c3942b3-e8cb-49e2-9e28-6440754d04a2",
+    "shop": "Bharat Clothing & Apparel",
+    "name": "Men's Jacket",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Jacket2-1.jpg/330px-Jacket2-1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "id": "b47ace41-e58b-4929-81a0-af6143b1eab1",
+    "shop": "Bharat Clothing & Apparel",
+    "name": "Men's Shorts",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4a/DSCF1092_A_brightly_lit_market_stall_at_night_displaying_rows_of_denim_skirts_and_shorts_on_mannequins_and_hangers.jpg/960px-DSCF1092_A_brightly_lit_market_stall_at_night_displaying_rows_of_denim_skirts_and_shorts_on_mannequins_and_hangers.jpg"
+  },
+  {
+    "id": "391307a5-3122-4943-b11f-c266c2fdaa4a",
+    "shop": "Bharat Clothing & Apparel",
+    "name": "Women's Kurti",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/Indian_woman_wearing_a_kurti.jpg/960px-Indian_woman_wearing_a_kurti.jpg"
+  },
+  {
+    "id": "72bf5100-0c86-41f2-9caa-81ebd635bf07",
+    "shop": "Bharat Clothing & Apparel",
+    "name": "Women's Saree",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/Maharani_Vijaya_Raje_Scindia_of_Gwalior%2C_ca.1940.jpg/330px-Maharani_Vijaya_Raje_Scindia_of_Gwalior%2C_ca.1940.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "id": "051d8f09-0734-430d-ba40-fb46ee51dcce",
+    "shop": "Bharat Clothing & Apparel",
+    "name": "Women's Jeans",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5a/Jeans.jpg/330px-Jeans.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "id": "6810b3ff-29da-4431-a353-87da257f624f",
+    "shop": "Bharat Clothing & Apparel",
+    "name": "Women's Top",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/73/Striped_Bow_Neck_Blouse_and_a_Navy_Blue_Mini_Skirt_%2818966025833%29.jpg/330px-Striped_Bow_Neck_Blouse_and_a_Navy_Blue_Mini_Skirt_%2818966025833%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "id": "abf495cc-f9bd-4495-a43c-aa486672817c",
+    "shop": "Bharat Clothing & Apparel",
+    "name": "Women's Salwar Suit",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e2/Schoolgirls_in_Shalwar_Kameez%2C_Abbotabad_Pakistan_-_UK_International_Development.jpg/330px-Schoolgirls_in_Shalwar_Kameez%2C_Abbotabad_Pakistan_-_UK_International_Development.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "id": "ea313054-806c-4bb2-b27b-8f3d1a2bb9ae",
+    "shop": "Bharat Clothing & Apparel",
+    "name": "Women's Dress",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Afternoon_ensemble_MET_63.212a-b_CP4.jpg/330px-Afternoon_ensemble_MET_63.212a-b_CP4.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "id": "8b613f8c-f7bd-4908-b142-84bd71a63e1f",
+    "shop": "Bharat Clothing & Apparel",
+    "name": "Women's Leggings",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bc/Bobbi_444_%288425519757%29.jpg/330px-Bobbi_444_%288425519757%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "id": "f8afa1b0-6345-4dfa-bc9e-5878968faedf",
+    "shop": "Bharat Clothing & Apparel",
+    "name": "Kids T-Shirt",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Leipzig2012.jpg/330px-Leipzig2012.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "id": "f8e8a009-6d79-4783-8795-1e0ad293dafc",
+    "shop": "Bharat Clothing & Apparel",
+    "name": "Kids Frock",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fd/Children_dancing.jpg/330px-Children_dancing.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "id": "821829fa-0ea7-414d-8a2b-505fdf1f156e",
+    "shop": "Bharat Clothing & Apparel",
+    "name": "Kids Shorts",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4a/DSCF1092_A_brightly_lit_market_stall_at_night_displaying_rows_of_denim_skirts_and_shorts_on_mannequins_and_hangers.jpg/960px-DSCF1092_A_brightly_lit_market_stall_at_night_displaying_rows_of_denim_skirts_and_shorts_on_mannequins_and_hangers.jpg"
+  },
+  {
+    "id": "847f36b9-594b-49a1-a458-cbbfe250cef0",
+    "shop": "Bharat Clothing & Apparel",
+    "name": "Kids School Uniform Set",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a3/Students_of_Nan_Hua_High_School%2C_Singapore%2C_in_the_school_hall_-_20060127.jpg/330px-Students_of_Nan_Hua_High_School%2C_Singapore%2C_in_the_school_hall_-_20060127.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "id": "b4a002c1-8a86-4d34-9f7b-6046b75160fc",
+    "shop": "Bharat Clothing & Apparel",
+    "name": "Kids Jacket",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Jacket2-1.jpg/330px-Jacket2-1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "id": "15e59bd3-63e8-42ca-946b-8d5cfbf61b3a",
+    "shop": "Bharat Clothing & Apparel",
+    "name": "Men's Vest",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e4/T_in_blue_undershirt_with_sleeves_%281_November_2008%29.jpg/330px-T_in_blue_undershirt_with_sleeves_%281_November_2008%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "id": "1165bd6f-a6a1-4fa9-95a1-6bfb8e8e317b",
+    "shop": "Bharat Clothing & Apparel",
+    "name": "Men's Boxers",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4b/BoxerShorts-20070901.jpg/330px-BoxerShorts-20070901.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "id": "20a25305-1b44-4352-8746-c21adf2dbcbd",
+    "shop": "Bharat Clothing & Apparel",
+    "name": "Women's Nightwear Set",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/11/Shadowline_nightgown_ivory.jpg/330px-Shadowline_nightgown_ivory.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "id": "4ef71164-aaa3-4971-a5a4-47be04f3bad1",
+    "shop": "Bharat Clothing & Apparel",
+    "name": "Women's Bra",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/94/Modern_bra_fullcup.jpg/330px-Modern_bra_fullcup.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "id": "9d34c834-ad16-4be0-a9e0-877875d072d9",
+    "shop": "Bharat Clothing & Apparel",
+    "name": "Kids Innerwear Set",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b2/Boxer_002.jpg/330px-Boxer_002.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "id": "f6d5a141-6120-498e-a4ce-a9728e7446a9",
+    "shop": "Bharat Clothing & Apparel",
+    "name": "Men's Sports Shoes",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/59/Air_Jordan_1_Banned.jpg/330px-Air_Jordan_1_Banned.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "id": "ce088710-c0e6-4c30-a3fa-27af20c6d3f2",
+    "shop": "Bharat Clothing & Apparel",
+    "name": "Women's Sandals",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/42/Men%27s_size_10_Sandals.jpg/330px-Men%27s_size_10_Sandals.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "id": "453b0b19-b7c7-4647-a82b-66646a5f50f5",
+    "shop": "Bharat Clothing & Apparel",
+    "name": "Kids Shoes",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/00/Skor_fr%C3%A5n_1700-_till_1960-talet_-_Nordiska_Museet_-_NMA.0056302.jpg/330px-Skor_fr%C3%A5n_1700-_till_1960-talet_-_Nordiska_Museet_-_NMA.0056302.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "id": "d8230872-8517-49d3-bced-16ab3c4c2de6",
+    "shop": "Bharat Clothing & Apparel",
+    "name": "Men's Formal Shoes",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9e/Dress_shoes.jpg/330px-Dress_shoes.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "id": "6ef201c9-2955-450e-8c82-c2a4b0f3180c",
+    "shop": "Bharat Clothing & Apparel",
+    "name": "Women's Heels",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/93/High-heeled_shoes_on_display_in_Huangpu%2C_Shanghai_%2820180211145140%29.jpg/330px-High-heeled_shoes_on_display_in_Huangpu%2C_Shanghai_%2820180211145140%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "id": "cd89733d-799b-4e5b-adb6-18fe37ee017a",
+    "shop": "Bharat Clothing & Apparel",
+    "name": "Flip Flops",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/Flip_flops.jpg/330px-Flip_flops.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "id": "4e603305-aeae-49b5-bd25-50d76875c0bc",
+    "shop": "Bharat Clothing & Apparel",
+    "name": "Leather Belt",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/18/Germany_Belt-and-Buckle-02.jpg/330px-Germany_Belt-and-Buckle-02.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "id": "d6f9d18e-50cd-4e1f-938f-dcab01592eb1",
+    "shop": "Bharat Clothing & Apparel",
+    "name": "Wallet",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3c/WalletMpegMan.jpg/330px-WalletMpegMan.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "id": "f32b40f2-acb2-4bca-8cbf-9c0c91754e39",
+    "shop": "Bharat Clothing & Apparel",
+    "name": "Handbag",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/Mi%27kmaq_porcupine_quill_purse_%2840412695490%29.jpg/330px-Mi%27kmaq_porcupine_quill_purse_%2840412695490%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "id": "b9ea0610-63f4-479f-bf86-dacf38c9084a",
+    "shop": "Bharat Clothing & Apparel",
+    "name": "Sunglasses",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Allef_Vinicius_2016-10-20_%28Unsplash%29_%28cropped%29.jpg/330px-Allef_Vinicius_2016-10-20_%28Unsplash%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "id": "10741165-118e-45aa-9179-f8644e44a27e",
+    "shop": "Bharat Clothing & Apparel",
+    "name": "Wrist Watch",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cd/Casio_OCEANUS_OCW-S1350PC-1AJR_01.JPG/330px-Casio_OCEANUS_OCW-S1350PC-1AJR_01.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  {
+    "id": "06d433a4-175d-4de8-9450-5622629ee84c",
+    "shop": "Bharat Clothing & Apparel",
+    "name": "Scarf / Stole",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/90/100%25_Kaschmir_Wolle_vonk_kaschmirprodukte.de.jpg/330px-100%25_Kaschmir_Wolle_vonk_kaschmirprodukte.de.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  }
+]

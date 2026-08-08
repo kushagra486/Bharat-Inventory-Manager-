@@ -1415,5 +1415,1056 @@
       "pack": "50 pieces box",
       "price": 35
     }
+  ],
+  "Shop 6 Inventory": [
+    {
+      "category": "Medicines - OTC",
+      "code": "PH-MD-001",
+      "name": "Paracetamol Tablets",
+      "pack": "strip of 10",
+      "price": 30
+    },
+    {
+      "category": "Medicines - OTC",
+      "code": "PH-MD-002",
+      "name": "Cough Syrup",
+      "pack": "100 ml bottle",
+      "price": 85
+    },
+    {
+      "category": "Medicines - OTC",
+      "code": "PH-MD-003",
+      "name": "Antacid Tablets",
+      "pack": "strip of 10",
+      "price": 25
+    },
+    {
+      "category": "Medicines - OTC",
+      "code": "PH-MD-004",
+      "name": "ORS Sachet",
+      "pack": "1 sachet",
+      "price": 20
+    },
+    {
+      "category": "Medicines - OTC",
+      "code": "PH-MD-005",
+      "name": "Antiseptic Liquid",
+      "pack": "100 ml bottle",
+      "price": 65
+    },
+    {
+      "category": "Medicines - OTC",
+      "code": "PH-MD-006",
+      "name": "Pain Relief Spray",
+      "pack": "100 ml can",
+      "price": 90
+    },
+    {
+      "category": "Medicines - OTC",
+      "code": "PH-MD-007",
+      "name": "Multivitamin Tablets",
+      "pack": "strip of 15",
+      "price": 120
+    },
+    {
+      "category": "Medicines - OTC",
+      "code": "PH-MD-008",
+      "name": "Cold & Flu Tablets",
+      "pack": "strip of 10",
+      "price": 45
+    },
+    {
+      "category": "Medicines - OTC",
+      "code": "PH-MD-009",
+      "name": "Digestive Tablets",
+      "pack": "strip of 10",
+      "price": 35
+    },
+    {
+      "category": "Medicines - OTC",
+      "code": "PH-MD-010",
+      "name": "Allergy Relief Tablets",
+      "pack": "strip of 10",
+      "price": 55
+    },
+    {
+      "category": "Health Supplements",
+      "code": "PH-HS-001",
+      "name": "Vitamin C Tablets",
+      "pack": "strip of 20",
+      "price": 150
+    },
+    {
+      "category": "Health Supplements",
+      "code": "PH-HS-002",
+      "name": "Whey Protein Powder",
+      "pack": "500 g jar",
+      "price": 899
+    },
+    {
+      "category": "Health Supplements",
+      "code": "PH-HS-003",
+      "name": "Calcium Tablets",
+      "pack": "strip of 15",
+      "price": 180
+    },
+    {
+      "category": "Health Supplements",
+      "code": "PH-HS-004",
+      "name": "Immunity Booster Syrup",
+      "pack": "200 ml bottle",
+      "price": 220
+    },
+    {
+      "category": "Health Supplements",
+      "code": "PH-HS-005",
+      "name": "Multivitamin Syrup",
+      "pack": "200 ml bottle",
+      "price": 190
+    },
+    {
+      "category": "Health Supplements",
+      "code": "PH-HS-006",
+      "name": "Fish Oil Capsules",
+      "pack": "bottle of 60",
+      "price": 350
+    },
+    {
+      "category": "First Aid",
+      "code": "PH-FA-001",
+      "name": "Adhesive Bandages",
+      "pack": "box of 40",
+      "price": 40
+    },
+    {
+      "category": "First Aid",
+      "code": "PH-FA-002",
+      "name": "Cotton Roll",
+      "pack": "50 g roll",
+      "price": 35
+    },
+    {
+      "category": "First Aid",
+      "code": "PH-FA-003",
+      "name": "Antiseptic Cream",
+      "pack": "20 g tube",
+      "price": 60
+    },
+    {
+      "category": "First Aid",
+      "code": "PH-FA-004",
+      "name": "Crepe Bandage",
+      "pack": "1 roll",
+      "price": 55
+    },
+    {
+      "category": "First Aid",
+      "code": "PH-FA-005",
+      "name": "Digital Thermometer",
+      "pack": "1 piece",
+      "price": 150
+    },
+    {
+      "category": "First Aid",
+      "code": "PH-FA-006",
+      "name": "Hand Sanitizer",
+      "pack": "200 ml bottle",
+      "price": 80
+    },
+    {
+      "category": "First Aid",
+      "code": "PH-FA-007",
+      "name": "Face Masks",
+      "pack": "box of 50",
+      "price": 199
+    },
+    {
+      "category": "First Aid",
+      "code": "PH-FA-008",
+      "name": "Gauze Pads",
+      "pack": "pack of 10",
+      "price": 45
+    },
+    {
+      "category": "Baby & Mother Care",
+      "code": "PH-BM-001",
+      "name": "Baby Rash Cream",
+      "pack": "50 g tube",
+      "price": 110
+    },
+    {
+      "category": "Baby & Mother Care",
+      "code": "PH-BM-002",
+      "name": "Gripe Water",
+      "pack": "130 ml bottle",
+      "price": 90
+    },
+    {
+      "category": "Baby & Mother Care",
+      "code": "PH-BM-003",
+      "name": "Pregnancy Test Kit",
+      "pack": "1 kit",
+      "price": 60
+    },
+    {
+      "category": "Baby & Mother Care",
+      "code": "PH-BM-004",
+      "name": "Nutrition Drink Powder",
+      "pack": "450 g tin",
+      "price": 320
+    },
+    {
+      "category": "Personal Health Devices",
+      "code": "PH-PD-001",
+      "name": "Digital Blood Pressure Monitor",
+      "pack": "1 piece",
+      "price": 1499
+    },
+    {
+      "category": "Personal Health Devices",
+      "code": "PH-PD-002",
+      "name": "Glucometer",
+      "pack": "1 device",
+      "price": 899
+    },
+    {
+      "category": "Personal Health Devices",
+      "code": "PH-PD-003",
+      "name": "Nebulizer Machine",
+      "pack": "1 piece",
+      "price": 1299
+    },
+    {
+      "category": "Personal Health Devices",
+      "code": "PH-PD-004",
+      "name": "Digital Weighing Scale",
+      "pack": "1 piece",
+      "price": 599
+    },
+    {
+      "category": "Personal Health Devices",
+      "code": "PH-PD-005",
+      "name": "Pulse Oximeter",
+      "pack": "1 piece",
+      "price": 799
+    },
+    {
+      "category": "Ayurvedic & Herbal",
+      "code": "PH-AH-001",
+      "name": "Chyawanprash",
+      "pack": "1 kg jar",
+      "price": 350
+    },
+    {
+      "category": "Ayurvedic & Herbal",
+      "code": "PH-AH-002",
+      "name": "Herbal Immunity Tablets",
+      "pack": "strip of 15",
+      "price": 180
+    },
+    {
+      "category": "Ayurvedic & Herbal",
+      "code": "PH-AH-003",
+      "name": "Ayurvedic Cough Syrup",
+      "pack": "100 ml bottle",
+      "price": 95
+    },
+    {
+      "category": "Ayurvedic & Herbal",
+      "code": "PH-AH-004",
+      "name": "Herbal Hair Oil",
+      "pack": "200 ml bottle",
+      "price": 150
+    },
+    {
+      "category": "Ayurvedic & Herbal",
+      "code": "PH-AH-005",
+      "name": "Aloe Vera Gel",
+      "pack": "150 ml tube",
+      "price": 120
+    }
+  ],
+  "Shop 7 Inventory": [
+    {
+      "category": "Breads & Buns",
+      "code": "BK-BB-001",
+      "name": "White Bread Loaf",
+      "pack": "400 g loaf",
+      "price": 45
+    },
+    {
+      "category": "Breads & Buns",
+      "code": "BK-BB-002",
+      "name": "Brown Bread Loaf",
+      "pack": "400 g loaf",
+      "price": 55
+    },
+    {
+      "category": "Breads & Buns",
+      "code": "BK-BB-003",
+      "name": "Burger Buns",
+      "pack": "pack of 4",
+      "price": 40
+    },
+    {
+      "category": "Breads & Buns",
+      "code": "BK-BB-004",
+      "name": "Pav",
+      "pack": "pack of 6",
+      "price": 30
+    },
+    {
+      "category": "Breads & Buns",
+      "code": "BK-BB-005",
+      "name": "Garlic Bread",
+      "pack": "250 g pack",
+      "price": 70
+    },
+    {
+      "category": "Breads & Buns",
+      "code": "BK-BB-006",
+      "name": "Multigrain Bread",
+      "pack": "400 g loaf",
+      "price": 65
+    },
+    {
+      "category": "Cakes & Pastries",
+      "code": "BK-CP-001",
+      "name": "Chocolate Cake",
+      "pack": "500 g box",
+      "price": 450
+    },
+    {
+      "category": "Cakes & Pastries",
+      "code": "BK-CP-002",
+      "name": "Black Forest Pastry",
+      "pack": "1 piece",
+      "price": 65
+    },
+    {
+      "category": "Cakes & Pastries",
+      "code": "BK-CP-003",
+      "name": "Red Velvet Cupcake",
+      "pack": "1 piece",
+      "price": 60
+    },
+    {
+      "category": "Cakes & Pastries",
+      "code": "BK-CP-004",
+      "name": "Vanilla Sponge Cake",
+      "pack": "500 g box",
+      "price": 380
+    },
+    {
+      "category": "Cakes & Pastries",
+      "code": "BK-CP-005",
+      "name": "Pineapple Pastry",
+      "pack": "1 piece",
+      "price": 60
+    },
+    {
+      "category": "Cakes & Pastries",
+      "code": "BK-CP-006",
+      "name": "Fruit Cake",
+      "pack": "500 g box",
+      "price": 420
+    },
+    {
+      "category": "Cakes & Pastries",
+      "code": "BK-CP-007",
+      "name": "Donut",
+      "pack": "1 piece",
+      "price": 45
+    },
+    {
+      "category": "Cookies & Biscuits",
+      "code": "BK-CB-001",
+      "name": "Butter Cookies",
+      "pack": "250 g box",
+      "price": 120
+    },
+    {
+      "category": "Cookies & Biscuits",
+      "code": "BK-CB-002",
+      "name": "Chocolate Chip Cookies",
+      "pack": "200 g box",
+      "price": 110
+    },
+    {
+      "category": "Cookies & Biscuits",
+      "code": "BK-CB-003",
+      "name": "Cream Biscuits",
+      "pack": "1 pack",
+      "price": 40
+    },
+    {
+      "category": "Cookies & Biscuits",
+      "code": "BK-CB-004",
+      "name": "Digestive Biscuits",
+      "pack": "1 pack",
+      "price": 55
+    },
+    {
+      "category": "Cookies & Biscuits",
+      "code": "BK-CB-005",
+      "name": "Nankhatai",
+      "pack": "250 g box",
+      "price": 90
+    },
+    {
+      "category": "Indian Sweets",
+      "code": "BK-IS-001",
+      "name": "Kaju Katli",
+      "pack": "250 g box",
+      "price": 350
+    },
+    {
+      "category": "Indian Sweets",
+      "code": "BK-IS-002",
+      "name": "Gulab Jamun",
+      "pack": "500 g box",
+      "price": 220
+    },
+    {
+      "category": "Indian Sweets",
+      "code": "BK-IS-003",
+      "name": "Rasgulla",
+      "pack": "500 g box",
+      "price": 200
+    },
+    {
+      "category": "Indian Sweets",
+      "code": "BK-IS-004",
+      "name": "Motichoor Ladoo",
+      "pack": "500 g box",
+      "price": 260
+    },
+    {
+      "category": "Indian Sweets",
+      "code": "BK-IS-005",
+      "name": "Assorted Barfi",
+      "pack": "250 g box",
+      "price": 240
+    },
+    {
+      "category": "Indian Sweets",
+      "code": "BK-IS-006",
+      "name": "Soan Papdi",
+      "pack": "250 g box",
+      "price": 130
+    },
+    {
+      "category": "Indian Sweets",
+      "code": "BK-IS-007",
+      "name": "Jalebi",
+      "pack": "250 g box",
+      "price": 150
+    },
+    {
+      "category": "Namkeen & Savouries",
+      "code": "BK-NS-001",
+      "name": "Samosa",
+      "pack": "pack of 4",
+      "price": 60
+    },
+    {
+      "category": "Namkeen & Savouries",
+      "code": "BK-NS-002",
+      "name": "Kachori",
+      "pack": "pack of 4",
+      "price": 70
+    },
+    {
+      "category": "Namkeen & Savouries",
+      "code": "BK-NS-003",
+      "name": "Mathri",
+      "pack": "250 g pack",
+      "price": 90
+    },
+    {
+      "category": "Namkeen & Savouries",
+      "code": "BK-NS-004",
+      "name": "Sev Namkeen",
+      "pack": "200 g pack",
+      "price": 80
+    },
+    {
+      "category": "Namkeen & Savouries",
+      "code": "BK-NS-005",
+      "name": "Bhujia",
+      "pack": "200 g pack",
+      "price": 85
+    },
+    {
+      "category": "Beverages",
+      "code": "BK-BV-001",
+      "name": "Fresh Fruit Juice",
+      "pack": "300 ml bottle",
+      "price": 60
+    },
+    {
+      "category": "Beverages",
+      "code": "BK-BV-002",
+      "name": "Milkshake",
+      "pack": "300 ml cup",
+      "price": 80
+    },
+    {
+      "category": "Beverages",
+      "code": "BK-BV-003",
+      "name": "Iced Tea",
+      "pack": "300 ml cup",
+      "price": 50
+    },
+    {
+      "category": "Beverages",
+      "code": "BK-BV-004",
+      "name": "Cold Coffee",
+      "pack": "300 ml cup",
+      "price": 90
+    },
+    {
+      "category": "Beverages",
+      "code": "BK-BV-005",
+      "name": "Lassi",
+      "pack": "300 ml glass",
+      "price": 55
+    }
+  ],
+  "Shop 8 Inventory": [
+    {
+      "category": "Hand Tools",
+      "code": "HW-HT-001",
+      "name": "Claw Hammer",
+      "pack": "1 piece",
+      "price": 220
+    },
+    {
+      "category": "Hand Tools",
+      "code": "HW-HT-002",
+      "name": "Screwdriver Set",
+      "pack": "set of 6",
+      "price": 250
+    },
+    {
+      "category": "Hand Tools",
+      "code": "HW-HT-003",
+      "name": "Measuring Tape",
+      "pack": "5 m",
+      "price": 90
+    },
+    {
+      "category": "Hand Tools",
+      "code": "HW-HT-004",
+      "name": "Pliers",
+      "pack": "1 piece",
+      "price": 150
+    },
+    {
+      "category": "Hand Tools",
+      "code": "HW-HT-005",
+      "name": "Adjustable Wrench",
+      "pack": "1 piece",
+      "price": 180
+    },
+    {
+      "category": "Hand Tools",
+      "code": "HW-HT-006",
+      "name": "Hand Saw",
+      "pack": "1 piece",
+      "price": 220
+    },
+    {
+      "category": "Hand Tools",
+      "code": "HW-HT-007",
+      "name": "Spirit Level",
+      "pack": "1 piece",
+      "price": 200
+    },
+    {
+      "category": "Hand Tools",
+      "code": "HW-HT-008",
+      "name": "Hacksaw with Blade",
+      "pack": "1 piece",
+      "price": 160
+    },
+    {
+      "category": "Fasteners & Fittings",
+      "code": "HW-FF-001",
+      "name": "Assorted Screws",
+      "pack": "pack of 100",
+      "price": 90
+    },
+    {
+      "category": "Fasteners & Fittings",
+      "code": "HW-FF-002",
+      "name": "Assorted Nails",
+      "pack": "500 g pack",
+      "price": 70
+    },
+    {
+      "category": "Fasteners & Fittings",
+      "code": "HW-FF-003",
+      "name": "Door Hinges",
+      "pack": "pair",
+      "price": 60
+    },
+    {
+      "category": "Fasteners & Fittings",
+      "code": "HW-FF-004",
+      "name": "Nuts & Bolts Set",
+      "pack": "1 set",
+      "price": 120
+    },
+    {
+      "category": "Fasteners & Fittings",
+      "code": "HW-FF-005",
+      "name": "Cabinet Handles",
+      "pack": "pair",
+      "price": 80
+    },
+    {
+      "category": "Fasteners & Fittings",
+      "code": "HW-FF-006",
+      "name": "Door Lock Set",
+      "pack": "1 set",
+      "price": 450
+    },
+    {
+      "category": "Plumbing Supplies",
+      "code": "HW-PL-001",
+      "name": "PVC Pipe",
+      "pack": "3 m length",
+      "price": 180
+    },
+    {
+      "category": "Plumbing Supplies",
+      "code": "HW-PL-002",
+      "name": "Pipe Fittings Set",
+      "pack": "1 set",
+      "price": 150
+    },
+    {
+      "category": "Plumbing Supplies",
+      "code": "HW-PL-003",
+      "name": "Bathroom Tap",
+      "pack": "1 piece",
+      "price": 350
+    },
+    {
+      "category": "Plumbing Supplies",
+      "code": "HW-PL-004",
+      "name": "Shower Head",
+      "pack": "1 piece",
+      "price": 400
+    },
+    {
+      "category": "Plumbing Supplies",
+      "code": "HW-PL-005",
+      "name": "Flexible Hose Pipe",
+      "pack": "1.5 m",
+      "price": 120
+    },
+    {
+      "category": "Plumbing Supplies",
+      "code": "HW-PL-006",
+      "name": "Plastic Bucket",
+      "pack": "20 L",
+      "price": 180
+    },
+    {
+      "category": "Plumbing Supplies",
+      "code": "HW-PL-007",
+      "name": "Plumber's Tape",
+      "pack": "1 roll",
+      "price": 25
+    },
+    {
+      "category": "Electrical Supplies",
+      "code": "HW-ES-001",
+      "name": "Electrical Wire Coil",
+      "pack": "90 m coil",
+      "price": 950
+    },
+    {
+      "category": "Electrical Supplies",
+      "code": "HW-ES-002",
+      "name": "Switch Board with Switches",
+      "pack": "1 piece",
+      "price": 220
+    },
+    {
+      "category": "Electrical Supplies",
+      "code": "HW-ES-003",
+      "name": "MCB Circuit Breaker",
+      "pack": "1 piece",
+      "price": 180
+    },
+    {
+      "category": "Electrical Supplies",
+      "code": "HW-ES-004",
+      "name": "Extension Cord",
+      "pack": "5 m",
+      "price": 350
+    },
+    {
+      "category": "Electrical Supplies",
+      "code": "HW-ES-005",
+      "name": "LED Tube Light",
+      "pack": "1 piece",
+      "price": 320
+    },
+    {
+      "category": "Electrical Supplies",
+      "code": "HW-ES-006",
+      "name": "Electrical Tape",
+      "pack": "1 roll",
+      "price": 25
+    },
+    {
+      "category": "Electrical Supplies",
+      "code": "HW-ES-007",
+      "name": "Multi-plug Socket",
+      "pack": "1 piece",
+      "price": 150
+    },
+    {
+      "category": "Paints & Finishes",
+      "code": "HW-PF-001",
+      "name": "Wall Emulsion Paint",
+      "pack": "1 L can",
+      "price": 320
+    },
+    {
+      "category": "Paints & Finishes",
+      "code": "HW-PF-002",
+      "name": "Enamel Paint",
+      "pack": "1 L can",
+      "price": 280
+    },
+    {
+      "category": "Paints & Finishes",
+      "code": "HW-PF-003",
+      "name": "Paint Brush Set",
+      "pack": "set of 3",
+      "price": 150
+    },
+    {
+      "category": "Paints & Finishes",
+      "code": "HW-PF-004",
+      "name": "Paint Roller",
+      "pack": "1 piece",
+      "price": 120
+    },
+    {
+      "category": "Paints & Finishes",
+      "code": "HW-PF-005",
+      "name": "Wood Varnish",
+      "pack": "500 ml can",
+      "price": 220
+    },
+    {
+      "category": "Paints & Finishes",
+      "code": "HW-PF-006",
+      "name": "Wall Putty",
+      "pack": "1 kg pack",
+      "price": 90
+    },
+    {
+      "category": "Paints & Finishes",
+      "code": "HW-PF-007",
+      "name": "Primer",
+      "pack": "1 L can",
+      "price": 250
+    },
+    {
+      "category": "Home Essentials",
+      "code": "HW-HE-001",
+      "name": "Door Mat",
+      "pack": "1 piece",
+      "price": 150
+    },
+    {
+      "category": "Home Essentials",
+      "code": "HW-HE-002",
+      "name": "Broom",
+      "pack": "1 piece",
+      "price": 60
+    },
+    {
+      "category": "Home Essentials",
+      "code": "HW-HE-003",
+      "name": "Mop with Bucket",
+      "pack": "1 set",
+      "price": 350
+    },
+    {
+      "category": "Home Essentials",
+      "code": "HW-HE-004",
+      "name": "Plastic Dustbin",
+      "pack": "20 L",
+      "price": 250
+    },
+    {
+      "category": "Home Essentials",
+      "code": "HW-HE-005",
+      "name": "Extension Ladder",
+      "pack": "6 ft",
+      "price": 1800
+    }
+  ],
+  "Shop 9 Inventory": [
+    {
+      "category": "Men's Wear",
+      "code": "CL-MW-001",
+      "name": "Men's Cotton T-Shirt",
+      "pack": "1 piece",
+      "price": 349
+    },
+    {
+      "category": "Men's Wear",
+      "code": "CL-MW-002",
+      "name": "Men's Formal Shirt",
+      "pack": "1 piece",
+      "price": 599
+    },
+    {
+      "category": "Men's Wear",
+      "code": "CL-MW-003",
+      "name": "Men's Jeans",
+      "pack": "1 piece",
+      "price": 899
+    },
+    {
+      "category": "Men's Wear",
+      "code": "CL-MW-004",
+      "name": "Men's Kurta",
+      "pack": "1 piece",
+      "price": 750
+    },
+    {
+      "category": "Men's Wear",
+      "code": "CL-MW-005",
+      "name": "Men's Formal Trousers",
+      "pack": "1 piece",
+      "price": 699
+    },
+    {
+      "category": "Men's Wear",
+      "code": "CL-MW-006",
+      "name": "Men's Jacket",
+      "pack": "1 piece",
+      "price": 1299
+    },
+    {
+      "category": "Men's Wear",
+      "code": "CL-MW-007",
+      "name": "Men's Shorts",
+      "pack": "1 piece",
+      "price": 399
+    },
+    {
+      "category": "Women's Wear",
+      "code": "CL-WW-001",
+      "name": "Women's Kurti",
+      "pack": "1 piece",
+      "price": 549
+    },
+    {
+      "category": "Women's Wear",
+      "code": "CL-WW-002",
+      "name": "Women's Saree",
+      "pack": "1 piece",
+      "price": 1299
+    },
+    {
+      "category": "Women's Wear",
+      "code": "CL-WW-003",
+      "name": "Women's Jeans",
+      "pack": "1 piece",
+      "price": 899
+    },
+    {
+      "category": "Women's Wear",
+      "code": "CL-WW-004",
+      "name": "Women's Top",
+      "pack": "1 piece",
+      "price": 399
+    },
+    {
+      "category": "Women's Wear",
+      "code": "CL-WW-005",
+      "name": "Women's Salwar Suit",
+      "pack": "1 set",
+      "price": 1499
+    },
+    {
+      "category": "Women's Wear",
+      "code": "CL-WW-006",
+      "name": "Women's Dress",
+      "pack": "1 piece",
+      "price": 799
+    },
+    {
+      "category": "Women's Wear",
+      "code": "CL-WW-007",
+      "name": "Women's Leggings",
+      "pack": "1 piece",
+      "price": 349
+    },
+    {
+      "category": "Kids Wear",
+      "code": "CL-KW-001",
+      "name": "Kids T-Shirt",
+      "pack": "1 piece",
+      "price": 249
+    },
+    {
+      "category": "Kids Wear",
+      "code": "CL-KW-002",
+      "name": "Kids Frock",
+      "pack": "1 piece",
+      "price": 449
+    },
+    {
+      "category": "Kids Wear",
+      "code": "CL-KW-003",
+      "name": "Kids Shorts",
+      "pack": "1 piece",
+      "price": 199
+    },
+    {
+      "category": "Kids Wear",
+      "code": "CL-KW-004",
+      "name": "Kids School Uniform Set",
+      "pack": "1 set",
+      "price": 599
+    },
+    {
+      "category": "Kids Wear",
+      "code": "CL-KW-005",
+      "name": "Kids Jacket",
+      "pack": "1 piece",
+      "price": 599
+    },
+    {
+      "category": "Innerwear & Sleepwear",
+      "code": "CL-IW-001",
+      "name": "Men's Vest",
+      "pack": "pack of 3",
+      "price": 299
+    },
+    {
+      "category": "Innerwear & Sleepwear",
+      "code": "CL-IW-002",
+      "name": "Men's Boxers",
+      "pack": "pack of 3",
+      "price": 399
+    },
+    {
+      "category": "Innerwear & Sleepwear",
+      "code": "CL-IW-003",
+      "name": "Women's Nightwear Set",
+      "pack": "1 set",
+      "price": 599
+    },
+    {
+      "category": "Innerwear & Sleepwear",
+      "code": "CL-IW-004",
+      "name": "Women's Bra",
+      "pack": "1 piece",
+      "price": 399
+    },
+    {
+      "category": "Innerwear & Sleepwear",
+      "code": "CL-IW-005",
+      "name": "Kids Innerwear Set",
+      "pack": "pack of 3",
+      "price": 249
+    },
+    {
+      "category": "Footwear",
+      "code": "CL-FW-001",
+      "name": "Men's Sports Shoes",
+      "pack": "1 pair",
+      "price": 1499
+    },
+    {
+      "category": "Footwear",
+      "code": "CL-FW-002",
+      "name": "Women's Sandals",
+      "pack": "1 pair",
+      "price": 799
+    },
+    {
+      "category": "Footwear",
+      "code": "CL-FW-003",
+      "name": "Kids Shoes",
+      "pack": "1 pair",
+      "price": 699
+    },
+    {
+      "category": "Footwear",
+      "code": "CL-FW-004",
+      "name": "Men's Formal Shoes",
+      "pack": "1 pair",
+      "price": 1799
+    },
+    {
+      "category": "Footwear",
+      "code": "CL-FW-005",
+      "name": "Women's Heels",
+      "pack": "1 pair",
+      "price": 999
+    },
+    {
+      "category": "Footwear",
+      "code": "CL-FW-006",
+      "name": "Flip Flops",
+      "pack": "1 pair",
+      "price": 199
+    },
+    {
+      "category": "Accessories",
+      "code": "CL-AC-001",
+      "name": "Leather Belt",
+      "pack": "1 piece",
+      "price": 399
+    },
+    {
+      "category": "Accessories",
+      "code": "CL-AC-002",
+      "name": "Wallet",
+      "pack": "1 piece",
+      "price": 349
+    },
+    {
+      "category": "Accessories",
+      "code": "CL-AC-003",
+      "name": "Handbag",
+      "pack": "1 piece",
+      "price": 899
+    },
+    {
+      "category": "Accessories",
+      "code": "CL-AC-004",
+      "name": "Sunglasses",
+      "pack": "1 piece",
+      "price": 499
+    },
+    {
+      "category": "Accessories",
+      "code": "CL-AC-005",
+      "name": "Wrist Watch",
+      "pack": "1 piece",
+      "price": 1299
+    },
+    {
+      "category": "Accessories",
+      "code": "CL-AC-006",
+      "name": "Scarf / Stole",
+      "pack": "1 piece",
+      "price": 299
+    }
   ]
 }

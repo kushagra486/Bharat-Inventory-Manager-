@@ -62,6 +62,30 @@ const CATEGORY_META = {
   "School Supplies": { icon: "🎒", color: "#34D399" },
   "Office Supplies": { icon: "📎", color: "#818CF8" },
   "Art & Craft": { icon: "🎨", color: "#FB923C" },
+  "Medicines - OTC": { icon: "💊", color: "#F87171" },
+  "Health Supplements": { icon: "🧪", color: "#34D399" },
+  "First Aid": { icon: "🩹", color: "#FB7185" },
+  "Baby & Mother Care": { icon: "🍼", color: "#F472B6" },
+  "Personal Health Devices": { icon: "🩺", color: "#60A5FA" },
+  "Ayurvedic & Herbal": { icon: "🌿", color: "#4ADE80" },
+  "Breads & Buns": { icon: "🍞", color: "#D6A75B" },
+  "Cakes & Pastries": { icon: "🍰", color: "#FB7185" },
+  "Cookies & Biscuits": { icon: "🍪", color: "#FBBF24" },
+  "Indian Sweets": { icon: "🍬", color: "#F472B6" },
+  "Namkeen & Savouries": { icon: "🥨", color: "#FB923C" },
+  Beverages: { icon: "🥤", color: "#38BDF8" },
+  "Hand Tools": { icon: "🔨", color: "#94A3B8" },
+  "Fasteners & Fittings": { icon: "🔩", color: "#818CF8" },
+  "Plumbing Supplies": { icon: "🚰", color: "#38BDF8" },
+  "Electrical Supplies": { icon: "🔌", color: "#FBBF24" },
+  "Paints & Finishes": { icon: "🎨", color: "#FB923C" },
+  "Home Essentials": { icon: "🏠", color: "#34D399" },
+  "Men's Wear": { icon: "👔", color: "#60A5FA" },
+  "Women's Wear": { icon: "👗", color: "#F472B6" },
+  "Kids Wear": { icon: "🧒", color: "#FBBF24" },
+  "Innerwear & Sleepwear": { icon: "🩲", color: "#A78BFA" },
+  Footwear: { icon: "👟", color: "#FB7185" },
+  Accessories: { icon: "👜", color: "#818CF8" },
 };
 
 const SHOPS = [
@@ -109,6 +133,42 @@ const SHOPS = [
     deliveryEstimate: "20-30 min",
     serviceArea: "Jayanagar, Bengaluru",
     imageDir: "shop5-stationery",
+  },
+  {
+    sheet: "Shop 6 Inventory",
+    email: "demo.pharmacy@bharatinventory.demo",
+    fullName: "Demo Owner - Pharmacy",
+    businessName: "Bharat Pharmacy",
+    deliveryEstimate: "15-25 min",
+    serviceArea: "Whitefield, Bengaluru",
+    imageDir: "shop6-pharmacy",
+  },
+  {
+    sheet: "Shop 7 Inventory",
+    email: "demo.bakery@bharatinventory.demo",
+    fullName: "Demo Owner - Bakery & Sweets",
+    businessName: "Bharat Bakery & Sweets",
+    deliveryEstimate: "20-30 min",
+    serviceArea: "Malleshwaram, Bengaluru",
+    imageDir: "shop7-bakery",
+  },
+  {
+    sheet: "Shop 8 Inventory",
+    email: "demo.hardware@bharatinventory.demo",
+    fullName: "Demo Owner - Hardware & Paints",
+    businessName: "Bharat Hardware & Paints",
+    deliveryEstimate: "40-60 min",
+    serviceArea: "Yeshwanthpur, Bengaluru",
+    imageDir: "shop8-hardware",
+  },
+  {
+    sheet: "Shop 9 Inventory",
+    email: "demo.clothing@bharatinventory.demo",
+    fullName: "Demo Owner - Clothing & Apparel",
+    businessName: "Bharat Clothing & Apparel",
+    deliveryEstimate: "30-45 min",
+    serviceArea: "Basavanagudi, Bengaluru",
+    imageDir: "shop9-clothing",
   },
 ];
 
@@ -204,12 +264,21 @@ async function seedShop(shop, items) {
 
 async function main() {
   const demoData = JSON.parse(await readFile(path.join(__dirname, "demo-data.json"), "utf-8"));
-  for (const shop of SHOPS) {
+  // SEED_ONLY=email1,email2 restricts the run to specific shops (by email) —
+  // use this when adding new shops so existing ones aren't wiped/reinserted.
+  const only = process.env.SEED_ONLY?.split(",").map((s) => s.trim()).filter(Boolean);
+  const shopsToSeed = only ? SHOPS.filter((s) => only.includes(s.email)) : SHOPS;
+  if (only && shopsToSeed.length !== only.length) {
+    const found = new Set(shopsToSeed.map((s) => s.email));
+    const missing = only.filter((e) => !found.has(e));
+    throw new Error(`SEED_ONLY referenced unknown email(s): ${missing.join(", ")}`);
+  }
+  for (const shop of shopsToSeed) {
     const items = demoData[shop.sheet];
     if (!items || items.length === 0) throw new Error(`No items found for ${shop.sheet} in demo-data.json`);
     await seedShop(shop, items);
   }
-  console.log("\nAll demo shops seeded. Shared demo password:", DEMO_PASSWORD);
+  console.log(`\n${shopsToSeed.length} shop(s) seeded. Shared demo password:`, DEMO_PASSWORD);
 }
 
 main().catch((err) => {

@@ -1,15 +1,16 @@
 // One-off script: fills in products.image_url for demo-shop products that
-// don't have a photo yet, using scripts/demo-product-image-map.json (product
-// id -> web-hosted image URL, curated from Wikipedia/Commons). Signs in as
-// each demo owner through the normal public auth flow and updates only its
-// own rows in place, so it never touches product ids referenced by existing
-// orders. Uses only the publishable (anon) key — every write goes through
-// RLS as the authenticated demo user, exactly like the real app does.
+// don't have a photo yet, using every scripts/demo-product-image-map*.json
+// file (product id -> web-hosted image URL, curated from Wikipedia/Commons).
+// Signs in as each demo owner through the normal public auth flow and
+// updates only its own rows in place, so it never touches product ids
+// referenced by existing orders. Uses only the publishable (anon) key —
+// every write goes through RLS as the authenticated demo user, exactly like
+// the real app does.
 //
 // Usage: node --env-file=.env.local scripts/backfill-demo-product-images.mjs
 
 import { createClient } from "@supabase/supabase-js";
-import { readFile } from "node:fs/promises";
+import { readFile, readdir } from "node:fs/promises";
 import { fileURLToPath } from "node:url";
 import path from "node:path";
 
@@ -31,9 +32,19 @@ const SHOP_EMAILS = {
   "Bharat Electronics Hub": "demo.electronics@bharatinventory.demo",
   "Bharat Beauty & Care": "demo.cosmetics@bharatinventory.demo",
   "Bharat Stationery Mart": "demo.stationery@bharatinventory.demo",
+  "Bharat Pharmacy": "demo.pharmacy@bharatinventory.demo",
+  "Bharat Bakery & Sweets": "demo.bakery@bharatinventory.demo",
+  "Bharat Hardware & Paints": "demo.hardware@bharatinventory.demo",
+  "Bharat Clothing & Apparel": "demo.clothing@bharatinventory.demo",
 };
 
-const mapping = JSON.parse(await readFile(path.join(repoRoot, "scripts", "demo-product-image-map.json"), "utf8"));
+const scriptsDir = path.join(repoRoot, "scripts");
+const mapFiles = (await readdir(scriptsDir)).filter(
+  (f) => f.startsWith("demo-product-image-map") && f.endsWith(".json"),
+);
+const mapping = (
+  await Promise.all(mapFiles.map(async (f) => JSON.parse(await readFile(path.join(scriptsDir, f), "utf8"))))
+).flat();
 
 const byShop = new Map();
 for (const row of mapping) {
