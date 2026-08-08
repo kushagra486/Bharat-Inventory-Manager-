@@ -126,66 +126,6 @@ export async function staffSignUp(
   redirect("/dashboard/sales");
 }
 
-export async function partnerSignUp(
-  _prevState: AuthState,
-  formData: FormData,
-): Promise<AuthState> {
-  const email = String(formData.get("email") ?? "");
-  const password = String(formData.get("password") ?? "");
-  const fullName = String(formData.get("fullName") ?? "").trim();
-  const phone = String(formData.get("phone") ?? "").trim();
-  const vehicleType = String(formData.get("vehicleType") ?? "bike");
-
-  if (!fullName) {
-    return { error: "Enter your name." };
-  }
-
-  const supabase = await createClient();
-  const { data, error } = await supabase.auth.signUp({
-    email,
-    password,
-    options: { data: { full_name: fullName } },
-  });
-
-  if (error) {
-    return { error: error.message };
-  }
-
-  if (!data.session || !data.user) {
-    return { message: "Check your email to confirm your account, then sign in to finish setting up." };
-  }
-
-  const { error: profileError } = await supabase.from("delivery_partners").insert({
-    id: data.user.id,
-    full_name: fullName,
-    phone: phone || null,
-    vehicle_type: vehicleType,
-  });
-
-  if (profileError) {
-    return { error: `Account created, but your partner profile couldn't be saved: ${profileError.message}` };
-  }
-
-  redirect("/delivery");
-}
-
-export async function partnerSignIn(
-  _prevState: AuthState,
-  formData: FormData,
-): Promise<AuthState> {
-  const email = String(formData.get("email") ?? "");
-  const password = String(formData.get("password") ?? "");
-
-  const supabase = await createClient();
-  const { error } = await supabase.auth.signInWithPassword({ email, password });
-
-  if (error) {
-    return { error: error.message };
-  }
-
-  redirect("/delivery");
-}
-
 export async function claimInvite(
   _prevState: AuthState,
   formData: FormData,

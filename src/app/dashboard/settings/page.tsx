@@ -69,7 +69,7 @@ export default async function SettingsPage() {
         <CardContent className="text-sm text-muted-foreground">
           Mark an order &quot;Packed&quot; in Orders and any online delivery partner can claim it from the{" "}
           <a
-            href="/delivery/signup"
+            href="/delivery"
             target="_blank"
             rel="noopener noreferrer"
             className="text-primary underline underline-offset-4"

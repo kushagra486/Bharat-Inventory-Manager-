@@ -76,28 +76,36 @@ test("a delivery partner can claim a packed order and mark it delivered", async 
   );
   const partnerPage = await partnerContext.newPage();
 
-  await partnerPage.goto("/delivery/signup");
-  await partnerPage.fill("#fullName", "E2E Test Rider");
-  await partnerPage.fill("#phone", "9999999997");
-  await partnerPage.fill("#email", testEmail("delivery-partner"));
-  await partnerPage.fill("#password", "e2e-test-password-123");
-  await partnerPage.click('button:has-text("Create account")');
+  // The Delivery Partner app is one SPA shell (like the customer app) —
+  // sign-up happens in an overlay, not a separate route.
+  await partnerPage.goto("/delivery");
+  await partnerPage.waitForTimeout(1000);
+  await partnerPage.locator('button:has-text("Become a partner")').first().click();
+  await partnerPage.fill('input[placeholder="Your name"]', "E2E Test Rider");
+  await partnerPage.fill('input[placeholder="Email address"]', testEmail("delivery-partner"));
+  await partnerPage.fill('input[placeholder="Phone number"]', "9999999997");
+  await partnerPage.fill('input[placeholder="Password"]', "e2e-test-password-123");
+  await partnerPage.click('button[type="submit"]:has-text("Create partner account")');
   await partnerPage.waitForTimeout(2500);
 
   const partnerNeedsConfirmation = await partnerPage.locator("text=Check your email").count();
   test.skip(partnerNeedsConfirmation > 0, "Email confirmation is enabled for this Supabase project.");
 
-  await partnerPage.waitForURL("**/delivery", { timeout: 10_000 });
+  await partnerPage.waitForSelector("text=Become a partner", { state: "detached", timeout: 10_000 });
 
-  // Go online to see the available-deliveries feed.
+  // Go online from the Profile tab to start seeing the available-deliveries feed.
+  await partnerPage.locator('nav button:has-text("Profile")').click();
   await partnerPage.locator('button:has-text("Go online")').click();
   await partnerPage.waitForTimeout(500);
 
+  await partnerPage.locator('nav button:has-text("Available")').click();
   await expect(partnerPage.locator(`text=${shopName}`).first()).toBeVisible({ timeout: 10_000 });
+  await expect(partnerPage.locator("text=Collect ₹80.00 cash on delivery").first()).toBeVisible();
+  await expect(partnerPage.locator(`text=${productName}`).first()).toBeVisible();
   await partnerPage.locator('button:has-text("Claim this delivery")').first().click();
   await partnerPage.waitForTimeout(1000);
 
-  await partnerPage.locator('button:has-text("My Deliveries")').click();
+  await partnerPage.locator('nav button:has-text("Deliveries")').click();
   await expect(partnerPage.locator("text=Mark delivered").first()).toBeVisible();
   await partnerPage.locator('button:has-text("Mark delivered")').first().click();
   await partnerPage.waitForTimeout(1000);

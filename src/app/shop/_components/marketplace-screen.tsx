@@ -91,7 +91,7 @@ export function MarketplaceScreen({
         )}
 
         <Link
-          href="/delivery/signup"
+          href="/delivery"
           className="mt-5 flex items-center gap-3 rounded-[18px] border border-dashed border-primary/30 bg-[#f5f3ff] p-3.5"
         >
           <span className="grid size-11 shrink-0 place-items-center rounded-[13px] bg-gradient-to-br from-[#623de6] to-[#3169f3] text-white">
