@@ -15,11 +15,13 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=for-the-badge)](./LICENSE)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=for-the-badge)](https://github.com/kushagra486/Bharat-Inventory-Manager-/pulls)
 
-**Two connected apps, one platform: an Owner Dashboard for retailers and the
-Bharat Store marketplace for their customers — sharing one live database.**
+**Three connected apps, one platform: an Owner Dashboard for retailers, the
+Bharat Store marketplace for their customers, and a Delivery Partner app for
+the riders who fulfill the orders — all sharing one live database.**
 
 **🏪 [Owner Dashboard — Live](https://bharat-inventory-manager.vercel.app)** ·
 **🛍️ [Bharat Store Marketplace — Live](https://bharat-inventory-manager.vercel.app/shop)** ·
+**🛵 [Delivery Partner App — Live](https://bharat-inventory-manager.vercel.app/delivery)** ·
 [Vision & Roadmap](./VISION.md) · [Report a bug](https://github.com/kushagra486/Bharat-Inventory-Manager-/issues)
 
 </div>
@@ -37,10 +39,11 @@ Bharat Store marketplace for their customers — sharing one live database.**
 ## 📖 Table of contents
 
 - [About](#-about)
-- [Two apps, one platform](#-two-apps-one-platform)
+- [Three apps, one platform](#-three-apps-one-platform)
 - [Vision, mission & motto](#-vision-mission--motto)
 - [Screenshots — Owner Dashboard](#-screenshots--owner-dashboard)
 - [Screenshots — Bharat Store Marketplace](#-screenshots--bharat-store-marketplace)
+- [Screenshots — Delivery Partner App](#-screenshots--delivery-partner-app)
 - [Features](#-features)
 - [Tech stack](#-tech-stack)
 - [How it works](#-how-it-works)
@@ -68,36 +71,47 @@ revenue reports computed from real transactions, and an AI assistant that
 answers questions grounded in your live inventory — all free to run on
 generous free tiers (Supabase, Vercel, Groq).
 
-## 🔗 Two apps, one platform
+## 🔗 Three apps, one platform
 
-BIM AI ships as **two connected front-ends on top of one Supabase project** —
+BIM AI ships as **three connected front-ends on top of one Supabase project** —
 they're not integrated after the fact, they *are* the same data.
 
-| | 🏪 Owner Dashboard | 🛍️ Bharat Store Marketplace |
-|---|---|---|
-| **Who it's for** | The shop owner | Their customers |
-| **URL** | `/dashboard` | `/shop` (directory) and `/shop/[ownerId]` (one shop) |
-| **What it does** | Manage products, categories, suppliers, POS checkout, orders, customers, reports, AI insights | Browse every shop in the marketplace, search across all of them with AI, cart, checkout, track orders, loyalty points |
-| **Auth** | Supabase Auth (owner account) | Supabase Auth (separate customer account, same project) |
+| | 🏪 Owner Dashboard | 🛍️ Bharat Store Marketplace | 🛵 Delivery Partner App |
+|---|---|---|---|
+| **Who it's for** | The shop owner | Their customers | Delivery riders, fleet-wide |
+| **URL** | `/dashboard` | `/shop` (directory) and `/shop/[ownerId]` (one shop) | `/delivery` |
+| **What it does** | Manage products, categories, suppliers, POS checkout, orders, customers, reports, AI insights | Browse every shop in the marketplace, search across all of them with AI, cart, checkout, track orders, loyalty points | Go online, see every shop's ready-for-pickup orders, claim one, see the product list + payment method, share live location, mark delivered |
+| **Auth** | Supabase Auth (owner account) | Supabase Auth (separate customer account, same project) | Supabase Auth (separate partner account, same project) |
 
 **How they're actually connected:**
 
 - **Same tables, not a sync job.** A customer's storefront checkout calls a
   `SECURITY DEFINER` Postgres function that writes directly into the
   `sales_orders` / `sales_order_items` tables and decrements `products.quantity`
-  — the exact rows the owner's Orders and Products pages already read. There is
-  no export/import or webhook relay between the two apps.
+  — the exact rows the owner's Orders page and the delivery partner's feed
+  already read. There is no export/import or webhook relay between the apps.
 - **Row-Level Security draws the line**, not app code: owners see and edit only
   their own inventory; customers can browse every shop's public catalog but can
-  only ever touch their own orders and profile. Both are enforced in Postgres,
-  not just hidden in the UI.
-- **Supabase Realtime pushes both directions live.** The moment a customer
+  only ever touch their own orders and profile; a delivery partner can see any
+  shop's unclaimed "packed" order plus whichever ones they've claimed, and can
+  only ever assign an order to *themselves* — a `WITH CHECK` clause in Postgres
+  blocks reassigning someone else's claim, not just app-level validation. All
+  three are enforced in Postgres, not just hidden in the UI.
+- **Supabase Realtime pushes every direction live.** The moment a customer
   places an order, the owner's dashboard shows a toast and a live pending-orders
-  badge — no refresh. The moment the owner updates an order's status, the
-  customer's Orders screen updates in place with a toast.
+  badge. The moment the owner marks it "Packed," it appears in every online
+  delivery partner's Available feed — and disappears from the others the
+  instant one of them claims it, a real race condition resolved by the
+  database, not a client-side lock. The moment the partner marks it
+  delivered, both the owner's Orders table and the customer's tracking screen
+  update in place, no refresh, no polling.
 - **The owner controls what customers see**: business name, delivery-time
   estimate, and service area are set once in Settings and shown everywhere in
   the marketplace and that shop's storefront page.
+- **Delivery is marketplace-wide, not per-shop.** A partner signs up once —
+  not per shop, no invite code — and can pick up a ready order from *any* of
+  the shops on the platform, closer to a real gig-delivery fleet than a
+  single restaurant's own rider.
 
 ## 🎯 Vision, mission & motto
 
@@ -137,6 +151,16 @@ Read the full long-term product vision, including modules not yet built
   </tr>
 </table>
 
+## 🛵 Screenshots — Delivery Partner App
+
+<table>
+  <tr>
+    <td width="33%"><img src="./docs/screenshots/delivery-home.png" alt="Delivery partner home screen with today's stats" /><p align="center"><sub>Home — today's stats and a live nudge to go online</sub></p></td>
+    <td width="33%"><img src="./docs/screenshots/delivery-signin.png" alt="Delivery partner sign-in overlay" /><p align="center"><sub>Sign in — one shared account across every shop</sub></p></td>
+    <td width="33%"><img src="./docs/screenshots/delivery-signup.png" alt="Delivery partner sign-up form with vehicle type" /><p align="center"><sub>Sign up — name, phone, vehicle, done</sub></p></td>
+  </tr>
+</table>
+
 ## ✨ Features
 
 Every module below is a **real, working feature** backed by Postgres +
@@ -158,6 +182,8 @@ Row-Level Security — not a mockup.
 | 🛍️ **Shop view** (`/shop/[ownerId]`) | One shop's mobile storefront: browse live stock, ask Bharat AI for a basket, add to cart |
 | 🛒 **Marketplace cart** | A single cart can hold items from multiple shops — checkout splits it into one real order per shop automatically |
 | 📦 **Customer orders & profile** | Order history and loyalty points aggregated across every shop the customer has bought from, live-updated when the owner changes an order's status |
+| 🛵 **Delivery Partner app** (`/delivery`) | One shared account, marketplace-wide: go online, see every shop's unclaimed "packed" orders in real time, claim one, see the product list and whether to collect cash (COD) or it's already paid online, share live location, mark delivered |
+| 🚚 **Delivery on the owner & customer side** | Once claimed, the owner's Orders table shows the partner's name and phone in place of the old manual pickup flow, and the customer's order-tracking screen shows who's delivering it with a tap-to-call link, alongside the existing live map |
 
 ## 🛠️ Tech stack
 
@@ -174,8 +200,8 @@ Row-Level Security — not a mockup.
 
 ## 🔄 How it works
 
-Both apps are one Next.js deployment talking to one Supabase project — the
-diagram below is the actual data path, not an idealized one.
+All three apps are one Next.js deployment talking to one Supabase project —
+the diagram below is the actual data path, not an idealized one.
 
 ```mermaid
 flowchart TB
@@ -187,6 +213,10 @@ flowchart TB
         MarketUI["Shop directory · Cross-shop search\nCart · Checkout · Orders · Profile"]
     end
 
+    subgraph PartnerSide["🛵 Delivery Partner App  /delivery"]
+        PartnerUI["Available feed · Claim · Deliver\nLive location · Profile"]
+    end
+
     DB[("Supabase Postgres\nRow-Level Security")]
     RT{{"Supabase Realtime"}}
     RPC["place_customer_order()\nSECURITY DEFINER"]
@@ -195,9 +225,11 @@ flowchart TB
     OwnerUI -->|"Server Actions\n(owner-scoped RLS)"| DB
     MarketUI -->|"Public read\n(products, categories, shops)"| DB
     MarketUI -->|"Checkout"| RPC --> DB
+    PartnerUI -->|"Claim / status / location\n(partner-scoped RLS,\nmarketplace-wide read)"| DB
 
     DB -->|"new order INSERT"| RT -->|"live toast + badge"| OwnerUI
     DB -->|"status UPDATE"| RT -->|"live toast"| MarketUI
+    DB -->|"packed / claimed / delivered"| RT -->|"live feed + location"| PartnerUI
 
     OwnerUI -->|"Grounded prompt"| AI
     MarketUI -->|"Grounded prompt\n(every shop's catalog)"| AI
@@ -208,8 +240,10 @@ flowchart TB
         direction LR
         A["1. Owner lists\na product"] --> B["2. Customer finds it\nin the marketplace"]
         B --> C["3. Checkout writes\na real order + decrements stock"]
-        C --> D["4. Owner sees it live\nin Orders, updates status"]
-        D --> E["5. Customer sees the\nstatus change live"]
+        C --> D["4. Owner marks it\nPacked"]
+        D --> E["5. Any online partner\nclaims it, live"]
+        E --> F["6. Partner delivers,\nshares live location"]
+        F --> G["7. Owner & customer both\nsee it delivered, live"]
     end
 ```
 
@@ -227,7 +261,10 @@ Open [http://localhost:3000](http://localhost:3000) for the **Owner Dashboard**
 — unauthenticated users are redirected to `/login`; sign up at `/signup` to
 create an owner account. Open
 [http://localhost:3000/shop](http://localhost:3000/shop) for the **Bharat
-Store Marketplace** — sign up there separately as a customer.
+Store Marketplace** — sign up there separately as a customer. Open
+[http://localhost:3000/delivery](http://localhost:3000/delivery) for the
+**Delivery Partner app** — sign up there as a rider (one account works across
+every shop, no invite code needed).
 
 ### Database setup
 
@@ -236,8 +273,11 @@ reusing the one in `.env.local.example`), run the schema in your project's
 SQL Editor. The base schema (products, categories, suppliers, auth trigger,
 seed categories) and the sales/CRM extension (customers, sales_orders,
 sales_order_items) are documented in [VISION.md](./VISION.md) and this
-project's commit history — or ask in an issue and it'll be added here as a
-proper `supabase/` migrations folder.
+project's commit history. The Delivery Partner app's schema is tracked as a
+real migration — `supabase/migrations/20260808_delivery_partners.sql` — the
+start of a proper migrations folder; run it after the base schema to get
+`delivery_partners`, `sales_orders.delivery_partner_id`, and the RLS that
+powers the marketplace-wide available-deliveries feed.
 
 ## 🔑 Environment variables
 
@@ -256,14 +296,19 @@ your own deployment, and never commit a real `GROQ_API_KEY`.
 
 ## 📦 Deployment
 
-**Vercel** (recommended, and what powers both live apps —
-[Owner Dashboard](https://bharat-inventory-manager.vercel.app) and
-[Bharat Store Marketplace](https://bharat-inventory-manager.vercel.app/shop)
+**Vercel** (recommended, and what powers all three live apps —
+[Owner Dashboard](https://bharat-inventory-manager.vercel.app),
+[Bharat Store Marketplace](https://bharat-inventory-manager.vercel.app/shop),
+and the
+[Delivery Partner app](https://bharat-inventory-manager.vercel.app/delivery)
 — from the same deployment):
 
 1. Import this repository at [vercel.com/new](https://vercel.com/new)
 2. Add the environment variables above under Project Settings
-3. Deploy — every push to `main` redeploys automatically, updating both apps
+3. Run `supabase/migrations/*.sql` against your Supabase project (see
+   [Database setup](#database-setup))
+4. Deploy — every push to `main` redeploys automatically, updating all three
+   apps
 
 **GitHub Actions** (`.github/workflows/ci.yml`) runs lint + build on every
 push and pull request against `main`.
@@ -271,8 +316,10 @@ push and pull request against `main`.
 ## 🧪 Testing
 
 A real Playwright E2E suite lives in `tests/e2e/` — signup, staff invites,
-POS checkout + invoice download, the marketplace UPI checkout, and the
-barcode scanner dialog. Every test creates its own throwaway account
+POS checkout + invoice download, the marketplace UPI checkout, the barcode
+scanner dialog, and a full delivery-partner run (owner packs an order → an
+online partner claims it → marks it delivered → the owner sees who delivered
+it). Every test creates its own throwaway account
 (`e2e-<name>-<timestamp>@example.com`) rather than touching real data.
 
 ```bash
@@ -321,12 +368,24 @@ src/
       [ownerId]/page.tsx       # Deep link into one shop within the same app
       _components/
         marketplace-app.tsx    # Root client app: auth, global cart, realtime sync
-        marketplace-screen.tsx # Shop directory screen
+        marketplace-screen.tsx # Shop directory screen (+ "become a partner" card)
         home-screen.tsx        # One shop's browsing screen
         search-screen.tsx      # Cross-shop Groq-grounded search
         cart-screen.tsx        # Cart grouped by shop, split checkout
         orders-screen.tsx, profile-screen.tsx, auth-overlay.tsx, bottom-nav.tsx
       actions.ts, ai-actions.ts  # Checkout RPC call, marketplace-wide AI search
+    delivery/                  # Delivery Partner app — one shared, marketplace-wide account
+      page.tsx                 # Renders the root client app (no server data fetch needed)
+      login/, signup/          # Thin redirects into / (auth lives in the app shell)
+      actions.ts                # claimOrder / toggleOnline server actions
+      _components/
+        delivery-partner-app.tsx  # Root client app: session, realtime order feed
+        partner-auth-overlay.tsx  # Sign-up (name/phone/vehicle) + sign-in, one form
+        home-screen.tsx           # Today's stats + "how it works" for new partners
+        available-screen.tsx      # Marketplace-wide unclaimed "packed" orders
+        deliveries-screen.tsx     # Claimed orders: in progress + completed
+        profile-screen.tsx        # Online/offline toggle + lifetime stats
+        order-card.tsx            # Shared product list / payment badge / route info
     auth-actions.ts            # signIn / signUp / signOut server actions
   components/
     app-sidebar.tsx            # Dashboard navigation
@@ -335,15 +394,18 @@ src/
     insights.ts                # Shared real-data context for AI Insights
     supabase/                  # Browser/server clients, middleware, types
   proxy.ts                     # Route protection (Next.js 16 proxy convention)
+supabase/
+  migrations/                  # Delivery Partner schema + RLS (the start of a real migrations folder)
 ```
 
 ## 🗺️ Roadmap
 
-The Owner Dashboard and the **Bharat Store** marketplace (`/shop`) are both
-built and live, connected in real time: browse every shop, add items from
-several to one cart, check out into real per-shop orders, and watch status
-updates arrive live in both apps. Beyond that, per the original product
-vision (see [VISION.md](./VISION.md) for the full list):
+The Owner Dashboard, the **Bharat Store** marketplace (`/shop`), and the
+**Delivery Partner app** (`/delivery`) are all built and live, connected in
+real time: browse every shop, add items from several to one cart, check out
+into real per-shop orders, have any online partner claim and deliver it, and
+watch status updates arrive live in all three apps. Beyond that, per the
+original product vision (see [VISION.md](./VISION.md) for the full list):
 
 - ✅ Password reset flow
 - ✅ Employee accounts with POS-only role-based permissions
@@ -355,6 +417,7 @@ vision (see [VISION.md](./VISION.md) for the full list):
 - ✅ OCR product label scanning (open-source Tesseract.js, self-hosted — no cloud OCR API)
 - ✅ Voice input for both AI chats (dashboard Ask BIM AI + storefront Bharat AI search), via the browser's built-in Web Speech API — no cloud speech service
 - ✅ Live delivery tracking for storefront orders — owner-driven status (Packed → Out for delivery → Delivered) plus optional live GPS shared from the owner's own device, shown to the customer on a free OpenStreetMap tile map, all synced in real time via the existing Realtime channel
+- ✅ A third app: **Delivery Partner** (`/delivery`) — one shared, marketplace-wide account (not per-shop, no invite code) that goes online, claims any shop's ready order via a race-safe RLS policy, sees the real product list and whether to collect cash or it's already paid online, shares live location, and marks it delivered — visible live to both the owner and the customer
 
 That's the full roadmap from [VISION.md](./VISION.md) shipped, end to end.
 
