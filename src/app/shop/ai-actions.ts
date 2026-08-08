@@ -39,14 +39,19 @@ export async function askShoppingAi(query: string): Promise<AiShoppingResult> {
   }
 
   const shopNameByOwner = new Map(
-    (profilesRes.data ?? []).map((p) => [p.id, p.business_name || p.full_name || "Local shop"]),
+    (profilesRes.data ?? [])
+      .map((p): [string, string] => [p.id, p.business_name || p.full_name || "Local shop"])
+      .filter(([, name]) => name.startsWith("Bharat ")),
   );
 
   // Group by category so the model reasons within a category instead of
   // scanning one long flat list and grabbing loosely-related items from
-  // elsewhere in the catalog to pad out a count.
+  // elsewhere in the catalog to pad out a count. Only products from the real
+  // Bharat-branded shops are eligible — this keeps test/e2e accounts out of
+  // AI search results too.
   const byCategory = new Map<string, typeof products>();
   for (const p of products) {
+    if (!shopNameByOwner.has(p.user_id)) continue;
     const cat = p.categories?.name ?? "General";
     if (!byCategory.has(cat)) byCategory.set(cat, []);
     byCategory.get(cat)!.push(p);

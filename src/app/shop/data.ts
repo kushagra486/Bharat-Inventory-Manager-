@@ -34,7 +34,11 @@ export async function getMarketplaceData() {
 
   for (const p of productsRes.data ?? []) {
     const profile = profileByOwner.get(p.user_id);
-    if (!profile) continue;
+    // Only the real Bharat-branded demo shops are browsable in the live
+    // marketplace — this keeps test/e2e accounts (e.g. "E2E Kirana ...",
+    // created by the automated test suite against production) from ever
+    // showing up as shops for real visitors, present or future.
+    if (!profile || !profile.name.startsWith("Bharat ")) continue;
 
     products.push({
       id: p.id,
