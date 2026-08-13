@@ -2,14 +2,15 @@
 
 > The Next Generation AI-Powered Inventory & Business Management Platform.
 
-This document captures the long-term product vision for BIM AI. It describes
-the full scope of the platform this project is working towards — most of it
-is **not yet implemented**. See [`README.md`](./README.md) for what currently
-exists (the Owner Dashboard MVP) and how to run it.
+This document is the long-term product vision for BIM AI **and** the
+authoritative record of how much of it is actually built. Read
+[`README.md`](./README.md) first for the live links, demo accounts, and
+feature/architecture detail on what's shipped — this file goes deeper on
+*why* the platform is shaped the way it is, and what's genuinely still ahead.
 
 ## Project vision
 
-Create a fully cloud-based, open-source AI-powered Inventory ERP for:
+Create a fully cloud-based, open-source AI-powered platform for:
 
 - Retail Shops
 - Grocery Stores
@@ -17,156 +18,208 @@ Create a fully cloud-based, open-source AI-powered Inventory ERP for:
 - Electronics Stores
 - Clothing Stores
 - Hardware Shops
+- Bakeries & Sweet Shops
 - Restaurants
 - Warehouses
 - Small Businesses
 - Wholesalers
 - Distributors
 
-Along with a customer shopping application connected in real time.
+— an owner-side ERP connected in real time to a customer shopping app and a
+marketplace-wide delivery-partner app, with no export/import or sync job
+between any of them: one Postgres database, three front doors.
 
-## Overall system
+## ✅ Current status — what's actually live
 
-```
-                       ┌──────────────────────┐
-                       │    AI Cloud Engine    │
-                       └───────────┬───────────┘
-              ┌────────────────────┼────────────────────┐
-        Owner Dashboard      Employee Portal        Customer App
-              │                    │                     │
-              └──────────────Cloud Database───────────────┘
-                    Storage + Authentication
-                    AI Recommendation
-                    Analytics + Automation
-```
+Three apps, one Next.js 16 deployment, one Supabase project, deployed on
+Vercel and reachable right now:
+
+| App | Route | Status |
+|---|---|---|
+| 🏪 Owner Dashboard | `/dashboard` | **Live.** Full ERP loop: products, categories, suppliers, customers, POS, orders, reports, AI insights, staff accounts, settings. |
+| 🛍️ Bharat Store Marketplace | `/shop` | **Live.** 9 real shops, 350+ real products, cross-shop AI search, multi-shop cart with split checkout, live order tracking, loyalty points. |
+| 🛵 Bharat Door Droppers | `/delivery` | **Live.** One shared, marketplace-wide delivery-partner account — claim any shop's ready order, race-safe, with live location sharing. |
+
+See the [Features](./README.md#-features), [Try it now — demo
+accounts](./README.md#-try-it-now--demo-accounts), [Platform
+tree](./README.md#-the-platform-tree), and [Algorithms](./README.md#-algorithms)
+sections of the README for the full breakdown of what each app does and how
+the decision logic underneath it actually works.
+
+**Also shipped, beyond the original MVP scope:** password reset, GST invoice
+PDFs, UPI payment deep-link + QR, camera barcode scanning, OCR label
+scanning (self-hosted Tesseract.js — no cloud OCR API), voice input on both
+AI chats (browser Web Speech API — no cloud speech service), real Web Push
+notifications (VAPID, no third-party sender), live delivery-tracking maps
+(free OpenStreetMap tiles), and a maintained Playwright E2E suite.
+
+**What's *not* built yet**, from the original scope below: a dedicated admin
+panel, multi-store/franchise management for owners running more than one
+physical location, native mobile apps, and most of the "AI features" list
+further down beyond AI Insights / AI chat / AI search / OCR / barcode /
+voice — demand forecasting, price optimization, fraud detection, and the
+rest are still aspirational. The [Roadmap](./README.md#-roadmap) section of
+the README tracks this precisely, split into shipped vs. next.
 
 ## Technology stack
 
-- **Frontend:** Next.js 16, React 19, TypeScript, Tailwind CSS, shadcn/ui, Framer Motion, React Query, Zustand
-- **Backend:** Supabase (Postgres, Auth, Storage)
-- **Deployment:** Vercel, with GitHub Actions for CI — free tiers initially
-- **AI:** OpenRouter API (GPT OSS, DeepSeek, Qwen, Llama, Gemma, Mistral)
-- **Charts:** Tremor, Recharts, Apache ECharts
-- **Notifications:** Novu, OneSignal
-- **Payments:** Razorpay, Stripe
-- **Maps:** OpenStreetMap
+**As actually built** (see [Tech stack](./README.md#-tech-stack) in the
+README for the definitive list):
+
+- **Frontend:** Next.js 16 (App Router, Server Actions), TypeScript, Tailwind CSS v4, shadcn/ui on Base UI
+- **Backend:** Supabase — Postgres, Row-Level Security, Auth, Realtime
+- **AI:** Groq (Llama 3.3 70B) — chosen for free-tier real-time inference speed
+- **Deployment:** Vercel (auto-deploy on push to `main`), GitHub Actions for CI + nightly E2E
+- **Maps:** OpenStreetMap tiles (free, no API key)
+- **Payments:** UPI deep-link + QR (no payment gateway integration needed)
+
+**Originally scoped, not adopted:** the earliest version of this document
+listed React Query, Zustand, Framer Motion, OpenRouter, Tremor/Recharts/
+ECharts, Novu/OneSignal, and Razorpay/Stripe as likely dependencies. None of
+those turned out to be necessary — Server Actions plus Supabase's own
+client covered data-fetching and mutation state without a query-caching
+library, native CSS transitions covered the motion the UI actually needed,
+Groq alone has been sufficient for the AI layer, and UPI deep-links avoided
+needing a payment gateway at all for a demo-scale deployment. That's a
+deliberate simplification, not a gap — reintroducing any of these is a
+Roadmap item, not a missing dependency.
 
 ## Applications
 
-1. **Owner Dashboard** — complete ERP
-2. **Employee Dashboard** — limited permissions
-3. **Customer Shopping App** — browse, buy, track orders, wishlist, AI recommendations
-4. **Admin Panel** — manage everything
+1. **Owner Dashboard** — ✅ live, full ERP for a single shop, plus staff accounts with a POS-only role
+2. **Bharat Store Marketplace** — ✅ live, the customer shopping app across every shop on the platform
+3. **Bharat Door Droppers** — ✅ live, the marketplace-wide delivery-partner app
+4. **Admin Panel** — 🔮 not built — platform-wide oversight across every shop
 
 ## Modules
 
-- **Inventory** — products, categories, brands, variants, stock, warehouses, barcode/QR, batch, expiry, suppliers
-- **Sales** — POS, online/offline orders, GST invoice, discounts, coupons, refunds
-- **Customers** — profiles, purchase history, reward points, membership, wallet, credit balance
-- **Supplier** — dashboard, purchase orders, outstanding payments, delivery status
-- **Finance** — expenses, income, cash flow, profit, tax, reports
-- **Employee** — attendance, salary, tasks, permissions, roles
-- **CRM** — leads, customer notes, follow-ups, AI CRM assistant
-- **Analytics** — daily/weekly/monthly/yearly/custom
+Marked against what's actually implemented today.
+
+- **Inventory** ✅ — products, categories, batch, expiry, suppliers, barcode/QR scanning. *Not yet: brands, variants, multi-warehouse.*
+- **Sales** ✅ — POS, online orders, GST invoice, UPI payment. *Not yet: discounts, coupons, refunds.*
+- **Customers** ✅ — profiles, purchase history, loyalty points. *Not yet: membership tiers, wallet, credit balance.*
+- **Supplier** 🟡 partial — contact management, linked to products. *Not yet: purchase orders, outstanding payments, delivery status dashboard.*
+- **Finance** 🟡 partial — revenue reports, CSV/PDF export. *Not yet: expense tracking, cash-flow statements.*
+- **Employee** 🟡 partial — staff accounts with POS-only role. *Not yet: attendance, salary, task assignment.*
+- **CRM** 🔮 not built — leads, notes, follow-ups, AI CRM assistant.
+- **Analytics** ✅ — revenue & category reports today. *Not yet: forecasting, custom date-range dashboards.*
 
 ## AI features
 
-- AI Inventory Assistant ("Which products should I restock?")
-- AI Demand Forecast
-- AI Smart Purchase (suggested order quantities)
-- AI Price Optimizer
-- AI Supplier Recommendation (price, delivery, rating)
-- AI Business Health Score
-- AI Customer Insights (loyal / inactive / high spenders)
-- AI Fraud Detection
-- AI Expense Analyzer
-- AI Voice Assistant ("Add 20 Coca-Cola bottles.")
-- AI OCR (invoice → products, GST, quantities, supplier)
-- AI Barcode Detection (phone camera)
-- AI Receipt Scanner
-- AI Chatbot (business assistant)
-- AI Marketing (WhatsApp/email/SMS/social copy)
-- AI Review Analysis
-- AI Product Description generation
-- AI Auto Translation (multi-language product names)
-- AI Image Generator (product banners)
-- AI Smart Search (natural language)
-- AI Reports ("Show me profit for last month.")
-- AI Recommendation Engine — frequently bought together, similar products, trending, personalized
+What's real today vs. still vision, listed against the original wishlist:
+
+**✅ Live:** AI Inventory Assistant (Groq-powered chat grounded in real
+stock/expiry/order data), AI Smart Search (natural-language, both dashboard
+and marketplace), AI OCR (Tesseract.js label/invoice scanning), AI Barcode
+Detection (phone camera), AI Voice Assistant (Web Speech API on both AI
+chats), AI Chatbot (the "Ask BIM AI" / "Bharat AI" assistants themselves).
+
+**🔮 Still vision, not built:** AI Demand Forecast, AI Smart Purchase
+(suggested order quantities), AI Price Optimizer, AI Supplier Recommendation,
+AI Business Health Score, AI Customer Insights segmentation, AI Fraud
+Detection, AI Expense Analyzer, AI Receipt Scanner (distinct from the label
+OCR that already exists), AI Marketing copy generation, AI Review Analysis,
+AI Product Description generation, AI Auto Translation, AI Image Generator,
+AI Recommendation Engine (frequently-bought-together / trending /
+personalized).
 
 ## Customer application
 
-Login, browse, search, categories, cart, wishlist, AI shopping assistant,
-voice search, image search, offers, coupons, wallet, order tracking, live
-inventory, notifications, ratings, reviews, loyalty points, referral system,
-subscription orders.
+**✅ Live:** login, browse, search (text + voice), categories, cart across
+multiple shops, AI shopping assistant, order tracking with live location,
+loyalty points.
+
+**🔮 Not yet:** wishlist, image search, offers/coupons, wallet, ratings &
+reviews, referral system, subscription orders.
 
 ## Design direction
 
-Glassmorphism, floating cards, animated charts, AI assistant sidebar, dark/light
-mode, command palette, dynamic widgets, Apple-inspired minimal UI, keyboard
-shortcuts.
+The shipped design is a deliberately restrained subset of the original
+mood board: a custom **"Nocturne"** dark theme for the Owner Dashboard, a
+light **"Bharat Store"** theme for the marketplace, dark/light handled per
+app rather than a single global toggle, and command-palette-style AI search
+bars on both the dashboard and marketplace. Glassmorphism, a persistent AI
+sidebar, and dynamic draggable widgets were explored in the original vision
+and deliberately not pursued — they didn't earn their complexity for a
+platform this focused.
 
 ## Security
 
-Row-Level Security (RLS), JWT authentication, MFA, API rate limiting, audit
-logs, encrypted storage, automatic backups.
+**✅ Live:** Row-Level Security on every table (the actual access-control
+boundary — see [Algorithms](./README.md#-algorithms) in the README for the
+exact policies), Supabase Auth (JWT-based), scoped Server Actions.
 
-## Database tables (target)
+**🔮 Not yet:** MFA, API rate limiting, audit logs, encrypted-at-rest
+storage beyond Supabase's own defaults, automated backup verification.
 
-users, businesses, stores, employees, customers, suppliers, products,
-product_images, categories, brands, warehouses, inventory, stock_movements,
-purchase_orders, sales_orders, invoices, payments, expenses, returns, reviews,
-loyalty_points, coupons, notifications, ai_logs, audit_logs, analytics_events.
+## Database tables (actual)
 
-## Architecture (target)
+`user_profiles`, `products`, `categories`, `suppliers`, `customers`,
+`sales_orders`, `sales_order_items`, `notification_settings`,
+`notification_logs`, `push_subscriptions`, `shop_staff`,
+`delivery_partners` — every one of these is a real table with real RLS
+policies, not a target schema. The originally-scoped `businesses`, `stores`,
+`employees` (as a full HR module), `product_images` (images live as a URL
+column on `products` instead), `brands`, `warehouses`, `inventory` (folded
+into `products.quantity`), `stock_movements`, `purchase_orders`, `invoices`
+(generated on demand from `sales_orders`, not a separate table),
+`payments`, `expenses`, `returns`, `reviews`, `coupons`, `ai_logs`,
+`audit_logs`, and `analytics_events` remain future scope.
+
+## Architecture (actual, not target)
+
+The originally-scoped microservice architecture (API Gateway, one service
+per domain, Redis) was never built and isn't the plan — it would be over-
+engineering for this platform's actual scale. What's live:
 
 ```
-Customer App
-      │
-      ▼
-API Gateway
-      │
-──────────────────────────────
- Authentication
- Inventory Service
- Customer Service
- Order Service
- Payment Service
- AI Service
- Analytics Service
- Notification Service
- OCR Service
- Recommendation Engine
-──────────────────────────────
-          │
- PostgreSQL / Storage / Redis (optional)
+   Owner Dashboard    Bharat Store       Bharat Door Droppers
+      /dashboard          /shop               /delivery
+          │                 │                     │
+          └─────────────────┼─────────────────────┘
+                             │
+              Next.js 16 Server Actions
+             (one deployment, all three apps)
+                             │
+              ┌──────────────┼──────────────┐
+              │              │              │
+        Supabase Auth  Supabase Postgres  Supabase Realtime
+                        (Row-Level Security
+                         is the access-control
+                         layer for all three apps)
+                             │
+                        Groq LLM (AI layer)
 ```
 
-## Workflow (target)
+See [How it works](./README.md#-how-it-works) in the README for the full
+data-flow diagram and [Algorithms](./README.md#-algorithms) for the actual
+decision logic (checkout, claim-race resolution, AI grounding) underneath
+each box above.
 
-1. Owner adds products.
-2. Inventory syncs to the cloud.
-3. Customer app instantly displays available stock.
-4. Customer places an order.
-5. Inventory updates automatically.
-6. AI recommends related products.
-7. Owner receives analytics and low-stock alerts.
-8. Supplier purchase orders are suggested automatically.
-9. AI generates sales reports and forecasts.
-10. Marketing campaigns are generated based on customer behavior.
+## Workflow (actual)
 
-## Future roadmap
+The originally-scoped 10-step workflow, checked against what really happens
+today:
 
-Multi-store management, franchise support, offline-first sync, PWA, Android &
-iOS apps (React Native / Flutter), IoT integration (barcode scanners, smart
-shelves, weighing scales), WhatsApp ordering bot, voice-controlled POS,
-computer vision stock counting, predictive maintenance, multi-language,
-multi-currency and GST/VAT support, public REST API and webhooks, plugin
-marketplace.
+1. ✅ Owner adds products (with batch/expiry, barcode scan-to-add)
+2. ✅ Inventory is the live table — there's no separate sync step
+3. ✅ Marketplace instantly shows available stock (same rows, public-read RLS)
+4. ✅ Customer places an order (single- or multi-shop cart, split checkout)
+5. ✅ Inventory updates automatically (atomic decrement in the checkout function)
+6. 🔮 AI recommends related products — not built (AI today answers questions, doesn't yet recommend proactively)
+7. ✅ Owner receives live analytics and low-stock/expiry alerts (Reports + AI Insights + push notifications)
+8. 🔮 Supplier purchase orders suggested automatically — not built
+9. 🔮 AI generates sales reports and forecasts — reports are real today, forecasting isn't built
+10. 🔮 Marketing campaigns generated from customer behavior — not built
 
-## Current status
+## 🔮 Future roadmap
 
-Implemented so far: authenticated **Owner Dashboard** with Products,
-Categories, and Suppliers CRUD, stock/expiry overview, backed by Supabase
-with Row-Level Security. Everything else in this document is roadmap.
+Genuinely ahead of where the platform is today — see the [Roadmap](./README.md#-roadmap)
+section of the README for this same list kept in sync with what ships next:
+
+Native mobile apps (React Native / Flutter), offline-first sync + installable
+PWA, multi-store/franchise management, a public REST API + webhooks and a
+plugin marketplace built on it, a WhatsApp ordering bot, IoT integration
+(barcode scanners, smart shelves, connected weighing scales), computer-vision
+shelf/stock counting, multi-language product listings, multi-currency
+support, and an admin panel for platform-wide oversight.

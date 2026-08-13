@@ -19,6 +19,10 @@
 Bharat Store marketplace for their customers, and Bharat Door Droppers for
 the riders who fulfill the orders — all sharing one live database.**
 
+<a href="https://bharat-inventory-manager.vercel.app">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=6D5AE6&center=true&vCenter=true&multiline=true&repeat=true&width=720&height=80&lines=9+live+shops+%C2%B7+350%2B+real+products+%C2%B7+zero+mock+data;Row-Level+Security+as+the+access-control+layer%2C+not+app+code;Supabase+Realtime%3A+one+order%2C+three+apps%2C+zero+refresh" alt="Typing summary of the BIM AI platform" />
+</a>
+
 **🏪 [Owner Dashboard — Live](https://bharat-inventory-manager.vercel.app)** ·
 **🛍️ [Bharat Store Marketplace — Live](https://bharat-inventory-manager.vercel.app/shop)** ·
 **🛵 [Bharat Door Droppers — Live](https://bharat-inventory-manager.vercel.app/delivery)** ·
@@ -41,6 +45,8 @@ the riders who fulfill the orders — all sharing one live database.**
 - [About](#-about)
 - [App logos](#-app-logos)
 - [Three apps, one platform](#-three-apps-one-platform)
+- [Try it now — demo accounts](#-try-it-now--demo-accounts)
+- [The platform tree](#-the-platform-tree)
 - [Vision, mission & motto](#-vision-mission--motto)
 - [Screenshots — Owner Dashboard](#-screenshots--owner-dashboard)
 - [Screenshots — Bharat Store Marketplace](#-screenshots--bharat-store-marketplace)
@@ -48,6 +54,7 @@ the riders who fulfill the orders — all sharing one live database.**
 - [Features](#-features)
 - [Tech stack](#-tech-stack)
 - [How it works](#-how-it-works)
+- [Algorithms](#-algorithms)
 - [Getting started](#-getting-started)
 - [Environment variables](#-environment-variables)
 - [Deployment](#-deployment)
@@ -133,6 +140,79 @@ they're not integrated after the fact, they *are* the same data.
   the shops on the platform, closer to a real gig-delivery fleet than a
   single restaurant's own rider.
 
+## 🔑 Try it now — demo accounts
+
+**9 real shops are live on the marketplace today**, spanning grocery,
+electronics, beauty, stationery, pharmacy, bakery, hardware, and clothing —
+**350+ real products**, each with a real photo, real pricing in ₹, and real
+stock. Sign in to any owner account below at
+[`/login`](https://bharat-inventory-manager.vercel.app/login) to see that
+shop's Owner Dashboard, or just browse all nine as a shopper at
+[`/shop`](https://bharat-inventory-manager.vercel.app/shop) — no account
+needed to look around, only to check out.
+
+| Shop | Category | Owner login | Items |
+|---|---|---|---|
+| 🥬 Bharat Grocery Store | Grocery & fresh produce | `demo.grocery@bharatinventory.demo` | 58 |
+| 🛒 Bharat General Store | Daily essentials | `demo.general@bharatinventory.demo` | 35 |
+| 📱 Bharat Electronics Hub | Mobiles, computers, gaming | `demo.electronics@bharatinventory.demo` | 36 |
+| 💄 Bharat Beauty & Care | Skincare, makeup, grooming | `demo.cosmetics@bharatinventory.demo` | 35 |
+| ✏️ Bharat Stationery Mart | Stationery & office supplies | `demo.stationery@bharatinventory.demo` | 37 |
+| 💊 Bharat Pharmacy | Medicines & health supplements | `demo.pharmacy@bharatinventory.demo` | 38 |
+| 🍰 Bharat Bakery & Sweets | Bakery, cakes, Indian sweets | `demo.bakery@bharatinventory.demo` | 35 |
+| 🔨 Bharat Hardware & Paints | Tools, fittings, paints | `demo.hardware@bharatinventory.demo` | 40 |
+| 👗 Bharat Clothing & Apparel | Men's, women's, kids' wear | `demo.clothing@bharatinventory.demo` | 36 |
+
+**Password for every demo owner account:** `BharatDemo2026!`
+*(these are public demo accounts seeded for this repo — don't reuse that
+password anywhere real.)*
+
+Each shop was seeded end-to-end through the app's own public sign-up flow —
+`scripts/seed-demo-shops.mjs` — not inserted directly into the database, so
+what you see is exactly what a real owner's onboarding produces. Product
+photos were sourced and hand-verified per item via
+`scripts/backfill-demo-product-images.mjs` (see
+[`scripts/demo-product-image-map.json`](./scripts/demo-product-image-map.json)
+for the full id → image mapping).
+
+## 🌳 The platform tree
+
+One deployment, one database, three doors in — and the marketplace door
+currently opens onto all nine shops above.
+
+```mermaid
+flowchart TD
+    ROOT["🇮🇳 Bharat Inventory Manager AI\none Next.js app · one Supabase project"]
+
+    ROOT --> DASH["🏪 Owner Dashboard\n/dashboard"]
+    ROOT --> STORE["🛍️ Bharat Store Marketplace\n/shop"]
+    ROOT --> DOOR["🛵 Bharat Door Droppers\n/delivery"]
+
+    DASH --> D1["Products · Categories · Suppliers"]
+    DASH --> D2["Sales POS · Orders · Customers"]
+    DASH --> D3["Reports · AI Insights · Settings"]
+
+    STORE --> S1["🥬 Grocery"]
+    STORE --> S2["🛒 General Store"]
+    STORE --> S3["📱 Electronics Hub"]
+    STORE --> S4["💄 Beauty & Care"]
+    STORE --> S5["✏️ Stationery Mart"]
+    STORE --> S6["💊 Pharmacy"]
+    STORE --> S7["🍰 Bakery & Sweets"]
+    STORE --> S8["🔨 Hardware & Paints"]
+    STORE --> S9["👗 Clothing & Apparel"]
+
+    DOOR --> P1["Available feed\n(every shop, marketplace-wide)"]
+    DOOR --> P2["My deliveries · Profile"]
+
+    classDef app fill:#6D5AE6,color:#fff,stroke:none,font-weight:bold;
+    classDef shop fill:#EDE9FE,color:#3D2E8C,stroke:#C4B5FD;
+    classDef mod fill:#F5F5F7,color:#1A1A1A,stroke:#DDD;
+    class DASH,STORE,DOOR app;
+    class S1,S2,S3,S4,S5,S6,S7,S8,S9 shop;
+    class D1,D2,D3,P1,P2 mod;
+```
+
 ## 🎯 Vision, mission & motto
 
 | | |
@@ -141,11 +221,17 @@ they're not integrated after the fact, they *are* the same data.
 | **Vision** | A fully cloud-based, open-source, AI-native ERP that any small Indian business — retail, grocery, medical, electronics, or wholesale — can run for free, with a connected customer-facing app in real time. |
 | **Mission** | Give small retailers the same caliber of inventory intelligence that large chains pay lakhs for — demand forecasting, restock suggestions, expiry-loss prevention — for the price of an internet connection. |
 
-Read the full long-term product vision, including modules not yet built
-(customer app, employee dashboard, multi-store support), in
-**[VISION.md](./VISION.md)**.
+Read the full long-term product vision — what's shipped and what's genuinely
+still ahead (native mobile apps, multi-store franchise management, IoT
+integrations, a plugin marketplace) — in **[VISION.md](./VISION.md)**.
 
 ## 📸 Screenshots — Owner Dashboard
+
+The retailer's side: a real ERP loop. Add stock with batch and expiry
+tracking, ring up sales through POS which decrements that same stock live,
+watch revenue reports compute themselves from those real transactions, and
+ask an AI assistant that can only ever talk about what's actually on the
+shelf.
 
 <table>
   <tr>
@@ -160,9 +246,14 @@ Read the full long-term product vision, including modules not yet built
 
 ## 📱 Screenshots — Bharat Store Marketplace
 
+The shopper's side: every shop above is one directory. Cross-shop AI search
+finds an item wherever it's actually in stock, a single cart can hold picks
+from several shops at once, and checkout quietly splits that into one real
+order per shop — the customer never has to think about the seams.
+
 <table>
   <tr>
-    <td width="50%"><img src="./docs/screenshots/storefront-marketplace.png" alt="Marketplace directory listing every shop" /><p align="center"><sub>Marketplace — every shop, with real delivery estimates</sub></p></td>
+    <td width="50%"><img src="./docs/screenshots/marketplace-all-shops.png" alt="Marketplace directory listing all nine live shops" /><p align="center"><sub>Marketplace — all 9 live shops, real delivery estimates & item counts</sub></p></td>
     <td width="50%"><img src="./docs/screenshots/storefront-home.png" alt="Browsing a single shop's live stock" /><p align="center"><sub>Shop view — that shop's real live stock and categories</sub></p></td>
   </tr>
   <tr>
@@ -172,6 +263,11 @@ Read the full long-term product vision, including modules not yet built
 </table>
 
 ## 🛵 Screenshots — Bharat Door Droppers
+
+The rider's side: one signup, every shop. Go online to see the marketplace-
+wide feed of orders any shop has marked "Packed," claim one before another
+partner does, and the claim itself is resolved by a database constraint —
+not a click-speed race the UI has to referee.
 
 <table>
   <tr>
@@ -184,26 +280,44 @@ Read the full long-term product vision, including modules not yet built
 ## ✨ Features
 
 Every module below is a **real, working feature** backed by Postgres +
-Row-Level Security — not a mockup.
+Row-Level Security — not a mockup, and every one of them is live today
+across all three apps.
+
+**Owner Dashboard**
 
 | Module | What it does |
 |---|---|
-| 🔐 **Auth** | Email/password sign-up & login via Supabase Auth, RLS-scoped per user |
-| 📦 **Products** | Master-detail inventory: search, category/low-stock filters, batch & expiry tracking |
+| 🔐 **Auth** | Email/password sign-up & login via Supabase Auth, RLS-scoped per user, plus a full password-reset flow |
+| 📦 **Products** | Master-detail inventory: search, category/low-stock filters, batch & expiry tracking, camera barcode scanning |
 | 🏷️ **Categories** | Shared defaults + per-shop custom categories |
 | 🚚 **Suppliers** | Contact management, linked to products |
 | 👥 **Customers** | Profiles with real order-count & lifetime-value stats |
-| 🛒 **Sales · POS** | Product grid → cart → checkout, creates a real order, decrements stock, blocks overselling |
-| 📋 **Orders** | Every transaction rung up through the POS, with editable status |
+| 🛒 **Sales · POS** | Product grid → cart → checkout, decrements stock, blocks overselling, barcode scan-to-add, UPI QR + deep-link at checkout |
+| 📋 **Orders** | Every transaction rung up through the POS, with editable status and a downloadable GST-compliant tax invoice / bill-of-supply PDF |
 | 📊 **Reports** | Revenue & category charts, average order value, CSV/PDF export — computed from real orders |
-| 🤖 **AI Insights** | Restock suggestions, expiry-risk alerts, best-sellers, and a Groq-powered chat assistant grounded in your live data |
-| ⚙️ **Settings** | Business profile, delivery estimate & service area, account info, expiry-notification preferences, shareable storefront link |
-| 🗺️ **Marketplace directory** (`/shop`) | Every shop listed with real delivery estimates; a Groq-grounded search that finds an item across *every* shop's live catalog |
-| 🛍️ **Shop view** (`/shop/[ownerId]`) | One shop's mobile storefront: browse live stock, ask Bharat AI for a basket, add to cart |
-| 🛒 **Marketplace cart** | A single cart can hold items from multiple shops — checkout splits it into one real order per shop automatically |
-| 📦 **Customer orders & profile** | Order history and loyalty points aggregated across every shop the customer has bought from, live-updated when the owner changes an order's status |
-| 🛵 **Bharat Door Droppers** (`/delivery`) | One shared account, marketplace-wide: go online, see every shop's unclaimed "packed" orders in real time, claim one, see the product list and whether to collect cash (COD) or it's already paid online, share live location, mark delivered |
-| 🚚 **Delivery on the owner & customer side** | Once claimed, the owner's Orders table shows the partner's name and phone in place of the old manual pickup flow, and the customer's order-tracking screen shows who's delivering it with a tap-to-call link, alongside the existing live map |
+| 🤖 **AI Insights** | Restock suggestions, expiry-risk alerts, best-sellers, an OCR label/invoice scanner (self-hosted Tesseract.js), and a Groq-powered chat you can also talk to via voice (Web Speech API) |
+| 👤 **Staff accounts** | Owners can invite employees with a POS-only, role-scoped account — full inventory stays owner-only |
+| 🔔 **Notifications** | Real browser push (Web Push + VAPID) for expiry reminders, configurable thresholds |
+| ⚙️ **Settings** | Business profile, delivery estimate & service area, UPI ID, account info, notification preferences, shareable storefront link |
+
+**Bharat Store Marketplace**
+
+| Module | What it does |
+|---|---|
+| 🗺️ **Marketplace directory** (`/shop`) | All **9 live shops** listed with real delivery estimates and item counts; a Groq-grounded search that finds an item across *every* shop's live catalog |
+| 🛍️ **Shop view** (`/shop/[ownerId]`) | One shop's mobile storefront: browse live stock, ask Bharat AI for a basket by text or voice, add to cart |
+| 🛒 **Marketplace cart** | A single cart can hold items from multiple shops — checkout splits it into one real order per shop automatically, paid via UPI deep-link/QR or cash on delivery |
+| 📦 **Customer orders & profile** | Order history and loyalty points aggregated across every shop the customer has bought from, live-updated the instant the owner changes an order's status |
+| 📍 **Live delivery tracking** | Owner-driven status (Packed → Out for delivery → Delivered) plus optional live GPS on a free OpenStreetMap tile map, synced in real time |
+
+**Bharat Door Droppers**
+
+| Module | What it does |
+|---|---|
+| 🛵 **Delivery partner app** (`/delivery`) | One shared account, marketplace-wide: go online, see every shop's unclaimed "packed" orders in real time, claim one — a `WITH CHECK` RLS clause resolves the claim race, not client code |
+| 💰 **Payment visibility** | See upfront whether an order is cash-on-delivery or already paid online via UPI |
+| 📍 **Live location sharing** | Share live location while out for delivery; mark delivered when done |
+| 🚚 **Delivery on the owner & customer side** | Once claimed, the owner's Orders table shows the partner's name and phone in place of the old manual pickup flow, and the customer's tracking screen shows who's delivering with a tap-to-call link |
 
 ## 🛠️ Tech stack
 
@@ -266,6 +380,135 @@ flowchart TB
         F --> G["7. Owner & customer both\nsee it delivered, live"]
     end
 ```
+
+## 🧠 Algorithms
+
+"How it works" above is the *architecture* — which component talks to which.
+These are the actual *decision logic* underneath the three apps: what the
+system checks, in what order, and what it does on each branch.
+
+### Platform-wide: one order, decision by decision
+
+The order lifecycle from a customer's search to a partner's delivery,
+as an algorithm rather than a component diagram — every branch below is a
+real `if` in the codebase, not a simplification.
+
+```mermaid
+flowchart TD
+    START(["Customer searches\nor browses"]) --> AI{"AI query?"}
+    AI -->|yes| PROMPT["Build grounded prompt\nfrom live catalog rows"]
+    PROMPT --> GROQ["Groq Llama 3.3 70B\nreturns real product ids only"]
+    AI -->|no| BROWSE["Browse shop directory\n/ single shop catalog"]
+    GROQ --> ADD
+    BROWSE --> ADD["Add to cart"]
+
+    ADD --> MORE{"More items\nfrom another shop?"}
+    MORE -->|yes| ADD
+    MORE -->|no| GROUP["Group cart by shop_id"]
+
+    GROUP --> RPC["For each shop group:\ncall place_customer_order() — SECURITY DEFINER"]
+    RPC --> STOCK{"quantity ≤\nlive stock?"}
+    STOCK -->|no| REJECT["Reject that line,\nkeep the rest of checkout"]
+    STOCK -->|yes| WRITE["Insert order + items,\ndecrement stock — one transaction"]
+
+    WRITE --> NOTIFY["Realtime: new order\npushed to owner"]
+    NOTIFY --> PACK{"Owner marks\nPacked?"}
+    PACK -->|not yet| PACK
+    PACK -->|yes| FEED["Order appears in every\nonline partner's Available feed"]
+
+    FEED --> CLAIM["Partner taps Claim"]
+    CLAIM --> CAS{"UPDATE … WHERE\ndelivery_partner_id IS NULL\nRETURNING id"}
+    CAS -->|0 rows| LOST["Someone else already\nclaimed it — feed refreshes"]
+    CAS -->|1 row| WIN["Assigned to this partner —\nremoved from every other feed, live"]
+
+    WIN --> DELIVER["Partner delivers,\nshares live location"]
+    DELIVER --> DONE["Mark Delivered"]
+    DONE --> SYNC["Realtime pushes to both\nowner's Orders and customer's tracking screen"]
+    SYNC --> END(["Order complete"])
+```
+
+<details>
+<summary><b>🏪 Owner Dashboard — POS checkout & AI Insights algorithm</b></summary>
+
+```mermaid
+flowchart TD
+    A(["Owner rings up a sale"]) --> B["Scan barcode or\nsearch product grid"]
+    B --> C["Add line to cart"]
+    C --> D{"Checkout?"}
+    D -->|add more| B
+    D -->|yes| E["For each cart line:\ncheck quantity ≤ products.quantity"]
+    E --> F{"Any line\noversells stock?"}
+    F -->|yes| G["Block checkout,\nflag the offending line"]
+    F -->|no| H["Insert sales_order +\nsales_order_items"]
+    H --> I["Decrement products.quantity\nper line, atomically"]
+    I --> J["Update customer's\norder-count & lifetime value"]
+    J --> K["Generate GST invoice PDF\non demand"]
+    K --> L(["Sale complete —\nReports recompute live"])
+
+    M(["Owner opens AI Insights"]) --> N["Query: products expiring\nwithin N days"]
+    N --> O["Query: quantity below\nlow-stock threshold"]
+    O --> P["Query: best-sellers\nfrom real order history"]
+    P --> Q["Build prompt grounded\nin those query results only"]
+    Q --> R["Groq Llama 3.3 70B"]
+    R --> S{"Model references a\nproduct not in the prompt?"}
+    S -->|yes| T["Discarded — answer must cite\nonly rows actually queried"]
+    S -->|no| U(["Answer shown, or spoken back\nvia Web Speech API"])
+```
+
+</details>
+
+<details>
+<summary><b>🛍️ Bharat Store — cross-shop AI search & split-checkout algorithm</b></summary>
+
+```mermaid
+flowchart TD
+    A(["Customer asks Bharat AI\nor types a search"]) --> B["Fetch every live product,\nevery shop, in one query"]
+    B --> C["Group by category so the model\nreasons within a category"]
+    C --> D["Build grounded prompt:\nid · name · price · stock · shop"]
+    D --> E["Groq Llama 3.3 70B —\nprecision over coverage"]
+    E --> F{"Result count"}
+    F -->|zero good matches| G["Return fewer results,\nnever pad with loosely related items"]
+    F -->|matches found| H["Return real product ids,\nnever a hallucinated one"]
+    G --> I(["Shown to customer"])
+    H --> I
+
+    I --> J["Customer adds picks\nfrom one or more shops"]
+    J --> K{"Checkout"}
+    K --> L["Group cart by shop_id"]
+    L --> M["For each shop group,\ncall place_customer_order()"]
+    M --> N{"Stock still available\nat checkout time?"}
+    N -->|no| O["That shop's order fails,\nothers still complete"]
+    N -->|yes| P["Order written + stock\ndecremented, that shop"]
+    O --> Q
+    P --> Q(["Confirmation: N orders,\none per shop, shown together"])
+```
+
+</details>
+
+<details>
+<summary><b>🛵 Bharat Door Droppers — claim race-resolution algorithm</b></summary>
+
+```mermaid
+flowchart TD
+    A(["Partner toggles Online"]) --> B["Subscribe to Realtime:\nsales_orders WHERE status='packed'"]
+    B --> C["Available feed shows every shop's\nunclaimed packed orders, live"]
+    C --> D["Partner taps Claim\non an order"]
+    D --> E["UPDATE sales_orders\nSET delivery_partner_id = me\nWHERE id = X AND delivery_partner_id IS NULL"]
+    E --> F{"Rows returned\nby that UPDATE"}
+    F -->|"0 — someone else\nclaimed it first"| G["Toast: already taken —\norder removed from this feed"]
+    F -->|"1 — this partner won"| H["Order moves to\nMy Deliveries"]
+    G --> C
+
+    H --> I["Partner shares live location\nwhile en route"]
+    I --> J["Realtime pushes location\nto customer's tracking map"]
+    J --> K{"Delivered?"}
+    K -->|not yet| I
+    K -->|yes| L["UPDATE status = 'delivered'"]
+    L --> M["Realtime pushes final state to\nowner's Orders + customer's tracking screen"]
+    M --> N(["Delivery complete —\ncounts toward partner's lifetime stats"])
+```
+
+</details>
 
 ## 🚀 Getting started
 
@@ -416,30 +659,58 @@ src/
   proxy.ts                     # Route protection (Next.js 16 proxy convention)
 supabase/
   migrations/                  # Bharat Door Droppers schema + RLS (the start of a real migrations folder)
+scripts/
+  demo-data.json                        # All 9 demo shops' catalogs (category, code, name, pack, price)
+  seed-demo-shops.mjs                   # Seeds a demo shop through the real public sign-up flow (SEED_ONLY=email filters to specific shops)
+  demo-product-image-map*.json          # Curated product id → hand-verified image URL, per shop batch
+  backfill-demo-product-images.mjs      # Applies the image maps via owner-scoped RLS updates, safe to re-run
+docs/
+  logos/                        # Official app logos (BIM, Bharat Store, Bharat Door Droppers)
+  screenshots/                  # README screenshots for all three apps
 ```
 
 ## 🗺️ Roadmap
 
-The Owner Dashboard, the **Bharat Store** marketplace (`/shop`), and the
+The Owner Dashboard, the **Bharat Store** marketplace (`/shop`), and
 **Bharat Door Droppers** (`/delivery`) are all built and live, connected in
 real time: browse every shop, add items from several to one cart, check out
 into real per-shop orders, have any online partner claim and deliver it, and
-watch status updates arrive live in all three apps. Beyond that, per the
-original product vision (see [VISION.md](./VISION.md) for the full list):
+watch status updates arrive live in all three apps.
 
-- ✅ Password reset flow
-- ✅ Employee accounts with POS-only role-based permissions
-- ✅ Real Web Push delivery for expiry reminders (open-source `web-push` + VAPID, no third-party sender)
-- ✅ UPI payment deep-link + QR at checkout (no payment gateway required)
-- ✅ GST-compliant tax invoice / bill-of-supply PDFs, generated server-side
-- ✅ Camera barcode scanning for products, in both Products and POS
-- ✅ Maintained Playwright E2E suite (`tests/e2e/`, see [Testing](#-testing))
-- ✅ OCR product label scanning (open-source Tesseract.js, self-hosted — no cloud OCR API)
-- ✅ Voice input for both AI chats (dashboard Ask BIM AI + storefront Bharat AI search), via the browser's built-in Web Speech API — no cloud speech service
-- ✅ Live delivery tracking for storefront orders — owner-driven status (Packed → Out for delivery → Delivered) plus optional live GPS shared from the owner's own device, shown to the customer on a free OpenStreetMap tile map, all synced in real time via the existing Realtime channel
-- ✅ A third app: **Bharat Door Droppers** (`/delivery`) — one shared, marketplace-wide account (not per-shop, no invite code) that goes online, claims any shop's ready order via a race-safe RLS policy, sees the real product list and whether to collect cash or it's already paid online, shares live location, and marks it delivered — visible live to both the owner and the customer
+### ✅ Shipped
 
-That's the full roadmap from [VISION.md](./VISION.md) shipped, end to end.
+- Password reset flow
+- Employee/staff accounts with POS-only role-based permissions
+- Real Web Push delivery for expiry reminders (open-source `web-push` + VAPID, no third-party sender)
+- UPI payment deep-link + QR at checkout (no payment gateway required)
+- GST-compliant tax invoice / bill-of-supply PDFs, generated server-side
+- Camera barcode scanning for products, in both Products and POS
+- Maintained Playwright E2E suite (`tests/e2e/`, see [Testing](#-testing))
+- OCR product label scanning (open-source Tesseract.js, self-hosted — no cloud OCR API)
+- Voice input for both AI chats (dashboard Ask BIM AI + storefront Bharat AI search), via the browser's built-in Web Speech API — no cloud speech service
+- Live delivery tracking for storefront orders — owner-driven status (Packed → Out for delivery → Delivered) plus optional live GPS shared from the owner's own device, shown to the customer on a free OpenStreetMap tile map, all synced in real time
+- A third app: **Bharat Door Droppers** (`/delivery`) — one shared, marketplace-wide account (not per-shop, no invite code) that goes online, claims any shop's ready order via a race-safe RLS policy, sees the real product list and whether to collect cash or it's already paid online, shares live location, and marks it delivered — visible live to both the owner and the customer
+- **The marketplace grew from 5 demo shops to 9** — added Pharmacy, Bakery & Sweets, Hardware & Paints, and Clothing & Apparel, each seeded through the app's real sign-up flow with its own categories, pricing, and stock (see [Try it now](#-try-it-now--demo-accounts))
+- **Every one of the 350+ demo products got a real, hand-verified photo** — sourced from Wikipedia/Wikimedia Commons per item, not a stock-photo API, with every image visually reviewed before being written to the database (`scripts/backfill-demo-product-images.mjs`)
+- **Official app logos** for all three apps, wired into the README, browser favicons, and in-app branding
+- The live marketplace is now **restricted to the 9 real Bharat shops** — automated e2e test accounts created against production never show up to real visitors, present or future (`shop/data.ts`, `shop/ai-actions.ts`)
+
+That's the full roadmap from the original scope in [VISION.md](./VISION.md),
+shipped end to end. Everything below is genuinely still ahead — see
+[VISION.md](./VISION.md) for the complete long-term vision this project is
+still working towards.
+
+### 🔮 What's next
+
+- Native mobile apps (React Native / Flutter) for all three roles
+- Offline-first sync + installable PWA for low-connectivity areas
+- Multi-store / franchise management for owners running more than one location
+- A public REST API + webhooks, and a plugin marketplace on top of it
+- WhatsApp-based ordering bot for customers without the app installed
+- IoT integration — barcode scanners, smart shelves, connected weighing scales
+- Computer-vision shelf/stock counting from a phone camera
+- Multi-language product listings (AI-assisted translation) and multi-currency support
+- An admin panel for platform-wide oversight across every shop
 
 ## 🤝 Contributing
 
