@@ -14,6 +14,11 @@ export default async function ProductsPage() {
     supabase.from("suppliers").select("id, name").order("name"),
   ]);
 
+  const queryError = productsRes.error ?? categoriesRes.error ?? suppliersRes.error;
+  if (queryError) {
+    throw new Error(`Couldn't load products: ${queryError.message}`);
+  }
+
   return (
     <div className="flex flex-col gap-6">
       <div>

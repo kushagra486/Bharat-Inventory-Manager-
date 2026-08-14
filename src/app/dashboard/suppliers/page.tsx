@@ -3,10 +3,14 @@ import { SuppliersTable } from "@/app/dashboard/suppliers/suppliers-table";
 
 export default async function SuppliersPage() {
   const supabase = await createClient();
-  const { data: suppliers } = await supabase
+  const { data: suppliers, error } = await supabase
     .from("suppliers")
     .select("*")
     .order("name");
+
+  if (error) {
+    throw new Error(`Couldn't load suppliers: ${error.message}`);
+  }
 
   return (
     <div className="flex flex-col gap-6">

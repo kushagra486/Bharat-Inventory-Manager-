@@ -5,10 +5,14 @@ const LOW_STOCK_THRESHOLD = 5;
 
 export default async function AiPage() {
   const supabase = await createClient();
-  const { data: products } = await supabase
+  const { data: products, error } = await supabase
     .from("products")
     .select("name, quantity, unit")
     .eq("is_archived", false);
+
+  if (error) {
+    throw new Error(`Couldn't load inventory data: ${error.message}`);
+  }
 
   const lowStock = (products ?? []).filter((p) => p.quantity <= LOW_STOCK_THRESHOLD);
 

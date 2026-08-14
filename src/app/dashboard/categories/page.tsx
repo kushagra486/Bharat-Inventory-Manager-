@@ -3,10 +3,14 @@ import { CategoriesTable } from "@/app/dashboard/categories/categories-table";
 
 export default async function CategoriesPage() {
   const supabase = await createClient();
-  const { data: categories } = await supabase
+  const { data: categories, error } = await supabase
     .from("categories")
     .select("*")
     .order("name");
+
+  if (error) {
+    throw new Error(`Couldn't load categories: ${error.message}`);
+  }
 
   return (
     <div className="flex flex-col gap-6">

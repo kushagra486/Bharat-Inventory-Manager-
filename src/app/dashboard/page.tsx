@@ -45,6 +45,11 @@ export default async function DashboardPage() {
     supabase.from("suppliers").select("id", { count: "exact", head: true }),
   ]);
 
+  const queryError = productsRes.error ?? categoriesRes.error ?? suppliersRes.error;
+  if (queryError) {
+    throw new Error(`Couldn't load dashboard data: ${queryError.message}`);
+  }
+
   const products = productsRes.data ?? [];
   const { now, cutoff: warningCutoff } = getExpiryWindow();
 

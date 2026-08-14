@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+import type { Metadata, Viewport } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
 
@@ -12,9 +12,30 @@ const geistMono = Geist_Mono({
   subsets: ["latin"],
 });
 
+const description = "AI-powered inventory management for Indian retail businesses.";
+
 export const metadata: Metadata = {
-  title: "Bharat Inventory Manager AI",
-  description: "AI-powered inventory management for Indian retail businesses.",
+  title: {
+    default: "Bharat Inventory Manager AI",
+    template: "%s · BIM AI",
+  },
+  description,
+  applicationName: "Bharat Inventory Manager AI",
+  openGraph: {
+    title: "Bharat Inventory Manager AI",
+    description,
+    siteName: "Bharat Inventory Manager AI",
+    type: "website",
+  },
+  twitter: {
+    card: "summary",
+    title: "Bharat Inventory Manager AI",
+    description,
+  },
+};
+
+export const viewport: Viewport = {
+  themeColor: "#161826",
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {

@@ -3,11 +3,15 @@ import { PosView } from "@/app/dashboard/sales/pos-view";
 
 export default async function SalesPage() {
   const supabase = await createClient();
-  const { data: products } = await supabase
+  const { data: products, error } = await supabase
     .from("products")
     .select("id, name, price, quantity, unit")
     .eq("is_archived", false)
     .order("name");
+
+  if (error) {
+    throw new Error(`Couldn't load products: ${error.message}`);
+  }
 
   return (
     <div className="flex flex-1 flex-col gap-4">
