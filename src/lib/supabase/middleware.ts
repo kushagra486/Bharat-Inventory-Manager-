@@ -10,6 +10,7 @@ const PUBLIC_PATHS = [
   "/forgot-password",
   "/staff-signup",
   "/api/cron",
+  "/api/health",
 ];
 
 export async function updateSession(request: NextRequest) {

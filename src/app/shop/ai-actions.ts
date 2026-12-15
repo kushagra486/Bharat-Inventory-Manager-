@@ -1,6 +1,7 @@
 "use server";
 
 import { createClient } from "@/lib/supabase/server";
+import { trackChat } from "@/lib/helm-report";
 
 const GROQ_MODEL = "llama-3.3-70b-versatile";
 const MAX_CATALOG_ITEMS = 400;
@@ -83,23 +84,25 @@ Reply with ONLY compact JSON, no markdown, in this exact shape: {"message": "one
 Product catalog:
 ${catalog}`;
 
-  const res = await fetch("https://api.groq.com/openai/v1/chat/completions", {
-    method: "POST",
-    headers: {
-      "Content-Type": "application/json",
-      Authorization: `Bearer ${apiKey}`,
-    },
-    body: JSON.stringify({
-      model: GROQ_MODEL,
-      messages: [
-        { role: "system", content: systemPrompt },
-        { role: "user", content: trimmedQuery },
-      ],
-      temperature: 0.1,
-      max_tokens: 400,
-      response_format: { type: "json_object" },
+  const res = await trackChat("groq", GROQ_MODEL, "GROQ_API_KEY", () =>
+    fetch("https://api.groq.com/openai/v1/chat/completions", {
+      method: "POST",
+      headers: {
+        "Content-Type": "application/json",
+        Authorization: `Bearer ${apiKey}`,
+      },
+      body: JSON.stringify({
+        model: GROQ_MODEL,
+        messages: [
+          { role: "system", content: systemPrompt },
+          { role: "user", content: trimmedQuery },
+        ],
+        temperature: 0.1,
+        max_tokens: 400,
+        response_format: { type: "json_object" },
+      }),
     }),
-  });
+  );
 
   if (!res.ok) {
     const body = await res.text();
