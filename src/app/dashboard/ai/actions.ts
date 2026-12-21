@@ -1,6 +1,7 @@
 "use server";
 
 import { createClient } from "@/lib/supabase/server";
+import { trackChat } from "@/lib/helm-report";
 import { getInsightsContext, insightsContextToPrompt } from "@/lib/insights";
 
 const GROQ_MODEL = "llama-3.3-70b-versatile";
@@ -30,22 +31,24 @@ export async function askAi(history: ChatMessage[]): Promise<string> {
 Current shop data:
 ${dataSummary}`;
 
-  const res = await fetch("https://api.groq.com/openai/v1/chat/completions", {
-    method: "POST",
-    headers: {
-      "Content-Type": "application/json",
-      Authorization: `Bearer ${apiKey}`,
-    },
-    body: JSON.stringify({
-      model: GROQ_MODEL,
-      messages: [
-        { role: "system", content: systemPrompt },
-        ...history.map((m) => ({ role: m.role, content: m.content })),
-      ],
-      temperature: 0.4,
-      max_tokens: 500,
+  const res = await trackChat("groq", GROQ_MODEL, "GROQ_API_KEY", () =>
+    fetch("https://api.groq.com/openai/v1/chat/completions", {
+      method: "POST",
+      headers: {
+        "Content-Type": "application/json",
+        Authorization: `Bearer ${apiKey}`,
+      },
+      body: JSON.stringify({
+        model: GROQ_MODEL,
+        messages: [
+          { role: "system", content: systemPrompt },
+          ...history.map((m) => ({ role: m.role, content: m.content })),
+        ],
+        temperature: 0.4,
+        max_tokens: 500,
+      }),
     }),
-  });
+  );
 
   if (!res.ok) {
     const body = await res.text();
